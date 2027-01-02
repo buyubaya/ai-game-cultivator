@@ -1,0 +1,3236 @@
+{
+  "storyId": "pham-nhan-tu-tien-truyen",
+  "source": {
+    "title": "Phàm Nhân Tu Tiên Truyện",
+    "author": "Vong Ngữ",
+    "chapterCount": 2451,
+    "firstChapter": "Chương 1: Xóm nhỏ bên núi",
+    "lastChapter": "Chương 2451: Quyển 11: Chân Tiên giáng thế - Chương 2445: Phi thăng Tiên Giới (Đại kết cục)"
+  },
+  "groups": [
+    {
+      "group": 1,
+      "realm": "Khai Mạch",
+      "maxCultivation": 100,
+      "bossEventId": "ev.tran-dau-boss-70362950",
+      "name": "Thất Huyền Môn khởi đầu",
+      "chapterRange": [
+        1,
+        125
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 2,
+      "realm": "Trúc Cơ",
+      "maxCultivation": 260,
+      "bossEventId": "ev.tran-dau-co-truong-lao-da96b16b",
+      "name": "Hoàng Phong Cốc và Thái Nam",
+      "chapterRange": [
+        126,
+        386
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 3,
+      "realm": "Kết Đan",
+      "maxCultivation": 520,
+      "bossEventId": "ev.cat-anh-boss-ba7224c6",
+      "name": "Loạn Tinh Hải và Hư Thiên Điện",
+      "chapterRange": [
+        387,
+        638
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 4,
+      "realm": "Nguyên Anh",
+      "maxCultivation": 800,
+      "bossEventId": "ev.dai-chien-truy-ma-784e096e",
+      "name": "Trụy Ma Cốc",
+      "chapterRange": [
+        639,
+        978
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 5,
+      "realm": "Hóa Thần",
+      "maxCultivation": 1200,
+      "bossEventId": "ev.dai-chien-con-ngo-64ae7e01",
+      "name": "Côn Ngô Sơn",
+      "chapterRange": [
+        979,
+        1257
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 6,
+      "realm": "Luyện Hư",
+      "maxCultivation": 1700,
+      "bossEventId": "ev.dai-chien-dia-uyen-4f8c64d0",
+      "name": "Linh Giới — Thiên Uyên Thành",
+      "chapterRange": [
+        1258,
+        1528
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 7,
+      "realm": "Hợp Thể",
+      "maxCultivation": 2400,
+      "bossEventId": "ev.dai-chien-ho-the-b7d363cb",
+      "name": "Quảng Hàn Giới",
+      "chapterRange": [
+        1529,
+        1764
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 8,
+      "realm": "Đại Thừa",
+      "maxCultivation": 3600,
+      "bossEventId": "ev.dai-chien-loi-hai-df83bf9b",
+      "name": "Thiên Uyên đại chiến",
+      "chapterRange": [
+        1765,
+        2191
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 9,
+      "realm": "Độ Kiếp",
+      "maxCultivation": 5000,
+      "bossEventId": "ev.dai-chien-ma-gioi-010f6a76",
+      "name": "Ma Giới chi chiến",
+      "chapterRange": [
+        2192,
+        2380
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    },
+    {
+      "group": 10,
+      "realm": "Phi Thăng",
+      "maxCultivation": 7000,
+      "bossEventId": "ev.tran-tien-boss-fe0d45c1",
+      "name": "Phi thăng Tiên Giới",
+      "chapterRange": [
+        2381,
+        2451
+      ],
+      "accumulation": {
+        "cultivation": "Tích lũy tu vi qua các sự kiện tu luyện và chém yêu trong nhóm",
+        "spiritStones": "Tích lũy linh thạch qua sự kiện tầm bảo và dẹp yêu thú"
+      },
+      "unlockNext": "Chỉ sau khi đánh bại boss của nhóm mới mở nhóm kế tiếp"
+    }
+  ],
+  "events": [
+    {
+      "eventId": "ev.khoi-dau-xom-nui-4ad52688",
+      "group": 1,
+      "kind": "story",
+      "text": "Hàn Lập mười tuổi, gia cảnh thanh bần, ngày ngày lên núi nhặt củi. Một người bà con xa xôi làm chưởng quỹ tửu lâu trở về, hứa sẽ tiến cử hắn dự kỳ khảo nghiệm tuyển đệ tử nội môn của Thất Huyền Môn.",
+      "choices": [
+        {
+          "choiceId": "khoi-dau-xom-nui.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "khoi-dau-xom-nui.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.that-huyen-mon",
+      "characterIds": [
+        "char.han-lap",
+        "char.truong-lang",
+        "char.mac-cu-nhan"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.thanh-nguu-tran-f3a3bda1",
+      "group": 1,
+      "kind": "story",
+      "text": "Theo tam thúc rời nhà, Hàn Lập tới Thanh Ngưu Trấn, chờ Vương hộ pháp của Thất Huyền Môn tới đón. Trong trấn, giang hồ đồn đại Thất Huyền Môn đang đối đầu với Dã Lang Bang.",
+      "choices": [
+        {
+          "choiceId": "thanh-nguu-tran.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thanh-nguu-tran.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.thanh-nguu-tran",
+      "characterIds": [
+        "char.han-lap",
+        "char.vuong-ho-phap"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.nhap-that-huyen-383a5eae",
+      "group": 1,
+      "kind": "story",
+      "text": "Hàn Lập vượt qua khảo nghiệm, được nhận vào Thất Huyền Môn, theo Mặc Cư Nhân học y thuật và luyện công ở Thần Thủ Cốc.",
+      "choices": [
+        {
+          "choiceId": "nhap-that-huyen.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "nhap-that-huyen.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.that-huyen-mon",
+      "characterIds": [
+        "char.han-lap",
+        "char.mac-cu-nhan"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.hoc-truong-xuan-f81087fd",
+      "group": 1,
+      "kind": "cultivation",
+      "text": "Hàn Lập âm thầm luyện Trường Xuân Công, nhận ra công pháp có chỗ không ổn. Hắn học cách che giấu tu vi của mình trước các sư huynh.",
+      "choices": [
+        {
+          "choiceId": "hoc-truong-xuan.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "hoc-truong-xuan.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.thanh-nguu-tran",
+      "characterIds": [
+        "char.han-lap",
+        "char.truong-lang",
+        "char.mac-cu-nhan"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "inheritanceId": "inh.trong-xuan-cong"
+    },
+    {
+      "eventId": "ev.giao-le-phi-vu-7c4985d8",
+      "group": 1,
+      "kind": "social",
+      "text": "Hàn Lập làm quen với Lệ Phi Vũ — người phụ trách Dược Viên, dần dà trở thành người bạn thân thiết duy nhất thời niên thiếu của hắn.",
+      "choices": [
+        {
+          "choiceId": "giao-le-phi-vu.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "giao-le-phi-vu.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.thanh-nguu-tran",
+      "characterIds": [
+        "char.han-lap",
+        "char.le-phi-vu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.bi-mat-mac-cu-nhan-7230e969",
+      "group": 1,
+      "kind": "secret",
+      "text": "Hàn Lập phát hiện Mặc Cư Nhân thực ra là phàm nhân không có tu vi, chỉ là kẻ mạo danh để trục lợi trong Thất Huyền Môn.",
+      "choices": [
+        {
+          "choiceId": "bi-mat-mac-cu-nhan.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "bi-mat-mac-cu-nhan.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.that-huyen-mon",
+      "characterIds": [
+        "char.han-lap",
+        "char.mac-cu-nhan"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.trung-doc-thoat-doc-ddbba7ce",
+      "group": 1,
+      "kind": "trial",
+      "text": "Hàn Lập trúng độc của Mặc Cư Nhân, nhưng nhờ thần thông của chiếc bình ngọc nhỏ mà tiêu trừ độc tố, nhân đó phát hiện công dụng đặc biệt của nó.",
+      "choices": [
+        {
+          "choiceId": "trung-doc-thoat-doc.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "trung-doc-thoat-doc.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.thanh-nguu-tran",
+      "characterIds": [
+        "char.han-lap",
+        "char.mac-cu-nhan"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.khuc-hon-7a7a7539",
+      "group": 1,
+      "kind": "ally",
+      "text": "Hàn Lập gặp Khúc Hồn, một hồn phách mạnh mẽ bị giam giữ. Hắn đạt được thỏa thuận, biến Khúc Hồn thành trợ thủ giấu trong bóng tối.",
+      "choices": [
+        {
+          "choiceId": "khuc-hon.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "khuc-hon.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.thanh-nguu-tran",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.dai-hoi-vo-dao-dac46afd",
+      "group": 1,
+      "kind": "battle",
+      "text": "Hàn Lập buộc phải ra mặt tại đại hội võ đạo của Thất Huyền Môn, đối đầu Giả Thiên Long và Kim Quang Thượng Nhân — một cao thủ khác giới tới quấy phá.",
+      "choices": [
+        {
+          "choiceId": "dai-hoi-vo-dao.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "dai-hoi-vo-dao.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ]
+      },
+      "locationId": "loc.that-huyen-mon",
+      "characterIds": [
+        "char.han-lap",
+        "char.gia-thien-long",
+        "char.kim-quang-thuong-nhan"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tran-dau-boss-70362950",
+      "group": 1,
+      "kind": "boss",
+      "text": "Hàn Lập dùng phi kiếm và thủ đoạn tàn khốc đánh bại Kim Quang Thượng Nhân, giết luôn Giả Thiên Long, khiến toàn bộ Thất Huyền Môn và Dã Lang Bang khiếp sợ.",
+      "choices": [
+        {
+          "choiceId": "tran-dau-boss.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "tran-dau-boss.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          1
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.that-huyen-mon",
+      "characterIds": [
+        "char.han-lap",
+        "char.gia-thien-long",
+        "char.kim-quang-thuong-nhan",
+        "char.vuong-tuyet-so"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Giả Thiên Long",
+        "enemies": [
+          "Giả Thiên Long",
+          "Kim Quang Thượng Nhân"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.tham-gia-thai-nam-2e82837b",
+      "group": 2,
+      "kind": "story",
+      "text": "Hàn Lập theo sư phụ tới Thái Nam Sơn dự Thái Nam Tiểu Hội, bắt đầu bước chân vào giới tu tiên chân chính.",
+      "choices": [
+        {
+          "choiceId": "tham-gia-thai-nam.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tham-gia-thai-nam.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.thai-nam-son",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon",
+        "char.le-phi-vu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.vao-hoang-phong-coc-3d24e079",
+      "group": 2,
+      "kind": "travel",
+      "text": "Hàn Lập tham gia chuyến thám hiểm cấm địa Hoàng Phong Cốc, nơi đầy yêu thú và linh dược quý.",
+      "choices": [
+        {
+          "choiceId": "vao-hoang-phong-coc.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "vao-hoang-phong-coc.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.hoang-phong-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon",
+        "char.le-phi-vu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.hoang-phong-coc"
+    },
+    {
+      "eventId": "ev.gap-nam-cung-f5716ee5",
+      "group": 2,
+      "kind": "social",
+      "text": "Trong Hoàng Phong Cốc, Hàn Lập gặp Nam Cung Uyển — tiểu thư của Yểm Nguyệt Tông, hai người kết giao trong hoàn cảnh hiểm nghèo.",
+      "choices": [
+        {
+          "choiceId": "gap-nam-cung.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-nam-cung.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.hoang-phong-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.nam-cung-uyen"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.sung-duc-co-7c8dcf8a",
+      "group": 2,
+      "kind": "trial",
+      "text": "Hàn Lập lần lượt đối đầu Huyết Thị, yêu thú khổng lồ và các đệ tử tông môn khác đang tranh đoạt linh dược trong cốc.",
+      "choices": [
+        {
+          "choiceId": "sung-duc-co.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "sung-duc-co.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.hoang-phong-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon",
+        "char.le-phi-vu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tranh-truc-co-dan-d4f01d2f",
+      "group": 2,
+      "kind": "cultivation",
+      "text": "Hàn Lập đánh cược tính mạng để giành Trúc Cơ Đan, dùng nó đột phá Trúc Cơ kỳ. Thành công giúp hắn chính thức bước vào hàng ngũ tu sĩ.",
+      "choices": [
+        {
+          "choiceId": "tranh-truc-co-dan.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tranh-truc-co-dan.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.hoang-phong-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon",
+        "char.le-phi-vu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tam-chuyen-trong-nguyen-9d013772",
+      "group": 2,
+      "kind": "cultivation",
+      "text": "Hàn Lập tu luyện công pháp Tam Chuyển Trọng Nguyên Công và tìm được Đại Diễn Quyết trong di sản của một tu sĩ đã khuất.",
+      "choices": [
+        {
+          "choiceId": "tam-chuyen-trong-nguyen.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tam-chuyen-trong-nguyen.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.hoang-phong-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon",
+        "char.le-phi-vu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.luyen-thanh-nguyen-88f9dea4",
+      "group": 2,
+      "kind": "cultivation",
+      "text": "Hàn Lập dồn tâm huyết luyện Thanh Nguyên Kiếm Quyết, kiếm mang từng tầng từng tầng tinh tiến, chuẩn bị cho đại chiến.",
+      "choices": [
+        {
+          "choiceId": "luyen-thanh-nguyen.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "luyen-thanh-nguyen.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.hoang-phong-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon",
+        "char.le-phi-vu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "inheritanceId": "inh.thanh-nguyen-kiem-quyet"
+    },
+    {
+      "eventId": "ev.hoi-ngu-lien-dien-745dd9d9",
+      "group": 2,
+      "kind": "social",
+      "text": "Hàn Lập tháp tùng Khúc Hồn tới hội nghị của Lục Liên Điện, kết giao với Phùng Tam Nương và các tu sĩ khác.",
+      "choices": [
+        {
+          "choiceId": "hoi-ngu-lien-dien.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "hoi-ngu-lien-dien.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ]
+      },
+      "locationId": "loc.luc-lien-dien",
+      "characterIds": [
+        "char.han-lap",
+        "char.khuc-hon",
+        "char.phung-tam-nuong"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tran-dau-co-truong-lao-da96b16b",
+      "group": 2,
+      "kind": "boss",
+      "text": "Cổ trưởng lão Lục Liên Điện truy sát Hàn Lập. Nhờ kiếm trận và mưu tính, Hàn Lập trảm sát được một tu sĩ Kết Đan kỳ, rồi bốn năm sau chính thức Kết Đan.",
+      "choices": [
+        {
+          "choiceId": "tran-dau-co-truong-lao.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "tran-dau-co-truong-lao.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          2
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.luc-lien-dien",
+      "characterIds": [
+        "char.han-lap",
+        "char.co-truong-lao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Cổ trưởng lão",
+        "enemies": [
+          "Cổ trưởng lão"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.ra-loan-tinh-hai-1ef9b9c7",
+      "group": 3,
+      "kind": "travel",
+      "text": "Kết Đan thành công, Hàn Lập rời Thiên Nam, vượt Loạn Tinh Hải đầy hiểm nguy để tìm cơ duyên tiến xa hơn.",
+      "choices": [
+        {
+          "choiceId": "ra-loan-tinh-hai.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "ra-loan-tinh-hai.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.loan-tinh-hai",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao",
+        "char.van-tu-nguyet"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.thien-tinh-thanh-61ed0121",
+      "group": 3,
+      "kind": "story",
+      "text": "Hàn Lập đặt chân tới Thiên Tinh Thành, gia nhập Nghịch Tinh Minh, bắt đầu thu thập tài nguyên và tin tức về Hư Thiên Điện.",
+      "choices": [
+        {
+          "choiceId": "thien-tinh-thanh.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thien-tinh-thanh.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.thien-tinh-thanh",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao",
+        "char.van-tu-nguyet"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.phong-kim-trung-ebb0f0c6",
+      "group": 3,
+      "kind": "reward",
+      "text": "Hàn Lập bắt được Phệ Kim Trùng và nuôi thành bầy trùng giết địch. Đây là át chủ bài quan trọng trong mọi trận chiến sau này.",
+      "choices": [
+        {
+          "choiceId": "phong-kim-trung.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "phong-kim-trung.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.loan-tinh-hai",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao",
+        "char.van-tu-nguyet"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.thi-luyen-thien-loi-truc-a5eda73d",
+      "group": 3,
+      "kind": "cultivation",
+      "text": "Hàn Lập tìm được Thiên Lôi Trúc, luyện chế pháp khí và tu luyện Thanh Trúc Phong Vân Kiếm.",
+      "choices": [
+        {
+          "choiceId": "thi-luyen-thien-loi-truc.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thi-luyen-thien-loi-truc.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.loan-tinh-hai",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao",
+        "char.van-tu-nguyet"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.vao-hu-thien-dien-fe81a3b4",
+      "group": 3,
+      "kind": "dungeon",
+      "text": "Hàn Lập tham gia chuyến thám hiểm Hư Thiên Điện — di tích của một tông môn cổ đại, nơi hội tụ đông đảo tu sĩ tranh đoạt cổ bảo.",
+      "choices": [
+        {
+          "choiceId": "vao-hu-thien-dien.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "vao-hu-thien-dien.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.hu-thien-dien",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao",
+        "char.van-tu-nguyet"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.hu-thien-dien"
+    },
+    {
+      "eventId": "ev.gap-nguyen-dao-358f0527",
+      "group": 3,
+      "kind": "social",
+      "text": "Trong Hư Thiên Điện, Hàn Lập gặp Nguyên Dao và giữ mối quan hệ phức tạp với nàng. Nàng cũng là một trong những người tranh đoạt cổ bảo.",
+      "choices": [
+        {
+          "choiceId": "gap-nguyen-dao.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-nguyen-dao.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.hu-thien-dien",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tranh-do-bao-dinh-86518b2c",
+      "group": 3,
+      "kind": "trial",
+      "text": "Hư Thiên Đỉnh — bảo vật chí bảo của Hư Thiên Điện — xuất hiện. Hàn Lập dùng mưu trí và thực lực để chiếm được nó, trở thành đích ngắm của cả chính đạo lẫn ma đạo.",
+      "choices": [
+        {
+          "choiceId": "tranh-do-bao-dinh.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tranh-do-bao-dinh.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.hu-thien-dien",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao",
+        "char.van-tu-nguyet"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.huyen-cot-truy-sat-9f222a26",
+      "group": 3,
+      "kind": "battle",
+      "text": "Huyền Cốt Thượng Nhân và Cực Âm Tổ Sư suốt nhiều năm truy lùng Hàn Lập để cướp Hư Thiên Đỉnh. Hắn liên tục phải bỏ chạy, ẩn mình.",
+      "choices": [
+        {
+          "choiceId": "huyen-cot-truy-sat.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "huyen-cot-truy-sat.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ]
+      },
+      "locationId": "loc.loan-tinh-hai",
+      "characterIds": [
+        "char.han-lap",
+        "char.huyen-cot",
+        "char.cuc-am-to-su"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.cat-anh-boss-ba7224c6",
+      "group": 3,
+      "kind": "boss",
+      "text": "Hàn Lập vượt qua Thiên kiếp, Kết Anh thành công, bước vào Nguyên Anh kỳ. Trong quá trình đó hắn còn có thêm đệ nhị Nguyên Anh.",
+      "choices": [
+        {
+          "choiceId": "cat-anh-boss.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "cat-anh-boss.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          3
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.loan-tinh-hai",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-dao",
+        "char.van-tu-nguyet"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Huyền Cốt Thượng Nhân",
+        "enemies": [
+          "Huyền Cốt Thượng Nhân",
+          "Cực Âm Tổ Sư"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.doi-dau-dai-dien-236ab380",
+      "group": 4,
+      "kind": "social",
+      "text": "Hàn Lập giao dịch với Đại Diễn Thần Quân, trao đổi Đại Diễn Quyết và học được nhiều bí thuật thần thức.",
+      "choices": [
+        {
+          "choiceId": "doi-dau-dai-dien.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "doi-dau-dai-dien.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ]
+      },
+      "locationId": "loc.truy-ma-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.dai-dien-than-quan"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.vao-truy-ma-coc-8623faa4",
+      "group": 4,
+      "kind": "dungeon",
+      "text": "Hàn Lập cùng các tu sĩ khác tham gia chuyến thám hiểm Trụy Ma Cốc, khu vực có cấm chế cực mạnh do cổ tu để lại.",
+      "choices": [
+        {
+          "choiceId": "vao-truy-ma-coc.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "vao-truy-ma-coc.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ]
+      },
+      "locationId": "loc.truy-ma-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.tu-linh",
+        "char.nguyen-dao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.truy-ma-coc"
+    },
+    {
+      "eventId": "ev.gap-van-lo-af74d4f0",
+      "group": 4,
+      "kind": "social",
+      "text": "Trong Trụy Ma Cốc, Hàn Lập gặp Vân Lộ và cùng nàng vượt qua nhiều hiểm cảnh.",
+      "choices": [
+        {
+          "choiceId": "gap-van-lo.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-van-lo.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ]
+      },
+      "locationId": "loc.truy-ma-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.van-lo"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.thu-phuc-thien-lan-82061aa7",
+      "group": 4,
+      "kind": "reward",
+      "text": "Hàn Lập thu được Thiên Lan Thú, một yêu thú cấp cao từng là khí linh của Hư Thiên Đỉnh, nay đi theo hắn như một trợ thủ đắc lực.",
+      "choices": [
+        {
+          "choiceId": "thu-phuc-thien-lan.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thu-phuc-thien-lan.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ]
+      },
+      "locationId": "loc.truy-ma-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.thien-lan-thu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.mieu-huyen-mau-hoa-anh-433ee61b",
+      "group": 4,
+      "kind": "cultivation",
+      "text": "Hàn Lập luyện Huyền Mẫu Hóa Anh Đại Pháp, tạo ra đệ nhị Nguyên Anh, tăng thêm một tầng bảo hiểm cho bản thân.",
+      "choices": [
+        {
+          "choiceId": "mieu-huyen-mau-hoa-anh.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "mieu-huyen-mau-hoa-anh.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ]
+      },
+      "locationId": "loc.truy-ma-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.tu-linh",
+        "char.nguyen-dao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "inheritanceId": "inh.huyen-mau-hoa-anh"
+    },
+    {
+      "eventId": "ev.dai-tien-hoang-trieu-6aba508a",
+      "group": 4,
+      "kind": "story",
+      "text": "Hàn Lập đặt chân vào phạm vi thế lực Đại Tấn, nơi các tông môn tranh đoạt cổ bảo và tin đồn về Hóa Thần lan truyền khắp nơi.",
+      "choices": [
+        {
+          "choiceId": "dai-tien-hoang-trieu.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "dai-tien-hoang-trieu.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ]
+      },
+      "locationId": "loc.dai-tan",
+      "characterIds": [
+        "char.han-lap",
+        "char.tu-linh",
+        "char.nguyen-dao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.gap-co-ma-de15d601",
+      "group": 4,
+      "kind": "battle",
+      "text": "Hàn Lập đụng độ Cổ Ma phân hồn, kẻ có thực lực cực mạnh và mưu đồ chiếm đoạt bảo vật.",
+      "choices": [
+        {
+          "choiceId": "gap-co-ma.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-co-ma.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ]
+      },
+      "locationId": "loc.truy-ma-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.co-ma"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.dai-chien-truy-ma-784e096e",
+      "group": 4,
+      "kind": "boss",
+      "text": "Trận chiến cuối cùng trong Trụy Ma Cốc nổ ra. Hàn Lập hợp sức cùng các đồng đạo đánh bại Cổ Ma phân hồn, giành chiến thắng quyết định.",
+      "choices": [
+        {
+          "choiceId": "dai-chien-truy-ma.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "dai-chien-truy-ma.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          4
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.truy-ma-coc",
+      "characterIds": [
+        "char.han-lap",
+        "char.co-ma"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Cổ Ma",
+        "enemies": [
+          "Cổ Ma",
+          "Cổ Ma phân hồn"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.thu-do-hoa-than-f95d2037",
+      "group": 5,
+      "kind": "cultivation",
+      "text": "Hàn Lập rời Đại Tấn, tới Côn Ngô Sơn tìm cơ duyên đột phá Hóa Thần kỳ sau nhiều năm bị kẹt ở Nguyên Anh.",
+      "choices": [
+        {
+          "choiceId": "thu-do-hoa-than.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thu-do-hoa-than.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          5
+        ]
+      },
+      "locationId": "loc.con-ngo-son",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-sat-thanh-to",
+        "char.thien-lan-thu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.vao-con-ngo-dien-9c38fa89",
+      "group": 5,
+      "kind": "dungeon",
+      "text": "Hàn Lập vượt bao cấm chế, tiến vào Côn Ngô Điện — di tích của một đại tông môn cổ đại trên Côn Ngô Sơn.",
+      "choices": [
+        {
+          "choiceId": "vao-con-ngo-dien.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "vao-con-ngo-dien.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          5
+        ]
+      },
+      "locationId": "loc.con-ngo-son",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-sat-thanh-to",
+        "char.thien-lan-thu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.con-ngo-dien"
+    },
+    {
+      "eventId": "ev.trang-ma-thap-a4c82550",
+      "group": 5,
+      "kind": "trial",
+      "text": "Hàn Lập tiến vào Trấn Ma Tháp, nơi giam giữ nhiều cổ ma và bí mật từ thời thượng cổ.",
+      "choices": [
+        {
+          "choiceId": "trang-ma-thap.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "trang-ma-thap.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          5
+        ]
+      },
+      "locationId": "loc.trang-ma-thap",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-sat-thanh-to",
+        "char.thien-lan-thu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.gap-nguyen-sat-a50e3af0",
+      "group": 5,
+      "kind": "battle",
+      "text": "Hàn Lập đối đầu Nguyên Sát Thánh Tổ, một trong những tồn tại mạnh nhất còn sót lại trong Côn Ngô Sơn.",
+      "choices": [
+        {
+          "choiceId": "gap-nguyen-sat.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-nguyen-sat.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          5
+        ]
+      },
+      "locationId": "loc.con-ngo-son",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-sat-thanh-to"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.ngu-ma-hop-the-cf650d64",
+      "group": 5,
+      "kind": "battle",
+      "text": "Năm thế lực ma đạo hợp thể, vây công Hàn Lập tại Côn Ngô Sơn. Hắn phải dốc toàn lực mới thoát được.",
+      "choices": [
+        {
+          "choiceId": "ngu-ma-hop-the.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "ngu-ma-hop-the.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          5
+        ]
+      },
+      "locationId": "loc.con-ngo-son",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-sat-thanh-to",
+        "char.thien-lan-thu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.dai-chien-con-ngo-64ae7e01",
+      "group": 5,
+      "kind": "boss",
+      "text": "Hàn Lập đánh bại kẻ thù mạnh nhất ở Côn Ngô Sơn, sau đó tới Nguyên Từ Sơn tìm cơ duyên đột phá Hóa Thần.",
+      "choices": [
+        {
+          "choiceId": "dai-chien-con-ngo.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "dai-chien-con-ngo.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          5
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.con-ngo-son",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-sat-thanh-to",
+        "char.thien-lan-thu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Nguyên Sát Thánh Tổ",
+        "enemies": [
+          "Nguyên Sát Thánh Tổ",
+          "Ma tu Hóa Thần"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.phi-thang-thien-uyen-e63658e2",
+      "group": 6,
+      "kind": "travel",
+      "text": "Hàn Lập phi thăng lên Linh Giới, tới Thiên Uyên Thành — thành trì của các tu sĩ phi thăng — và gia nhập Thiên Uyên Vệ.",
+      "choices": [
+        {
+          "choiceId": "phi-thang-thien-uyen.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "phi-thang-thien-uyen.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          6
+        ]
+      },
+      "locationId": "loc.thien-uyen-thanh",
+      "characterIds": [
+        "char.han-lap",
+        "char.bang-phuong",
+        "char.huyet-giao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tranh-linh-dia-071fe603",
+      "group": 6,
+      "kind": "trial",
+      "text": "Hàn Lập tranh đoạt được một linh địa ở Thúy Lang Sơn, dựng động phủ và bắt đầu tu luyện tại Linh Giới.",
+      "choices": [
+        {
+          "choiceId": "tranh-linh-dia.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tranh-linh-dia.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          6
+        ]
+      },
+      "locationId": "loc.thien-uyen-thanh",
+      "characterIds": [
+        "char.han-lap",
+        "char.bang-phuong",
+        "char.huyet-giao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.gap-bang-phuong-fc201f1f",
+      "group": 6,
+      "kind": "social",
+      "text": "Hàn Lập phát hiện Băng Phượng — một tồn tại cấp cao ẩn mình trong cơ thể mình, dần dà trở thành đồng minh không thể thiếu.",
+      "choices": [
+        {
+          "choiceId": "gap-bang-phuong.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-bang-phuong.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          6
+        ]
+      },
+      "locationId": "loc.thien-uyen-thanh",
+      "characterIds": [
+        "char.han-lap",
+        "char.bang-phuong"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.vao-dia-uyen-bd89794e",
+      "group": 6,
+      "kind": "dungeon",
+      "text": "Hàn Lập nhận nhiệm vụ tiến vào Địa Uyên — vùng đất tối tăm dưới lòng đất đầy yêu thú và ma vật.",
+      "choices": [
+        {
+          "choiceId": "vao-dia-uyen.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "vao-dia-uyen.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          6
+        ]
+      },
+      "locationId": "loc.dia-uyen",
+      "characterIds": [
+        "char.han-lap",
+        "char.bang-phuong",
+        "char.huyet-giao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.dia-uyen"
+    },
+    {
+      "eventId": "ev.doi-dau-huyet-giao-859eeccb",
+      "group": 6,
+      "kind": "battle",
+      "text": "Hàn Lập chạm trán Huyết Giao — yêu vật cấp Luyện Hư cao giai, kẻ mà chủ nhân là một tồn tại Hợp Thể kỳ.",
+      "choices": [
+        {
+          "choiceId": "doi-dau-huyet-giao.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "doi-dau-huyet-giao.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          6
+        ]
+      },
+      "locationId": "loc.thien-uyen-thanh",
+      "characterIds": [
+        "char.han-lap",
+        "char.huyet-giao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.hoa-than-thanh-nguyen-6f7622aa",
+      "group": 6,
+      "kind": "cultivation",
+      "text": "Hàn Lập lĩnh ngộ được Tân Thanh Nguyên Kiếm Quyết, tu vi tăng mạnh sau trận chiến Địa Uyên.",
+      "choices": [
+        {
+          "choiceId": "hoa-than-thanh-nguyen.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "hoa-than-thanh-nguyen.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          6
+        ]
+      },
+      "locationId": "loc.dia-uyen",
+      "characterIds": [
+        "char.han-lap",
+        "char.bang-phuong",
+        "char.huyet-giao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.dai-chien-dia-uyen-4f8c64d0",
+      "group": 6,
+      "kind": "boss",
+      "text": "Hàn Lập vượt qua Thiên kiếp Luyện Hư và trận chiến cuối cùng tại Địa Uyên, đột phá Luyện Hư kỳ, đánh bại Huyết Giao và phe cánh của nó.",
+      "choices": [
+        {
+          "choiceId": "dai-chien-dia-uyen.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "dai-chien-dia-uyen.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          6
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.dia-uyen",
+      "characterIds": [
+        "char.han-lap",
+        "char.huyet-giao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Huyết Giao",
+        "enemies": [
+          "Huyết Giao",
+          "Cự yêu Hợp Thể"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.gap-thien-co-tu-821eb544",
+      "group": 7,
+      "kind": "social",
+      "text": "Hàn Lập gặp Thiên Cơ Tử, một tu sĩ Hợp Thể kỳ đã đứng ra bảo hộ và giúp đỡ hắn trong nhiều chuyến đi.",
+      "choices": [
+        {
+          "choiceId": "gap-thien-co-tu.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-thien-co-tu.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          7
+        ]
+      },
+      "locationId": "loc.quang-han-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.thien-co-tu"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.vao-quang-han-f1b55747",
+      "group": 7,
+      "kind": "travel",
+      "text": "Hàn Lập cùng đồng đội tiến vào Quảng Hàn Giới — bí cảnh khép kín, nơi chứa nhiều cơ duyên lẫn hiểm nguy.",
+      "choices": [
+        {
+          "choiceId": "vao-quang-han.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "vao-quang-han.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          7
+        ]
+      },
+      "locationId": "loc.quang-han-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.thien-co-tu",
+        "char.huyen-thien-chi-bao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.quang-han-gioi"
+    },
+    {
+      "eventId": "ev.gap-bang-phuong-05abd085",
+      "group": 7,
+      "kind": "battle",
+      "text": "Tại Quảng Hàn Giới, Băng Phượng hồi phục thực lực, đối đầu với các đối thủ mạnh trong giới.",
+      "choices": [
+        {
+          "choiceId": "gap-bang-phuong.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-bang-phuong.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          7
+        ]
+      },
+      "locationId": "loc.quang-han-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.thien-co-tu",
+        "char.huyen-thien-chi-bao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.thu-huyen-thien-8e200666",
+      "group": 7,
+      "kind": "reward",
+      "text": "Hàn Lập thu được Huyền Thiên Chi Bảo — một mảnh bảo vật cấp Chân Linh đã bị tàn khuyết, trở thành át chủ bài mới của hắn.",
+      "choices": [
+        {
+          "choiceId": "thu-huyen-thien.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thu-huyen-thien.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          7
+        ]
+      },
+      "locationId": "loc.quang-han-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.huyen-thien-chi-bao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.huyen-thien-luyen-khi-f2fa4713",
+      "group": 7,
+      "kind": "cultivation",
+      "text": "Hàn Lập lĩnh ngộ Huyền Thiên Luyện Khí Thuật, tinh luyện bảo vật và tu vi lên một tầm cao mới.",
+      "choices": [
+        {
+          "choiceId": "huyen-thien-luyen-khi.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "huyen-thien-luyen-khi.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          7
+        ]
+      },
+      "locationId": "loc.quang-han-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.thien-co-tu",
+        "char.huyen-thien-chi-bao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "inheritanceId": "inh.huyen-thien-luyen-khi"
+    },
+    {
+      "eventId": "ev.quang-han-nghi-3bba72df",
+      "group": 7,
+      "kind": "dungeon",
+      "text": "Hàn Lập tìm hiểu về Quảng Hàn Nghi và những bí mật của giới này, chuẩn bị cho trận chiến lớn nhất.",
+      "choices": [
+        {
+          "choiceId": "quang-han-nghi.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "quang-han-nghi.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          7
+        ]
+      },
+      "locationId": "loc.quang-han-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.thien-co-tu",
+        "char.huyen-thien-chi-bao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.dai-chien-ho-the-b7d363cb",
+      "group": 7,
+      "kind": "boss",
+      "text": "Trải qua nhiều trận chiến tại Quảng Hàn Giới, Hàn Lập vượt qua Thiên kiếp Hợp Thể, chính thức bước vào Hợp Thể kỳ.",
+      "choices": [
+        {
+          "choiceId": "dai-chien-ho-the.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "dai-chien-ho-the.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          7
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.quang-han-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.thien-co-tu",
+        "char.huyen-thien-chi-bao"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Cự thú Quảng Hàn",
+        "enemies": [
+          "Cự thú Quảng Hàn",
+          "Tu sĩ Hợp Thể đối thủ"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.niet-ban-thanh-the-f3626d05",
+      "group": 8,
+      "kind": "cultivation",
+      "text": "Hàn Lập tu luyện Niết Bàn Thánh Linh Đại Pháp, luyện thành Niết Bàn Thánh Thể — thể chất vô cùng bền bỉ giúp hắn trụ vững trước đại địch.",
+      "choices": [
+        {
+          "choiceId": "niet-ban-thanh-the.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "niet-ban-thanh-the.be-quan",
+          "text": "Bế quan đột phá"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          8
+        ]
+      },
+      "locationId": "loc.thien-uyen",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-yem",
+        "char.bach-thich"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "inheritanceId": "inh.niet-ban-thanh-the"
+    },
+    {
+      "eventId": "ev.dai-chien-thien-uyen-2801bfc4",
+      "group": 8,
+      "kind": "battle",
+      "text": "Đại chiến Thiên Uyên bùng nổ. Hàn Lập cùng các đồng đạo chiến đấu chống lại thế lực Ma tộc xâm lấn, đây là trận chiến quyết định cho cả Thiên Uyên.",
+      "choices": [
+        {
+          "choiceId": "dai-chien-thien-uyen.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "dai-chien-thien-uyen.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          8
+        ]
+      },
+      "locationId": "loc.thien-uyen",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-yem",
+        "char.bach-thich"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.thanh-long-65bdd069",
+      "group": 8,
+      "kind": "battle",
+      "text": "Hàn Lập đối đầu Thanh Long — một tồn tại cấp cao của Ma tộc, kẻ đã gây ra nhiều tổn thất cho quân Nhân tộc.",
+      "choices": [
+        {
+          "choiceId": "thanh-long.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thanh-long.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          8
+        ]
+      },
+      "locationId": "loc.thien-uyen",
+      "characterIds": [
+        "char.han-lap",
+        "char.thanh-long"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.khong-linh-dao-eee0f156",
+      "group": 8,
+      "kind": "story",
+      "text": "Hàn Lập trú ẩn tại Khổ Linh Đảo, nơi linh khí dồi dào. Hắn bị Nguyên Yểm Thánh Tổ và các Thánh Tổ khác vây quanh Lôi Hải.",
+      "choices": [
+        {
+          "choiceId": "khong-linh-dao.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "khong-linh-dao.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          8
+        ]
+      },
+      "locationId": "loc.kho-linh-dao",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-yem"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.kho-linh-dao"
+    },
+    {
+      "eventId": "ev.doi-dau-nguyen-yem-b8f85a6e",
+      "group": 8,
+      "kind": "battle",
+      "text": "Nguyên Yểm Thánh Tổ ban lệnh Diệt Tiên, truy sát Hàn Lập khắp Ma Giới. Hắn phải dùng mọi thủ đoạn để tồn tại.",
+      "choices": [
+        {
+          "choiceId": "doi-dau-nguyen-yem.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "doi-dau-nguyen-yem.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          8
+        ]
+      },
+      "locationId": "loc.thien-uyen",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-yem"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.dai-chien-loi-hai-df83bf9b",
+      "group": 8,
+      "kind": "boss",
+      "text": "Hàn Lập vượt Lôi Hải, thoát khỏi vòng vây của Nguyên Yểm, đồng thời đột phá Đại Thừa kỳ, bắt đầu bước vào hàng ngũ đỉnh phong của Linh Giới.",
+      "choices": [
+        {
+          "choiceId": "dai-chien-loi-hai.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "dai-chien-loi-hai.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          8
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.loi-hai",
+      "characterIds": [
+        "char.han-lap",
+        "char.nguyen-yem"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Nguyên Yểm Thánh Tổ",
+        "enemies": [
+          "Nguyên Yểm Thánh Tổ",
+          "Thanh Long",
+          "Ma tộc Thánh Tổ"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.vao-hac-ho-f41d680c",
+      "group": 9,
+      "kind": "travel",
+      "text": "Hàn Lập đặt chân tới Hắc Hồ Thành, một thành trì trong Ma Giới, chuẩn bị cho cuộc chiến chống lại Minh Trùng.",
+      "choices": [
+        {
+          "choiceId": "vao-hac-ho.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "vao-hac-ho.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          9
+        ]
+      },
+      "locationId": "loc.ma-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.ta-lien-thanh-to",
+        "char.minh-trung-chi-mau"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.gap-ta-lien-641e52fb",
+      "group": 9,
+      "kind": "battle",
+      "text": "Hàn Lập đối đầu Tà Liên Thánh Tổ — một trong những Thánh Tổ mạnh nhất Ma Giới, kẻ có mưu đồ riêng với Minh Trùng Chi Mẫu.",
+      "choices": [
+        {
+          "choiceId": "gap-ta-lien.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-ta-lien.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          9
+        ]
+      },
+      "locationId": "loc.ma-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.ta-lien-thanh-to",
+        "char.minh-trung-chi-mau"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.minh-trung-0923e4af",
+      "group": 9,
+      "kind": "battle",
+      "text": "Minh Trùng tràn lan khắp Ma Giới, tàn phá mọi thứ trên đường đi. Hàn Lập cùng đồng đội phải ngăn chặn chúng.",
+      "choices": [
+        {
+          "choiceId": "minh-trung.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "minh-trung.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          9
+        ]
+      },
+      "locationId": "loc.ma-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.ta-lien-thanh-to",
+        "char.minh-trung-chi-mau"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tieu-tu-la-gioi-cc6bc3d7",
+      "group": 9,
+      "kind": "dungeon",
+      "text": "Hàn Lập tiến vào Tiểu Tu La Giới — nơi giam giữ những tồn tại cực kỳ nguy hiểm. Tại đây, hắn gặp lại Mạc Giản Ly và Hắc Lân.",
+      "choices": [
+        {
+          "choiceId": "tieu-tu-la-gioi.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tieu-tu-la-gioi.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          9
+        ]
+      },
+      "locationId": "loc.tieu-tu-la-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.hac-lan",
+        "char.mac-gian-ly"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.tieu-tu-la-gioi"
+    },
+    {
+      "eventId": "ev.tran-chien-tu-la-be9b6df0",
+      "group": 9,
+      "kind": "battle",
+      "text": "Trận chiến Tu La nổ ra, Hàn Lập cùng đồng đội đối đầu các thế lực Ma tộc hùng mạnh nhất trong Tiểu Tu La Giới.",
+      "choices": [
+        {
+          "choiceId": "tran-chien-tu-la.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tran-chien-tu-la.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          9
+        ]
+      },
+      "locationId": "loc.tieu-tu-la-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.ta-lien-thanh-to",
+        "char.minh-trung-chi-mau"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.dai-chien-ma-gioi-010f6a76",
+      "group": 9,
+      "kind": "boss",
+      "text": "Hàn Lập và đồng đội liên thủ đánh bại Minh Trùng Chi Mẫu, chấm dứt mối họa lớn nhất của Ma Giới. Trận chiến đánh dấu bước ngoặt cho hành trình Độ Kiếp của hắn.",
+      "choices": [
+        {
+          "choiceId": "dai-chien-ma-gioi.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "dai-chien-ma-gioi.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          9
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.ma-gioi",
+      "characterIds": [
+        "char.han-lap",
+        "char.minh-trung-chi-mau"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Minh Trùng Chi Mẫu",
+        "enemies": [
+          "Minh Trùng Chi Mẫu",
+          "Tà Liên Thánh Tổ"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.tran-hai-cung-bd003eff",
+      "group": 10,
+      "kind": "dungeon",
+      "text": "Hàn Lập tìm đến Trấn Hải Cung, di tích thượng cổ còn sót lại trên biển, nơi lưu giữ nhiều bảo vật và bí mật.",
+      "choices": [
+        {
+          "choiceId": "tran-hai-cung.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "tran-hai-cung.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          10
+        ]
+      },
+      "locationId": "loc.tran-hai-cung",
+      "characterIds": [
+        "char.han-lap",
+        "char.ma-luong",
+        "char.hien-cuu-linh"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.thien-ngoai-thien-4de91a61",
+      "group": 10,
+      "kind": "dungeon",
+      "text": "Hàn Lập tiến vào Thiên Ngoại Thiên — không gian thượng cổ ẩn giấu nhiều truyền thừa và cơ duyên phi thăng.",
+      "choices": [
+        {
+          "choiceId": "thien-ngoai-thien.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "thien-ngoai-thien.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          10
+        ]
+      },
+      "locationId": "loc.thien-ngoai-thien",
+      "characterIds": [
+        "char.han-lap",
+        "char.ma-luong",
+        "char.hien-cuu-linh"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ],
+      "secretRealmId": "sec.thien-ngoai-thien"
+    },
+    {
+      "eventId": "ev.gap-ma-luong-53aecb9c",
+      "group": 10,
+      "kind": "battle",
+      "text": "Hàn Lập đối đầu Mã Lương — một nhân vật bí ẩn có thân phận Chân Tiên, kẻ nắm giữ nhiều bí mật về phi thăng.",
+      "choices": [
+        {
+          "choiceId": "gap-ma-luong.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "gap-ma-luong.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          10
+        ]
+      },
+      "locationId": "loc.thien-ngoai-thien",
+      "characterIds": [
+        "char.han-lap",
+        "char.ma-luong"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.hien-cuu-linh-aecc6756",
+      "group": 10,
+      "kind": "social",
+      "text": "Hàn Lập liên hệ với Hiên Cửu Linh và các tồn tại mạnh khác, chuẩn bị cho cuộc chiến cuối cùng trước khi phi thăng.",
+      "choices": [
+        {
+          "choiceId": "hien-cuu-linh.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "hien-cuu-linh.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          10
+        ]
+      },
+      "locationId": "loc.thien-ngoai-thien",
+      "characterIds": [
+        "char.han-lap",
+        "char.hien-cuu-linh"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.long-dao-b08e515f",
+      "group": 10,
+      "kind": "travel",
+      "text": "Hàn Lập tới Long Đảo, nơi hội tụ những cường giả đỉnh phong của Linh Giới.",
+      "choices": [
+        {
+          "choiceId": "long-dao.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "long-dao.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          10
+        ]
+      },
+      "locationId": "loc.long-dao",
+      "characterIds": [
+        "char.han-lap",
+        "char.ma-luong",
+        "char.hien-cuu-linh"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    },
+    {
+      "eventId": "ev.tran-tien-boss-fe0d45c1",
+      "group": 10,
+      "kind": "boss",
+      "text": "Hàn Lập dùng Chưởng Thiên Bình và toàn bộ thực lực đánh bại Mã Lương, hình thành Chân Tiên chi thân. Sau đó hắn trở thành Đệ Nhất Đại Thừa của Linh Giới.",
+      "choices": [
+        {
+          "choiceId": "tran-tien-boss.tien-hanh",
+          "text": "Quyết chiến"
+        },
+        {
+          "choiceId": "tran-tien-boss.danh-thuc",
+          "text": "Thức tỉnh toàn lực"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          10
+        ],
+        "boss": true,
+        "requiresPeakCultivation": true
+      },
+      "locationId": "loc.thien-ngoai-thien",
+      "characterIds": [
+        "char.han-lap",
+        "char.ma-luong"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin",
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ],
+      "boss": {
+        "name": "Mã Lương",
+        "enemies": [
+          "Mã Lương",
+          "Chân Tiên"
+        ]
+      }
+    },
+    {
+      "eventId": "ev.dai-ket-cuc-a1a2dc6f",
+      "group": 10,
+      "kind": "ending",
+      "text": "Sau khi trải qua kiếp phi thăng, Hàn Lập chính thức phi thăng lên Tiên Giới, khép lại con đường tu tiên từ một thiếu niên phàm nhân tới chân tiên. — ĐẠI KẾT CỤC —",
+      "choices": [
+        {
+          "choiceId": "dai-ket-cuc.tien-hanh",
+          "text": "Tiến hành"
+        },
+        {
+          "choiceId": "dai-ket-cuc.tham-do",
+          "text": "Thăm dò trước"
+        }
+      ],
+      "unlock": {
+        "groups": [
+          10
+        ]
+      },
+      "locationId": "loc.thien-ngoai-thien",
+      "characterIds": [
+        "char.han-lap",
+        "char.ma-luong",
+        "char.hien-cuu-linh"
+      ],
+      "rewardIds": [
+        "reward.tu-vi",
+        "reward.linh-thach",
+        "reward.uy-tin"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "char.han-lap",
+      "name": "Hàn Lập",
+      "firstChapter": 1,
+      "mentions": 51377
+    },
+    {
+      "id": "char.truong-lang",
+      "name": "Trưởng làng họ Trương",
+      "firstChapter": 1,
+      "mentions": 7
+    },
+    {
+      "id": "char.mac-cu-nhan",
+      "name": "Mặc Cư Nhân",
+      "firstChapter": 29,
+      "mentions": 11
+    },
+    {
+      "id": "char.le-phi-vu",
+      "name": "Lệ Phi Vũ",
+      "firstChapter": 21,
+      "mentions": 269
+    },
+    {
+      "id": "char.khuc-hon",
+      "name": "Khúc Hồn",
+      "firstChapter": 64,
+      "mentions": 613
+    },
+    {
+      "id": "char.gia-thien-long",
+      "name": "Giả Thiên Long",
+      "firstChapter": 38,
+      "mentions": 110
+    },
+    {
+      "id": "char.kim-quang-thuong-nhan",
+      "name": "Kim Quang Thượng Nhân",
+      "firstChapter": 82,
+      "mentions": 46
+    },
+    {
+      "id": "char.vuong-tuyet-so",
+      "name": "Vương Tuyệt Sở",
+      "firstChapter": 82,
+      "mentions": 51
+    },
+    {
+      "id": "char.vuong-ho-phap",
+      "name": "Vương hộ pháp",
+      "firstChapter": 2,
+      "mentions": 13
+    },
+    {
+      "id": "char.nam-cung-uyen",
+      "name": "Nam Cung Uyển",
+      "firstChapter": 209,
+      "mentions": 469
+    },
+    {
+      "id": "char.co-truong-lao",
+      "name": "Cổ trưởng lão",
+      "firstChapter": 379,
+      "mentions": 43
+    },
+    {
+      "id": "char.phung-tam-nuong",
+      "name": "Phùng Tam Nương",
+      "firstChapter": 379,
+      "mentions": 43
+    },
+    {
+      "id": "char.nguyen-dao",
+      "name": "Nguyên Dao",
+      "firstChapter": 375,
+      "mentions": 528
+    },
+    {
+      "id": "char.van-tu-nguyet",
+      "name": "Văn Tư Nguyệt",
+      "firstChapter": 430,
+      "mentions": 151
+    },
+    {
+      "id": "char.tu-linh",
+      "name": "Tử Linh tiên tử",
+      "firstChapter": 18,
+      "mentions": 687
+    },
+    {
+      "id": "char.huyen-cot",
+      "name": "Huyền Cốt Thượng Nhân",
+      "firstChapter": 428,
+      "mentions": 412
+    },
+    {
+      "id": "char.cuc-am-to-su",
+      "name": "Cực Âm Tổ Sư",
+      "firstChapter": 426,
+      "mentions": 47
+    },
+    {
+      "id": "char.dai-dien-than-quan",
+      "name": "Đại Diễn Thần Quân",
+      "firstChapter": 798,
+      "mentions": 337
+    },
+    {
+      "id": "char.co-ma",
+      "name": "Cổ Ma",
+      "firstChapter": 800,
+      "mentions": 447
+    },
+    {
+      "id": "char.van-lo",
+      "name": "Vân Lộ",
+      "firstChapter": 756,
+      "mentions": 23
+    },
+    {
+      "id": "char.thien-lan-thu",
+      "name": "Thiên Lan Thú",
+      "firstChapter": 358,
+      "mentions": 45
+    },
+    {
+      "id": "char.nguyen-sat-thanh-to",
+      "name": "Nguyên Sát Thánh Tổ",
+      "firstChapter": 1020,
+      "mentions": 66
+    },
+    {
+      "id": "char.ngan-nguyet",
+      "name": "Ngân Nguyệt",
+      "firstChapter": 615,
+      "mentions": 1079
+    },
+    {
+      "id": "char.bang-phuong",
+      "name": "Băng Phượng",
+      "firstChapter": 1086,
+      "mentions": 398
+    },
+    {
+      "id": "char.huyet-giao",
+      "name": "Huyết Giao",
+      "firstChapter": 1453,
+      "mentions": 68
+    },
+    {
+      "id": "char.thien-co-tu",
+      "name": "Thiên Cơ Tử",
+      "firstChapter": 1593,
+      "mentions": 151
+    },
+    {
+      "id": "char.huyen-thien-chi-bao",
+      "name": "Huyền Thiên Chi Bảo",
+      "firstChapter": 1251,
+      "mentions": 217
+    },
+    {
+      "id": "char.nguyen-yem",
+      "name": "Nguyên Yểm Thánh Tổ",
+      "firstChapter": 2092,
+      "mentions": 196
+    },
+    {
+      "id": "char.bach-thich",
+      "name": "Bạch Thích",
+      "firstChapter": 2016,
+      "mentions": 58
+    },
+    {
+      "id": "char.thanh-long",
+      "name": "Thanh Long",
+      "firstChapter": 1904,
+      "mentions": 323
+    },
+    {
+      "id": "char.mac-gian-ly",
+      "name": "Mạc Giản Ly",
+      "firstChapter": 1773,
+      "mentions": 429
+    },
+    {
+      "id": "char.ta-lien-thanh-to",
+      "name": "Tà Liên Thánh Tổ",
+      "firstChapter": 2218,
+      "mentions": 18
+    },
+    {
+      "id": "char.minh-trung-chi-mau",
+      "name": "Minh Trùng Chi Mẫu",
+      "firstChapter": 2130,
+      "mentions": 247
+    },
+    {
+      "id": "char.hac-lan",
+      "name": "Hắc Lân",
+      "firstChapter": 204,
+      "mentions": 96
+    },
+    {
+      "id": "char.ma-luong",
+      "name": "Mã Lương",
+      "firstChapter": 2276,
+      "mentions": 186
+    },
+    {
+      "id": "char.hien-cuu-linh",
+      "name": "Hiên Cửu Linh",
+      "firstChapter": 2415,
+      "mentions": 27
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc.thanh-nguu-tran",
+      "name": "Thanh Ngưu Trấn",
+      "group": 1,
+      "anchor": "Thanh Ngưu Trấn",
+      "mentions": 7
+    },
+    {
+      "id": "loc.thai-ha-son",
+      "name": "Thái Hà Sơn",
+      "group": 1,
+      "anchor": "Thái Hà Sơn",
+      "mentions": 17
+    },
+    {
+      "id": "loc.that-huyen-mon",
+      "name": "Thất Huyền Môn",
+      "group": 1,
+      "anchor": "Thất Huyền Môn",
+      "mentions": 169
+    },
+    {
+      "id": "loc.hoang-phong-coc",
+      "name": "Hoàng Phong Cốc",
+      "group": 2,
+      "anchor": "Hoàng Phong Cốc",
+      "mentions": 243
+    },
+    {
+      "id": "loc.thai-nam-son",
+      "name": "Thái Nam Sơn",
+      "group": 2,
+      "anchor": "Thái Nam Sơn",
+      "mentions": 10
+    },
+    {
+      "id": "loc.bach-duoc-vien",
+      "name": "Bách Dược Viên",
+      "group": 2,
+      "anchor": "Bách Dược Viên",
+      "mentions": 25
+    },
+    {
+      "id": "loc.luc-lien-dien",
+      "name": "Lục Liên Điện",
+      "group": 2,
+      "anchor": "Lục Liên Điện",
+      "mentions": 34
+    },
+    {
+      "id": "loc.loan-tinh-hai",
+      "name": "Loạn Tinh Hải",
+      "group": 3,
+      "anchor": "Loạn Tinh Hải",
+      "mentions": 121
+    },
+    {
+      "id": "loc.thien-tinh-thanh",
+      "name": "Thiên Tinh Thành",
+      "group": 3,
+      "anchor": "Thiên Tinh Thành",
+      "mentions": 110
+    },
+    {
+      "id": "loc.hu-thien-dien",
+      "name": "Hư Thiên Điện",
+      "group": 3,
+      "anchor": "Hư Thiên Điện",
+      "mentions": 114
+    },
+    {
+      "id": "loc.truy-ma-coc",
+      "name": "Trụy Ma Cốc",
+      "group": 4,
+      "anchor": "Trụy Ma Cốc",
+      "mentions": 254
+    },
+    {
+      "id": "loc.dai-tan",
+      "name": "Đại Tấn",
+      "group": 4,
+      "anchor": "Đại Tấn",
+      "mentions": 214
+    },
+    {
+      "id": "loc.thien-nam",
+      "name": "Thiên Nam",
+      "group": 4,
+      "anchor": "Thiên Nam",
+      "mentions": 323
+    },
+    {
+      "id": "loc.con-ngo-son",
+      "name": "Côn Ngô Sơn",
+      "group": 5,
+      "anchor": "Côn Ngô Sơn",
+      "mentions": 111
+    },
+    {
+      "id": "loc.con-ngo-dien",
+      "name": "Côn Ngô Điện",
+      "group": 5,
+      "anchor": "Côn Ngô Điện",
+      "mentions": 48
+    },
+    {
+      "id": "loc.trang-ma-thap",
+      "name": "Trấn Ma Tháp",
+      "group": 5,
+      "anchor": "Trấn Ma Tháp",
+      "mentions": 47
+    },
+    {
+      "id": "loc.nguyen-tu-son",
+      "name": "Nguyên Từ Sơn",
+      "group": 5,
+      "anchor": "Nguyên Từ Sơn",
+      "mentions": 54
+    },
+    {
+      "id": "loc.thien-uyen-thanh",
+      "name": "Thiên Uyên Thành",
+      "group": 6,
+      "anchor": "Thiên Uyên Thành",
+      "mentions": 176
+    },
+    {
+      "id": "loc.dia-uyen",
+      "name": "Địa Uyên",
+      "group": 6,
+      "anchor": "Địa Uyên",
+      "mentions": 154
+    },
+    {
+      "id": "loc.thien-uyen-ve",
+      "name": "Thiên Uyên Vệ",
+      "group": 6,
+      "anchor": "Thiên Uyên Vệ",
+      "mentions": 13
+    },
+    {
+      "id": "loc.quang-han-gioi",
+      "name": "Quảng Hàn Giới",
+      "group": 7,
+      "anchor": "Quảng Hàn Giới",
+      "mentions": 185
+    },
+    {
+      "id": "loc.thien-co-phu",
+      "name": "Thiên Cơ Phủ",
+      "group": 7,
+      "anchor": "Thiên Cơ Phủ",
+      "mentions": 0
+    },
+    {
+      "id": "loc.thien-uyen",
+      "name": "Thiên Uyên Thành",
+      "group": 8,
+      "anchor": "Thiên Uyên",
+      "mentions": 397
+    },
+    {
+      "id": "loc.kho-linh-dao",
+      "name": "Khổ Linh Đảo",
+      "group": 8,
+      "anchor": "Khổ Linh Đảo",
+      "mentions": 15
+    },
+    {
+      "id": "loc.loi-hai",
+      "name": "Lôi Hải",
+      "group": 8,
+      "anchor": "Lôi Hải",
+      "mentions": 48
+    },
+    {
+      "id": "loc.ma-gioi",
+      "name": "Ma Giới",
+      "group": 9,
+      "anchor": "Ma Giới",
+      "mentions": 238
+    },
+    {
+      "id": "loc.hac-ho-thanh",
+      "name": "Hắc Hồ Thành",
+      "group": 9,
+      "anchor": "Hắc Hồ Thành",
+      "mentions": 18
+    },
+    {
+      "id": "loc.tieu-tu-la-gioi",
+      "name": "Tiểu Tu La Giới",
+      "group": 9,
+      "anchor": "Tiểu Tu La Giới",
+      "mentions": 47
+    },
+    {
+      "id": "loc.thien-ngoai-thien",
+      "name": "Thiên Ngoại Thiên",
+      "group": 10,
+      "anchor": "Thiên Ngoại Thiên",
+      "mentions": 14
+    },
+    {
+      "id": "loc.tran-hai-cung",
+      "name": "Trấn Hải Cung",
+      "group": 10,
+      "anchor": "Trấn Hải Cung",
+      "mentions": 15
+    },
+    {
+      "id": "loc.long-dao",
+      "name": "Long Đảo",
+      "group": 10,
+      "anchor": "Long Đảo",
+      "mentions": 28
+    }
+  ],
+  "rewards": [
+    {
+      "id": "reward.tu-vi",
+      "description": "Tu vi tăng tiến mỗi lần chém yêu luyện khí."
+    },
+    {
+      "id": "reward.linh-thach",
+      "description": "Linh thạch thu được khi dẹp yêu thú và tầm bảo."
+    },
+    {
+      "id": "reward.uy-tin",
+      "description": "Uy tín trong môn phái và dân chúng khi giúp đỡ người khác."
+    },
+    {
+      "id": "reward.linh-duoc",
+      "description": "Linh dược và đan dược quý thu thập được trong cấm địa."
+    },
+    {
+      "id": "reward.cong-phap",
+      "description": "Công pháp và bí thuật lĩnh ngộ được từ di sản cổ tu."
+    },
+    {
+      "id": "reward.phap-bao",
+      "description": "Pháp bảo và cổ bảo chiếm được sau đại chiến."
+    }
+  ],
+  "secretRealms": [
+    {
+      "id": "sec.hoang-phong-coc",
+      "name": "Hoàng Phong Cốc",
+      "group": 2,
+      "description": "Cấm địa đầy yêu thú và linh dược, nơi Hàn Lập đột phá Trúc Cơ.",
+      "eventId": "ev.vao-hoang-phong-coc-3d24e079"
+    },
+    {
+      "id": "sec.hu-thien-dien",
+      "name": "Hư Thiên Điện",
+      "group": 3,
+      "description": "Di tích tông môn cổ đại nơi Hàn Lập chiếm Hư Thiên Đỉnh.",
+      "eventId": "ev.vao-hu-thien-dien-fe81a3b4"
+    },
+    {
+      "id": "sec.truy-ma-coc",
+      "name": "Trụy Ma Cốc",
+      "group": 4,
+      "description": "Cấm địa cổ tu để lại, nơi diễn ra đại chiến Cổ Ma.",
+      "eventId": "ev.vao-truy-ma-coc-8623faa4"
+    },
+    {
+      "id": "sec.con-ngo-dien",
+      "name": "Côn Ngô Điện",
+      "group": 5,
+      "description": "Điện đường cổ trên Côn Ngô Sơn, nơi Hàn Lập tìm cơ duyên Hóa Thần.",
+      "eventId": "ev.vao-con-ngo-dien-9c38fa89"
+    },
+    {
+      "id": "sec.dia-uyen",
+      "name": "Địa Uyên",
+      "group": 6,
+      "description": "Vùng đất tối dưới lòng đất, nơi Hàn Lập luyện Huyền Thiên Chi Bảo.",
+      "eventId": "ev.vao-dia-uyen-bd89794e"
+    },
+    {
+      "id": "sec.quang-han-gioi",
+      "name": "Quảng Hàn Giới",
+      "group": 7,
+      "description": "Bí cảnh khép kín nơi Hàn Lập đột phá Hợp Thể.",
+      "eventId": "ev.vao-quang-han-f1b55747"
+    },
+    {
+      "id": "sec.kho-linh-dao",
+      "name": "Khổ Linh Đảo",
+      "group": 8,
+      "description": "Hòn đảo linh khí dồi dào, nơi Hàn Lập trú ẩn trước đại chiến Lôi Hải.",
+      "eventId": "ev.khong-linh-dao-eee0f156"
+    },
+    {
+      "id": "sec.tieu-tu-la-gioi",
+      "name": "Tiểu Tu La Giới",
+      "group": 9,
+      "description": "Nơi giam giữ những tồn tại nguy hiểm nhất Ma Giới.",
+      "eventId": "ev.tieu-tu-la-gioi-cc6bc3d7"
+    },
+    {
+      "id": "sec.thien-ngoai-thien",
+      "name": "Thiên Ngoại Thiên",
+      "group": 10,
+      "description": "Không gian thượng cổ ẩn giấu cơ duyên phi thăng.",
+      "eventId": "ev.thien-ngoai-thien-4de91a61"
+    }
+  ],
+  "inheritances": [
+    {
+      "id": "inh.trong-xuan-cong",
+      "name": "Trường Xuân Công",
+      "group": 1,
+      "description": "Công pháp nhập môn của Thất Huyền Môn mà Hàn Lập tu luyện.",
+      "eventId": "ev.hoc-truong-xuan-f81087fd"
+    },
+    {
+      "id": "inh.thanh-nguyen-kiem-quyet",
+      "name": "Thanh Nguyên Kiếm Quyết",
+      "group": 2,
+      "description": "Kiếm quyết Hàn Lập lĩnh ngộ, nền tảng cho mọi trận chiến sau này.",
+      "eventId": "ev.luyen-thanh-nguyen-88f9dea4"
+    },
+    {
+      "id": "inh.huyen-mau-hoa-anh",
+      "name": "Huyền Mẫu Hóa Anh Đại Pháp",
+      "group": 4,
+      "description": "Bí pháp tạo đệ nhị Nguyên Anh của Hàn Lập.",
+      "eventId": "ev.mieu-huyen-mau-hoa-anh-433ee61b"
+    },
+    {
+      "id": "inh.huyen-thien-luyen-khi",
+      "name": "Huyền Thiên Luyện Khí Thuật",
+      "group": 7,
+      "description": "Thuật luyện khí Hàn Lập lĩnh ngộ tại Quảng Hàn Giới.",
+      "eventId": "ev.huyen-thien-luyen-khi-f2fa4713"
+    },
+    {
+      "id": "inh.niet-ban-thanh-the",
+      "name": "Niết Bàn Thánh Linh Đại Pháp",
+      "group": 8,
+      "description": "Đại pháp luyện thành Niết Bàn Thánh Thể.",
+      "eventId": "ev.niet-ban-thanh-the-f3626d05"
+    }
+  ]
+}

@@ -1,0 +1,2616 @@
+{
+  "storySkillAliases": {
+    "nhan_phi_dao": {
+      "combatId": "bomb",
+      "viName": "Phi Đao Nhẫn Cụ",
+      "desc": "Ám khí thương hội, tăng cường công kích tầm xa.",
+      "tier": 1
+    },
+    "phongan_an": {
+      "combatId": "five_element_seal",
+      "viName": "Phong Ấn Ấn Ký",
+      "desc": "Khắc phù phong ấn, kiềm chế nguyên lực đối thủ.",
+      "tier": 1
+    },
+    "phongan_choang": {
+      "combatId": "earth_prison",
+      "viName": "Trấn U Phong Ấn",
+      "desc": "Khóa chặt thần niệm và thân pháp kẻ địch.",
+      "tier": 2
+    },
+    "phongan_phong_an": {
+      "combatId": "dead_demon_seal",
+      "viName": "Thi Quỷ Phong Ấn",
+      "desc": "Phong ấn thượng thừa từ Phù Sư Tháp.",
+      "tier": 3
+    },
+    "passive_the_chat": {
+      "combatId": "p_body",
+      "viName": "Căn Cơ Thể Chất",
+      "desc": "Bị động cường hóa gân cốt và khí huyết.",
+      "isPassive": true,
+      "tier": 1
+    },
+    "loi_tinh_anh": {
+      "combatId": "flying_thunder_god",
+      "viName": "Lôi Tinh Anh Pháp",
+      "desc": "Tuyệt kỹ lôi đạo ngưng tụ từ Linh Lộ Mục vực.",
+      "tier": 3
+    }
+  },
+  "origins": [
+    {
+      "id": "orig_lam_dong",
+      "name": "Lâm gia phân tộc",
+      "isMortal": false,
+      "baseLifespan": 92,
+      "startingStones": 50,
+      "bonusHp": 20,
+      "bonusAtk": 2,
+      "description": "Thiếu niên phân gia kiên cường tại Thanh Dương Trấn."
+    },
+    {
+      "id": "orig_viem_si",
+      "name": "Tán tu Viêm Thành",
+      "isMortal": false,
+      "baseLifespan": 90,
+      "element": "fire",
+      "startingStones": 60,
+      "bonusAtk": 3,
+      "description": "Tự học hỏa pháp nơi biên thành gió lửa."
+    },
+    {
+      "id": "orig_thuy_co",
+      "name": "Đệ tử Hàn Đàm",
+      "isMortal": false,
+      "baseLifespan": 94,
+      "element": "water",
+      "startingStones": 55,
+      "bonusNl": 20,
+      "description": "Lớn lên bên hồ băng quanh năm sương phủ."
+    },
+    {
+      "id": "orig_tho_moc",
+      "name": "Con nhà rèn cổ",
+      "isMortal": false,
+      "baseLifespan": 95,
+      "element": "earth",
+      "startingStones": 45,
+      "bonusDef": 6,
+      "description": "Thể phách tôi luyện cạnh lò rèn và đá núi."
+    },
+    {
+      "id": "orig_loi_an",
+      "name": "Linh đồng Lôi Uyên",
+      "isMortal": false,
+      "baseLifespan": 90,
+      "element": "lightning",
+      "startingStones": 50,
+      "bonusAtk": 3,
+      "description": "Từng sống sót sau một tia sét đánh ngang hiên."
+    },
+    {
+      "id": "orig_phong_hanh",
+      "name": "Du khách gió hoang",
+      "isMortal": false,
+      "baseLifespan": 92,
+      "element": "wind",
+      "startingStones": 55,
+      "bonusHp": 10,
+      "description": "Phiêu bạt qua thảo nguyên, thân pháp nhẹ nhàng."
+    },
+    {
+      "id": "orig_the_vo",
+      "name": "Võ si biên ải",
+      "isMortal": false,
+      "baseLifespan": 96,
+      "element": "body",
+      "startingStones": 45,
+      "bonusHp": 40,
+      "bonusDef": 4,
+      "description": "Rèn luyện nhục thân giữa vùng đất cằn cỗi."
+    },
+    {
+      "id": "orig_duoc_dong",
+      "name": "Học trò dược sư",
+      "isMortal": false,
+      "baseLifespan": 98,
+      "startingStones": 65,
+      "bonusNl": 15,
+      "description": "Quen thuộc mùi đan dược và thảo mộc sơn lâm."
+    },
+    {
+      "id": "orig_phu_dong",
+      "name": "Phù sư tập sự",
+      "isMortal": false,
+      "baseLifespan": 94,
+      "startingStones": 55,
+      "bonusNl": 25,
+      "description": "Thần thức nhạy bén, hay chép cổ phù."
+    },
+    {
+      "id": "orig_tieu_gia",
+      "name": "Thiếu gia sa sút",
+      "isMortal": false,
+      "baseLifespan": 92,
+      "startingStones": 80,
+      "description": "Gia tộc lụi tàn nhưng vẫn giữ chút vốn liếng."
+    },
+    {
+      "id": "orig_co_nhi",
+      "name": "Cô nhi núi sâu",
+      "isMortal": false,
+      "baseLifespan": 91,
+      "startingStones": 40,
+      "bonusHp": 30,
+      "bonusAtk": 2,
+      "description": "Sống sót giữa bầy dã thú từ thuở nhỏ."
+    },
+    {
+      "id": "orig_tieu_nhi",
+      "name": "Tiểu nhị quán trọ",
+      "isMortal": true,
+      "baseLifespan": 68,
+      "startingStones": 35,
+      "description": "Phàm nhân ngày ngày bưng trà, thọ nguyên ngắn ngủi."
+    },
+    {
+      "id": "orig_thu_sinh",
+      "name": "Thư sinh nghèo",
+      "isMortal": true,
+      "baseLifespan": 76,
+      "startingStones": 30,
+      "bonusNl": 10,
+      "description": "Phàm nhân đọc sách thánh hiền, tâm trí tinh tường."
+    },
+    {
+      "id": "orig_tho_ren",
+      "name": "Thợ rèn phàm trần",
+      "isMortal": true,
+      "baseLifespan": 72,
+      "startingStones": 40,
+      "bonusDef": 3,
+      "description": "Phàm nhân quen quai búa, sức bền hơn người."
+    },
+    {
+      "id": "orig_nong_dan",
+      "name": "Nông dân ven thành",
+      "isMortal": true,
+      "baseLifespan": 74,
+      "startingStones": 28,
+      "bonusHp": 15,
+      "description": "Phàm nhân chất phác mong một đời yên ổn."
+    }
+  ],
+  "sects": [
+    {
+      "id": "sect_thuong_hoi",
+      "name": "Vạn Kim Thương Hội",
+      "tier": "low",
+      "minLevel": 10,
+      "realmReq": 1,
+      "bonusStats": {
+        "blockPct": 3,
+        "maxHp": 35
+      },
+      "trialReq": {
+        "minBody": 15,
+        "minSpirit": 14
+      },
+      "trialExaminer": {
+        "name": "Kim Toán Chấp Sự",
+        "title": "Khảo Hạch Sứ Thương Hội",
+        "tier": 1
+      },
+      "description": "Tổ chức thương nhân giàu có bậc nhất, chuyên khí cụ và phòng ngự thực dụng."
+    },
+    {
+      "id": "sect_van_lam",
+      "name": "Vân Lam Tông",
+      "tier": "low",
+      "minLevel": 10,
+      "realmReq": 1,
+      "loreId": "lore_van_lam",
+      "bonusStats": {
+        "atkMin": 5,
+        "atkMax": 6
+      },
+      "trialReq": {
+        "minBody": 16,
+        "minSpirit": 13
+      },
+      "trialExaminer": {
+        "name": "Vân Lam Kiếm Sứ",
+        "title": "Khảo Hạch Sứ Ngoại Viện",
+        "tier": 1
+      },
+      "description": "Tông môn gió mây nổi danh Gia Mã Đế Quốc, tinh thông thân pháp và kiếm khí."
+    },
+    {
+      "id": "sect_loi_uyen",
+      "name": "Lôi Uyên Sơn",
+      "tier": "low",
+      "minLevel": 10,
+      "realmReq": 1,
+      "loreId": "lore_loi_uyen",
+      "bonusStats": {
+        "speedSec": -0.05,
+        "critPct": 3
+      },
+      "trialReq": {
+        "minBody": 17,
+        "minSpirit": 14
+      },
+      "trialExaminer": {
+        "name": "Lôi Trì Hộ Pháp",
+        "title": "Khảo Hạch Sứ Lôi Uyên",
+        "tier": 1
+      },
+      "description": "Thánh địa lôi tu đầy thử luyện khắc nghiệt, tốc chiến và bạo kích."
+    },
+    {
+      "id": "sect_phu_su",
+      "name": "Phù Sư Công Hội",
+      "tier": "low",
+      "minLevel": 10,
+      "realmReq": 1,
+      "bonusStats": {
+        "maxChakra": 45,
+        "hitPct": 3
+      },
+      "trialReq": {
+        "minBody": 14,
+        "minSpirit": 16
+      },
+      "trialExaminer": {
+        "name": "Giám Viện Phù Sư",
+        "title": "Khảo Hạch Sứ Phù Đạo",
+        "tier": 1
+      },
+      "description": "Nơi tụ hội phù sư khắp thiên hạ, lấy thần thức và phù ấn chế thắng."
+    },
+    {
+      "id": "sect_hoa_tong",
+      "name": "Hoa Tông",
+      "tier": "low",
+      "minLevel": 10,
+      "realmReq": 1,
+      "loreId": "lore_hoa_tong",
+      "bonusStats": {
+        "maxHp": 75,
+        "regenPerAction": 3
+      },
+      "trialReq": {
+        "minBody": 15,
+        "minSpirit": 15
+      },
+      "trialExaminer": {
+        "name": "Bách Hoa Đan Sư",
+        "title": "Khảo Hạch Sứ Hoa Tông",
+        "tier": 1
+      },
+      "description": "Tông môn y thuật và đan đạo hiền hòa, dưỡng sinh và hồi phục bền bỉ."
+    },
+    {
+      "id": "sect_dao_tong",
+      "name": "Đạo Tông",
+      "tier": "high",
+      "minLevel": 50,
+      "realmReq": 5,
+      "loreId": "lore_dao_tong",
+      "bonusStats": {
+        "maxHp": 130,
+        "maxChakra": 65,
+        "armor": 10
+      },
+      "trialReq": {
+        "minBody": 34,
+        "minSpirit": 30
+      },
+      "trialExaminer": {
+        "name": "Chấp Pháp Đạo Tôn",
+        "title": "Khảo Hạch Sứ Đạo Tông",
+        "tier": 5
+      },
+      "description": "Đại tông chính đạo chú trọng căn cơ vững bền và hộ thể ngũ hành."
+    },
+    {
+      "id": "sect_bac_linh",
+      "name": "Bắc Linh Viện",
+      "tier": "high",
+      "minLevel": 50,
+      "realmReq": 5,
+      "loreId": "lore_bac_linh_vien",
+      "bonusStats": {
+        "maxChakra": 85,
+        "critPct": 5,
+        "hitPct": 4
+      },
+      "trialReq": {
+        "minBody": 32,
+        "minSpirit": 33
+      },
+      "trialExaminer": {
+        "name": "Thiên Bảng Giám Sát",
+        "title": "Khảo Hạch Sứ Bắc Linh",
+        "tier": 5
+      },
+      "description": "Học viện linh trận trứ danh Bắc Linh, quy tụ thiên kiêu lôi thủy."
+    },
+    {
+      "id": "sect_hon_dien",
+      "name": "Hồn Điện",
+      "tier": "high",
+      "minLevel": 50,
+      "realmReq": 5,
+      "loreId": "lore_hon_dien",
+      "bonusStats": {
+        "critPct": 5,
+        "piercePct": 5,
+        "armorBreak": 10
+      },
+      "trialReq": {
+        "minBody": 33,
+        "minSpirit": 34
+      },
+      "trialExaminer": {
+        "name": "Hồn Điện Hắc Sứ",
+        "title": "Khảo Hạch Sứ Hồn Điện",
+        "tier": 5
+      },
+      "description": "Thế lực hắc ám săn lùng linh hồn, ảo thuật và cấm ấn đoạt mệnh."
+    },
+    {
+      "id": "sect_viem_minh",
+      "name": "Viêm Minh",
+      "tier": "high",
+      "minLevel": 50,
+      "realmReq": 5,
+      "bonusStats": {
+        "atkMin": 14,
+        "atkMax": 18,
+        "critDmgMult": 0.12
+      },
+      "trialReq": {
+        "minBody": 36,
+        "minSpirit": 29
+      },
+      "trialExaminer": {
+        "name": "Viêm Minh Hộ Pháp",
+        "title": "Khảo Hạch Sứ Viêm Minh",
+        "tier": 5
+      },
+      "description": "Liên minh cường giả Hỏa đạo đỉnh cao, Dị Hỏa phần thiên."
+    },
+    {
+      "id": "sect_dai_thien",
+      "name": "Đại Thiên Cung",
+      "tier": "high",
+      "minLevel": 50,
+      "realmReq": 5,
+      "loreId": "lore_dai_thien",
+      "bonusStats": {
+        "maxHp": 180,
+        "maxChakra": 75,
+        "armor": 16
+      },
+      "trialReq": {
+        "minBody": 36,
+        "minSpirit": 34
+      },
+      "trialExaminer": {
+        "name": "Thiên Cung Kim Vệ",
+        "title": "Khảo Hạch Sứ Đại Thiên",
+        "tier": 5
+      },
+      "description": "Cung điện tối cao giữ Thương Khung Bảng, hội tụ chí tôn vạn giới."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "art_to_thach",
+      "name": "Tổ Thạch",
+      "rarity": "linh",
+      "element": "neutral",
+      "minRegion": 1,
+      "mods": {
+        "hp": 60,
+        "nl": 25,
+        "expPct": 10
+      },
+      "description": "Hạt đá thần bí bồi dưỡng kinh mạch."
+    },
+    {
+      "id": "art_can_co_chau",
+      "name": "Căn Cơ Châu",
+      "rarity": "linh",
+      "element": "neutral",
+      "minRegion": 1,
+      "mods": {
+        "hp": 80,
+        "def": 8,
+        "stonesPct": 10
+      },
+      "description": "Châu ngọc ổn định căn cơ tu luyện."
+    },
+    {
+      "id": "art_hon_dien_an",
+      "name": "Hồn Điện Ấn",
+      "rarity": "huyen",
+      "element": "neutral",
+      "minRegion": 5,
+      "mods": {
+        "atk": 12,
+        "ignoreDefPct": 10,
+        "lifestealPct": 4
+      },
+      "description": "Ấn ký hắc ám mang uy áp hồn phách."
+    },
+    {
+      "id": "art_di_hoa_hoan",
+      "name": "Dị Hỏa Hoàn",
+      "rarity": "huyen",
+      "element": "neutral",
+      "minRegion": 5,
+      "mods": {
+        "atk": 14,
+        "dmgPct": 10,
+        "hp": 70
+      },
+      "description": "Vòng hỏa tinh luyện từ bốn phương Dị Hỏa."
+    },
+    {
+      "id": "art_vien_co_bi_thuoc",
+      "name": "Viễn Cổ Bí Thược",
+      "rarity": "than",
+      "element": "neutral",
+      "minRegion": 6,
+      "mods": {
+        "hp": 140,
+        "nl": 50,
+        "revive": true
+      },
+      "description": "Chìa khóa cổ xưa bảo hộ tính mạng một lần."
+    },
+    {
+      "id": "art_linh_lo_an",
+      "name": "Linh Lộ Ấn",
+      "rarity": "than",
+      "element": "neutral",
+      "minRegion": 6,
+      "mods": {
+        "atk": 18,
+        "nl": 45,
+        "dmgPct": 12,
+        "shieldPct": 10
+      },
+      "description": "Ấn ký khắc tên nơi đỉnh Linh Lộ."
+    },
+    {
+      "id": "art_dai_thien_an",
+      "name": "Đại Thiên Ấn",
+      "rarity": "than",
+      "element": "neutral",
+      "minRegion": 7,
+      "mods": {
+        "hp": 200,
+        "atk": 24,
+        "def": 20,
+        "dmgPct": 15,
+        "revive": true
+      },
+      "description": "Chí bảo hội tụ ba đạo Đại Thiên Thế Giới."
+    },
+    {
+      "id": "art_thon_phe_to_phu",
+      "name": "Thôn Phệ Tổ Phù",
+      "rarity": "huyen",
+      "element": "seal",
+      "minRegion": 2,
+      "mods": {
+        "atk": 10,
+        "nl": 35,
+        "lifestealPct": 6
+      },
+      "description": "Tổ phù thôn phệ vạn vật."
+    },
+    {
+      "id": "art_niet_ban_kim_than",
+      "name": "Niết Bàn Kim Thân",
+      "rarity": "than",
+      "element": "body",
+      "minRegion": 5,
+      "mods": {
+        "hp": 180,
+        "def": 22,
+        "shieldPct": 12
+      },
+      "description": "Kim thân rèn từ Niết Bàn Hỏa."
+    },
+    {
+      "id": "art_vinh_hang_can_co",
+      "name": "Vĩnh Hằng Căn Cơ",
+      "rarity": "than",
+      "element": "earth",
+      "minRegion": 5,
+      "mods": {
+        "hp": 160,
+        "def": 20,
+        "expPct": 15
+      },
+      "description": "Di vật Thái Cổ Chiến Trường."
+    },
+    {
+      "id": "art_thanh_thien_long",
+      "name": "Thanh Thiên Long Ấn",
+      "rarity": "huyen",
+      "element": "body",
+      "minRegion": 2,
+      "mods": {
+        "atk": 12,
+        "hp": 90,
+        "def": 10
+      },
+      "description": "Ấn ký thanh long từ truyện Lâm gia."
+    },
+    {
+      "id": "art_vinh_hang_ao_ma",
+      "name": "Vĩnh Hằng Ảo Ma Châu",
+      "rarity": "huyen",
+      "element": "illusion",
+      "minRegion": 3,
+      "mods": {
+        "atk": 10,
+        "nl": 35,
+        "ignoreDefPct": 8
+      },
+      "description": "Châu ngọc ảo ảnh Âm Khôi Tông."
+    },
+    {
+      "id": "art_bach_thao",
+      "name": "Bách Thảo Hồ Lô",
+      "rarity": "linh",
+      "element": "healing",
+      "minRegion": 1,
+      "mods": {
+        "hp": 95,
+        "nl": 20,
+        "lifestealPct": 3
+      },
+      "description": "Hồ lô dược thảo của Hoa Tông."
+    },
+    {
+      "id": "art_thon_phe_hoa",
+      "name": "Thôn Phệ Hỏa Tinh",
+      "rarity": "than",
+      "element": "fire",
+      "minRegion": 5,
+      "mods": {
+        "atk": 20,
+        "elemDmgPct": 15,
+        "dmgPct": 10
+      },
+      "description": "Tinh hoa Dị Hỏa dung luyện căn cơ."
+    },
+    {
+      "id": "art_linh_fire",
+      "name": "Hỏa Tinh Ngọc",
+      "rarity": "linh",
+      "element": "fire",
+      "mods": {
+        "atk": 5,
+        "hp": 30,
+        "elemDmgPct": 6
+      },
+      "description": "Ngọc đỏ tỏa nhiệt nhẹ."
+    },
+    {
+      "id": "art_linh_water",
+      "name": "Hàn Thủy Châu",
+      "rarity": "linh",
+      "element": "water",
+      "mods": {
+        "nl": 20,
+        "hp": 40,
+        "elemDmgPct": 6
+      },
+      "description": "Châu băng giữ tâm thanh tĩnh."
+    },
+    {
+      "id": "art_linh_earth",
+      "name": "Thổ Hoàng Thạch",
+      "rarity": "linh",
+      "element": "earth",
+      "mods": {
+        "def": 6,
+        "hp": 50
+      },
+      "description": "Đá nặng giúp hộ thân vững."
+    },
+    {
+      "id": "art_linh_lightning",
+      "name": "Lôi Văn Bội",
+      "rarity": "linh",
+      "element": "lightning",
+      "mods": {
+        "atk": 6,
+        "ignoreDefPct": 4
+      },
+      "description": "Miếng ngọc vang tiếng sét nhỏ."
+    },
+    {
+      "id": "art_linh_wind",
+      "name": "Tật Phong Vũ",
+      "rarity": "linh",
+      "element": "wind",
+      "mods": {
+        "atk": 4,
+        "hp": 30,
+        "stonesPct": 8
+      },
+      "description": "Lông chim nhẹ tựa gió."
+    },
+    {
+      "id": "art_linh_body",
+      "name": "Thiết Huyết Hoàn",
+      "rarity": "linh",
+      "element": "body",
+      "mods": {
+        "hp": 65,
+        "def": 4
+      },
+      "description": "Vòng sắt rèn luyện khí huyết."
+    },
+    {
+      "id": "art_linh_tool",
+      "name": "Cơ Quan Hạp",
+      "rarity": "linh",
+      "element": "tool",
+      "mods": {
+        "atk": 5,
+        "ignoreDefPct": 5
+      },
+      "description": "Hộp nhỏ giấu phi châm tinh xảo."
+    },
+    {
+      "id": "art_linh_seal",
+      "name": "Mộc Phù Bội",
+      "rarity": "linh",
+      "element": "seal",
+      "mods": {
+        "nl": 22,
+        "def": 4
+      },
+      "description": "Bùa gỗ khắc chữ trấn an."
+    },
+    {
+      "id": "art_linh_illusion",
+      "name": "Mê Vụ Kính",
+      "rarity": "linh",
+      "element": "illusion",
+      "mods": {
+        "nl": 18,
+        "atk": 4
+      },
+      "description": "Gương nhỏ phản chiếu hư ảnh."
+    },
+    {
+      "id": "art_linh_healing",
+      "name": "Thanh Tâm Thảo",
+      "rarity": "linh",
+      "element": "healing",
+      "mods": {
+        "hp": 55,
+        "nl": 15
+      },
+      "description": "Dược thảo giữ tinh lực bền."
+    },
+    {
+      "id": "art_huyen_fire",
+      "name": "Xích Diễm Đỉnh",
+      "rarity": "huyen",
+      "element": "fire",
+      "minRegion": 3,
+      "mods": {
+        "atk": 12,
+        "hp": 65,
+        "elemDmgPct": 12
+      },
+      "description": "Tiểu đỉnh đỏ rực hỏa nguyên."
+    },
+    {
+      "id": "art_huyen_water",
+      "name": "Thương Hải Bình",
+      "rarity": "huyen",
+      "element": "water",
+      "minRegion": 3,
+      "mods": {
+        "nl": 40,
+        "hp": 85,
+        "elemDmgPct": 10
+      },
+      "description": "Bình chứa nước biển sâu ngàn trượng."
+    },
+    {
+      "id": "art_huyen_earth",
+      "name": "Sơn Hà Ấn",
+      "rarity": "huyen",
+      "element": "earth",
+      "minRegion": 3,
+      "mods": {
+        "def": 14,
+        "hp": 110,
+        "shieldPct": 6
+      },
+      "description": "Ấn đá nặng tựa núi non."
+    },
+    {
+      "id": "art_huyen_lightning",
+      "name": "Tử Lôi Kiếm",
+      "rarity": "huyen",
+      "element": "lightning",
+      "minRegion": 3,
+      "mods": {
+        "atk": 14,
+        "ignoreDefPct": 8
+      },
+      "description": "Thanh kiếm tím dẫn lôi điện."
+    },
+    {
+      "id": "art_huyen_wind",
+      "name": "Thanh Phong Phiến",
+      "rarity": "huyen",
+      "element": "wind",
+      "minRegion": 3,
+      "mods": {
+        "atk": 11,
+        "dmgPct": 8,
+        "hp": 60
+      },
+      "description": "Quạt ngọc gọi cuồng phong."
+    },
+    {
+      "id": "art_huyen_body",
+      "name": "Huyền Kim Bì",
+      "rarity": "huyen",
+      "element": "body",
+      "minRegion": 3,
+      "mods": {
+        "hp": 135,
+        "def": 12
+      },
+      "description": "Hộ giáp rèn từ huyền kim."
+    },
+    {
+      "id": "art_huyen_tool",
+      "name": "Vạn Độc Nỏ",
+      "rarity": "huyen",
+      "element": "tool",
+      "minRegion": 3,
+      "mods": {
+        "atk": 12,
+        "ignoreDefPct": 10
+      },
+      "description": "Nỏ tinh xảo bắn xuyên giáp."
+    },
+    {
+      "id": "art_huyen_seal",
+      "name": "Thiên Cương Phù",
+      "rarity": "huyen",
+      "element": "seal",
+      "minRegion": 3,
+      "mods": {
+        "nl": 45,
+        "def": 10,
+        "dmgPct": 7
+      },
+      "description": "Đạo phù phong ấn uy lực lớn."
+    },
+    {
+      "id": "art_huyen_illusion",
+      "name": "Huyễn Tâm Địch",
+      "rarity": "huyen",
+      "element": "illusion",
+      "minRegion": 3,
+      "mods": {
+        "nl": 38,
+        "atk": 10,
+        "lifestealPct": 4
+      },
+      "description": "Sáo ngọc mê hoặc thần thức."
+    },
+    {
+      "id": "art_huyen_healing",
+      "name": "Sinh Mệnh Đan Lô",
+      "rarity": "huyen",
+      "element": "healing",
+      "minRegion": 3,
+      "mods": {
+        "hp": 120,
+        "nl": 32,
+        "lifestealPct": 4
+      },
+      "description": "Lò đan tỏa sinh cơ dồi dào."
+    },
+    {
+      "id": "art_than_fire",
+      "name": "Phần Thiên Liên",
+      "rarity": "than",
+      "element": "fire",
+      "minRegion": 5,
+      "mods": {
+        "atk": 22,
+        "hp": 110,
+        "elemDmgPct": 18,
+        "dmgPct": 10
+      },
+      "description": "Sen lửa đốt cháy cả không gian."
+    },
+    {
+      "id": "art_than_water",
+      "name": "Cửu U Hải Kính",
+      "rarity": "than",
+      "element": "water",
+      "minRegion": 5,
+      "mods": {
+        "nl": 65,
+        "hp": 150,
+        "elemDmgPct": 16,
+        "shieldPct": 10
+      },
+      "description": "Gương thần soi chiếu đại dương."
+    },
+    {
+      "id": "art_than_earth",
+      "name": "Bàn Cổ Thạch",
+      "rarity": "than",
+      "element": "earth",
+      "minRegion": 5,
+      "mods": {
+        "def": 26,
+        "hp": 200,
+        "shieldPct": 12
+      },
+      "description": "Tảng đá mang uy áp khai thiên."
+    },
+    {
+      "id": "art_than_lightning",
+      "name": "Thiên Phạt Lôi Cổ",
+      "rarity": "than",
+      "element": "lightning",
+      "minRegion": 5,
+      "mods": {
+        "atk": 24,
+        "ignoreDefPct": 14,
+        "dmgPct": 10
+      },
+      "description": "Trống sấm gọi thiên kiếp."
+    },
+    {
+      "id": "art_than_wind",
+      "name": "Thái Hư Phong Dực",
+      "rarity": "than",
+      "element": "wind",
+      "minRegion": 5,
+      "mods": {
+        "atk": 19,
+        "dmgPct": 14,
+        "hp": 120
+      },
+      "description": "Đôi cánh xé gió giữa tầng mây."
+    },
+    {
+      "id": "art_than_body",
+      "name": "Bất Diệt Chiến Thể",
+      "rarity": "than",
+      "element": "body",
+      "minRegion": 5,
+      "mods": {
+        "hp": 230,
+        "def": 24,
+        "lifestealPct": 5
+      },
+      "description": "Bí bảo tôi luyện nhục thân bất hoại."
+    },
+    {
+      "id": "art_than_tool",
+      "name": "Thiên Cơ Khôi Lỗi",
+      "rarity": "than",
+      "element": "tool",
+      "minRegion": 5,
+      "mods": {
+        "atk": 21,
+        "ignoreDefPct": 15,
+        "hp": 100
+      },
+      "description": "Khôi lỗi thượng cổ hộ chiến."
+    },
+    {
+      "id": "art_than_seal",
+      "name": "Vạn Tượng Phong Ấn",
+      "rarity": "than",
+      "element": "seal",
+      "minRegion": 5,
+      "mods": {
+        "nl": 70,
+        "def": 18,
+        "dmgPct": 14
+      },
+      "description": "Ấn chương khóa cả thiên địa."
+    },
+    {
+      "id": "art_than_illusion",
+      "name": "Luân Hồi Huyễn Nhãn",
+      "rarity": "than",
+      "element": "illusion",
+      "minRegion": 5,
+      "mods": {
+        "nl": 60,
+        "atk": 18,
+        "ignoreDefPct": 12,
+        "lifestealPct": 5
+      },
+      "description": "Bảo nhãn nhìn thấu hư thực."
+    },
+    {
+      "id": "art_than_healing",
+      "name": "Tạo Hóa Thần Đỉnh",
+      "rarity": "than",
+      "element": "healing",
+      "minRegion": 5,
+      "mods": {
+        "hp": 210,
+        "nl": 55,
+        "revive": true
+      },
+      "description": "Thần đỉnh hồi sinh một lần khi sinh tử."
+    }
+  ],
+  "regions": [
+    {
+      "id": "reg_viem_thanh",
+      "index": 0,
+      "name": "Viêm Thành ngoại vi",
+      "layers": 5,
+      "expectedRealm": 0,
+      "loreId": "lore_viem_thanh",
+      "events": [
+        "ev_thach_phu",
+        "ev_lam_gia",
+        "ev_tong_mon",
+        "ev_thuong_hoi",
+        "ev_cuu_nguoi",
+        "ev_tong_mon_chon",
+        "ev_doi_thuong",
+        "ev_cho_doi",
+        "ev_viem_cho_dem",
+        "ev_viem_luyen_vo",
+        "ev_viem_thuong_nhan",
+        "ev_viem_mieu_co"
+      ],
+      "bicanh": [
+        "bc_dong_thien",
+        "bc_hong_hoang_thap"
+      ],
+      "enemies": [
+        "e_viem_1",
+        "e_viem_2",
+        "e_viem_3",
+        "e_viem_4"
+      ],
+      "elites": [
+        "e_elite_wolf"
+      ],
+      "bossId": "e_boss_viem",
+      "description": "Biên thành đầy nắng gió, nơi thiếu niên vô danh khởi đầu con đường tu luyện."
+    },
+    {
+      "id": "reg_loi_uyen",
+      "index": 1,
+      "name": "Lôi Uyên Sơn",
+      "layers": 5,
+      "expectedRealm": 1,
+      "loreId": "lore_loi_uyen",
+      "events": [
+        "ev_vien_co_bi_thuoc",
+        "ev_tong_mon",
+        "ev_thuong_hoi",
+        "ev_cho_ma",
+        "ev_ban_dao",
+        "ev_song_an",
+        "ev_loi_thu_luyen",
+        "ev_loi_dien_tich",
+        "ev_loi_mon_do",
+        "ev_loi_thach"
+      ],
+      "bicanh": [
+        "bc_hong_hoang_thap",
+        "bc_phu_su_thap",
+        "bc_dong_thien"
+      ],
+      "enemies": [
+        "e_loi_ngoai",
+        "e_loi_noi",
+        "e_loi_thu",
+        "e_loi_4"
+      ],
+      "elites": [
+        "e_elite_loi"
+      ],
+      "bossId": "e_boss_loi",
+      "description": "Dãy núi quanh năm sấm rền, rèn giũa lôi khí và tâm tính."
+    },
+    {
+      "id": "reg_dai_hoang",
+      "index": 2,
+      "name": "Đại Hoang",
+      "layers": 5,
+      "expectedRealm": 2,
+      "loreId": "lore_dai_hoang",
+      "events": [
+        "ev_hoang_dien",
+        "ev_vien_co_bi_thuoc",
+        "ev_tong_mon",
+        "ev_ma_dao",
+        "ev_cho_ma",
+        "ev_song_an",
+        "ev_doi_tho",
+        "ev_hoang_mo_co",
+        "ev_hoang_sa_mac",
+        "ev_hoang_thuong_doan",
+        "ev_hoang_bia_da"
+      ],
+      "bicanh": [
+        "bc_vien_co_bí_tang",
+        "bc_thu_chien_vu",
+        "bc_cuu_u"
+      ],
+      "enemies": [
+        "e_hoang_thu",
+        "e_hoang_tho",
+        "e_hoang_ao",
+        "e_hoang_4"
+      ],
+      "elites": [
+        "e_elite_hoang"
+      ],
+      "bossId": "e_boss_hoang",
+      "description": "Sa mạc cổ chôn vùi vô số mộ cổ và di tích viễn cổ."
+    },
+    {
+      "id": "reg_loan_ma_hai",
+      "index": 3,
+      "name": "Loạn Ma Hải",
+      "layers": 6,
+      "expectedRealm": 3,
+      "loreId": "lore_loan_ma_hai",
+      "events": [
+        "ev_hai_linh",
+        "ev_vien_co_bi_thuoc",
+        "ev_thuong_hoi",
+        "ev_ban_dao",
+        "ev_ma_dao",
+        "ev_hai_ao_tich",
+        "ev_hai_ngu_dan",
+        "ev_hai_hai_tac",
+        "ev_hai_da_ngam"
+      ],
+      "bicanh": [
+        "bc_phu_su_thap",
+        "bc_vien_co_bí_tang",
+        "bc_dong_thien",
+        "bc_thu_chien_vu"
+      ],
+      "enemies": [
+        "e_hai_thuy",
+        "e_hai_nhan",
+        "e_hai_phongan",
+        "e_hai_4"
+      ],
+      "elites": [
+        "e_elite_hai"
+      ],
+      "bossId": "e_boss_hai",
+      "description": "Vùng biển hỗn loạn nơi hải tặc, yêu thú và kỳ vật cùng tồn tại."
+    },
+    {
+      "id": "reg_yeu_vuc",
+      "index": 4,
+      "name": "Yêu Vực",
+      "layers": 6,
+      "expectedRealm": 4,
+      "loreId": "lore_yeu_vuc",
+      "events": [
+        "ev_yeu_vuc",
+        "ev_thien_long",
+        "ev_tong_mon",
+        "ev_cuu_nguoi",
+        "ev_ma_dao",
+        "ev_yeu_hang",
+        "ev_yeu_hien_linh",
+        "ev_yeu_tieu_dong"
+      ],
+      "bicanh": [
+        "bc_thu_chien_vu",
+        "bc_cuu_u",
+        "bc_hong_hoang_thap"
+      ],
+      "enemies": [
+        "e_yeu_the",
+        "e_yeu_hoa",
+        "e_yeu_loi",
+        "e_yeu_4"
+      ],
+      "elites": [
+        "e_elite_yeu"
+      ],
+      "bossId": "e_boss_yeu",
+      "description": "Lãnh địa bát ngát của muôn loài yêu thú và Thiên Long Yêu Soái."
+    },
+    {
+      "id": "reg_di_ma",
+      "index": 5,
+      "name": "Dị Ma Vực",
+      "layers": 7,
+      "expectedRealm": 5,
+      "loreId": "lore_di_ma",
+      "events": [
+        "ev_ma_nguc",
+        "ev_niet_ban",
+        "ev_vien_co_bi_thuoc",
+        "ev_tong_mon_chon",
+        "ev_ma_dao",
+        "ev_di_ma_am",
+        "ev_di_ma_thach",
+        "ev_di_ma_tan_tich",
+        "ev_di_ma_hoi_sinh"
+      ],
+      "bicanh": [
+        "bc_ma_nguc_di_tich",
+        "bc_thai_co",
+        "bc_cuu_u"
+      ],
+      "enemies": [
+        "e_ma_ao",
+        "e_ma_the",
+        "e_ma_3",
+        "e_ma_4"
+      ],
+      "elites": [
+        "e_elite_ma"
+      ],
+      "bossId": "e_boss_ma",
+      "description": "Chiến trường tàn tích nơi ma âm và Niết Bàn Hỏa cùng tồn tại."
+    },
+    {
+      "id": "reg_gia_ma",
+      "index": 6,
+      "name": "Gia Mã Đế Quốc",
+      "layers": 6,
+      "expectedRealm": 6,
+      "loreId": "lore_gia_ma",
+      "events": [
+        "ev_dptk_di_hoa",
+        "ev_vien_co_bi_thuoc",
+        "ev_tong_mon",
+        "ev_thuong_hoi",
+        "ev_ban_dao",
+        "ev_gia_ma_dau_dai",
+        "ev_gia_ma_thuoc_duoc",
+        "ev_gia_ma_hon_dien"
+      ],
+      "bicanh": [
+        "bc_hon_dien",
+        "bc_dong_thien",
+        "bc_phu_su_thap"
+      ],
+      "enemies": [
+        "e_dptk_dau_gia",
+        "e_gm_2",
+        "e_gm_3",
+        "e_gm_4"
+      ],
+      "elites": [
+        "e_elite_gm"
+      ],
+      "bossId": "e_boss_van_lam",
+      "description": "Vùng đất của Đấu khí, Dị Hỏa và Vân Lam Tông."
+    },
+    {
+      "id": "reg_bac_linh",
+      "index": 7,
+      "name": "Bắc Linh Viện · Mục Vực",
+      "layers": 6,
+      "expectedRealm": 7,
+      "loreId": "lore_bac_linh",
+      "events": [
+        "ev_dct_muc_vuc",
+        "ev_dptk_di_hoa",
+        "ev_tong_mon",
+        "ev_cho_ma",
+        "ev_ban_dao",
+        "ev_bac_linh_thu_vien",
+        "ev_bac_linh_luyen_tran",
+        "ev_bac_linh_muc_vuc"
+      ],
+      "bicanh": [
+        "bc_linh_lo_dinh",
+        "bc_thu_chien_vu",
+        "bc_dong_thien"
+      ],
+      "enemies": [
+        "e_bl_1",
+        "e_bl_2",
+        "e_bl_3",
+        "e_bl_4"
+      ],
+      "elites": [
+        "e_elite_bl"
+      ],
+      "bossId": "e_boss_hac_long",
+      "description": "Nơi linh trận đan xen và Linh Lộ Mục vực mở lối Đại Thiên."
+    },
+    {
+      "id": "reg_thuong_co",
+      "index": 8,
+      "name": "Đại Thiên Thế Giới · Thương Khung Bảng",
+      "layers": 7,
+      "expectedRealm": 8,
+      "loreId": "lore_thuong_co",
+      "events": [
+        "ev_vdck_dai_thien",
+        "ev_dptk_di_hoa",
+        "ev_dct_muc_vuc",
+        "ev_tong_mon_chon",
+        "ev_ma_dao",
+        "ev_thuong_co_bang_dai",
+        "ev_thuong_co_cuong_gia",
+        "ev_thuong_co_tan_du"
+      ],
+      "bicanh": [
+        "bc_thuong_co_cong",
+        "bc_hon_dien",
+        "bc_ma_nguc_di_tich",
+        "bc_thai_co"
+      ],
+      "enemies": [
+        "e_tc_cong_ve",
+        "e_tc_ao_chi_ton",
+        "e_tc_3",
+        "e_tc_4"
+      ],
+      "elites": [
+        "e_elite_tc"
+      ],
+      "bossId": "e_final",
+      "description": "Đỉnh cao ba thế giới giao thoa, nơi trận chiến cuối cùng với Tà Thần diễn ra."
+    }
+  ],
+  "enemies": {
+    "e_viem_1": {
+      "id": "e_viem_1",
+      "name": "Dã Lang Hậu Sơn",
+      "roleLabel": "Yêu thú hạ giai",
+      "description": "Sói hoang quanh chân núi Viêm Thành.",
+      "enemyKind": "beast",
+      "element": "body",
+      "hp": 70,
+      "atk": 10,
+      "def": 3,
+      "exp": 26,
+      "stones": 14,
+      "skills": [
+        "great_strength",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_body"
+    },
+    "e_viem_2": {
+      "id": "e_viem_2",
+      "name": "Sơn Tặc Ngoại Thành",
+      "roleLabel": "Tán tu lưu manh",
+      "description": "Cướp vặt dọc đường vào Viêm Thành.",
+      "enemyKind": "human",
+      "element": "fire",
+      "hp": 76,
+      "atk": 11,
+      "def": 3,
+      "exp": 28,
+      "stones": 16,
+      "skills": [
+        "fireball",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_fire"
+    },
+    "e_viem_3": {
+      "id": "e_viem_3",
+      "name": "Xích Hầu Rừng Sâu",
+      "roleLabel": "Tiểu yêu thú",
+      "description": "Khỉ đỏ hung hãn bám cây.",
+      "enemyKind": "beast",
+      "element": "wind",
+      "hp": 74,
+      "atk": 12,
+      "def": 2,
+      "exp": 27,
+      "stones": 15,
+      "skills": [
+        "quickstep",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_wind"
+    },
+    "e_viem_4": {
+      "id": "e_viem_4",
+      "name": "Hộ Vệ Huyết Lang",
+      "roleLabel": "Đệ tử bang phái",
+      "description": "Tay chân vòng ngoài Huyết Lang Bang.",
+      "enemyKind": "human",
+      "element": "tool",
+      "hp": 82,
+      "atk": 12,
+      "def": 4,
+      "exp": 30,
+      "stones": 18,
+      "skills": [
+        "bomb",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_tool"
+    },
+    "e_lam_gia_ho": {
+      "id": "e_lam_gia_ho",
+      "name": "Lâm Gia Võ Giả",
+      "roleLabel": "Đệ tử Lâm gia",
+      "description": "Võ giả trên lôi đài tộc hội.",
+      "enemyKind": "human",
+      "element": "body",
+      "hp": 90,
+      "atk": 13,
+      "def": 5,
+      "exp": 32,
+      "stones": 20,
+      "skills": [
+        "gale_palm",
+        "great_strength",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_body"
+    },
+    "e_elite_wolf": {
+      "id": "e_elite_wolf",
+      "name": "Huyết Lang Bang Cao Thủ",
+      "roleLabel": "Tinh anh · Viêm Thành",
+      "description": "Sát thủ khét tiếng của Huyết Lang Bang.",
+      "enemyKind": "human",
+      "element": "tool",
+      "hp": 110,
+      "atk": 18,
+      "def": 6,
+      "exp": 48,
+      "stones": 32,
+      "isBoss": true,
+      "skills": [
+        "puppet",
+        "bomb",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_tool"
+    },
+    "e_boss_viem": {
+      "id": "e_boss_viem",
+      "name": "Viêm Thành Thành Vệ",
+      "roleLabel": "Thủ lĩnh · Hỏa",
+      "description": "Đội trưởng thành vệ trấn giữ Viêm Thành.",
+      "enemyKind": "human",
+      "element": "fire",
+      "hp": 130,
+      "atk": 15,
+      "def": 6,
+      "exp": 80,
+      "stones": 55,
+      "isBoss": true,
+      "skills": [
+        "fireball",
+        "balsam",
+        "bloodboil",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_fire"
+    },
+    "e_loi_ngoai": {
+      "id": "e_loi_ngoai",
+      "name": "Lôi Uyên Ngoại Môn",
+      "roleLabel": "Đệ tử ngoại môn",
+      "description": "Học trò mới nhập môn Lôi Uyên.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 120,
+      "atk": 16,
+      "def": 6,
+      "exp": 40,
+      "stones": 20,
+      "skills": [
+        "thunderfall",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_loi_noi": {
+      "id": "e_loi_noi",
+      "name": "Lôi Uyên Nội Môn",
+      "roleLabel": "Đệ tử nội môn",
+      "description": "Đệ tử thành thạo lôi thương.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 135,
+      "atk": 18,
+      "def": 7,
+      "exp": 45,
+      "stones": 24,
+      "skills": [
+        "thunderfall",
+        "static_field",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_loi_thu": {
+      "id": "e_loi_thu",
+      "name": "Hồng Hoang Lôi Thú",
+      "roleLabel": "Thủ tháp lôi thú",
+      "description": "Quái thú hấp thu điện quang.",
+      "enemyKind": "beast",
+      "element": "lightning",
+      "hp": 140,
+      "atk": 19,
+      "def": 7,
+      "exp": 46,
+      "stones": 26,
+      "skills": [
+        "thunderfall",
+        "chidori",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_loi_4": {
+      "id": "e_loi_4",
+      "name": "Hành Giả Mây Sét",
+      "roleLabel": "Tán tu lôi đạo",
+      "description": "Tu sĩ du hành qua khe sét.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 130,
+      "atk": 17,
+      "def": 6,
+      "exp": 42,
+      "stones": 22,
+      "skills": [
+        "chidori",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_elite_loi": {
+      "id": "e_elite_loi",
+      "name": "Lôi Trận Thủ Vệ",
+      "roleLabel": "Tinh anh · Lôi Uyên",
+      "description": "Kẻ canh giữ cột đồng lôi đỉnh.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 185,
+      "atk": 28,
+      "def": 11,
+      "exp": 70,
+      "stones": 45,
+      "isBoss": true,
+      "skills": [
+        "thunderfall",
+        "chidori",
+        "static_field",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_boss_loi": {
+      "id": "e_boss_loi",
+      "name": "Lôi Yêu Soái",
+      "roleLabel": "Thủ lĩnh · Lôi",
+      "description": "Thủ lĩnh yêu tộc chiếm cứ đỉnh Lôi Uyên.",
+      "enemyKind": "beast",
+      "element": "lightning",
+      "hp": 205,
+      "atk": 23,
+      "def": 9,
+      "exp": 115,
+      "stones": 75,
+      "isBoss": true,
+      "skills": [
+        "thunderfall",
+        "chidori",
+        "flying_thunder_god",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_hoang_thu": {
+      "id": "e_hoang_thu",
+      "name": "Hoang Thú Thủ Hộ",
+      "roleLabel": "Thủ hộ thú",
+      "description": "Dã thú da dày giữ cửa di tích.",
+      "enemyKind": "beast",
+      "element": "earth",
+      "hp": 190,
+      "atk": 24,
+      "def": 9,
+      "exp": 55,
+      "stones": 30,
+      "skills": [
+        "mud_wall",
+        "great_mud_river",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_earth"
+    },
+    "e_hoang_tho": {
+      "id": "e_hoang_tho",
+      "name": "Thủ Mộ Thạch Nhân",
+      "roleLabel": "Khôi lỗi đá",
+      "description": "Binh lính đá cổ trấn giữ mộ.",
+      "enemyKind": "human",
+      "element": "earth",
+      "hp": 205,
+      "atk": 25,
+      "def": 11,
+      "exp": 58,
+      "stones": 32,
+      "skills": [
+        "earth_prison",
+        "mud_wall",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_earth"
+    },
+    "e_hoang_ao": {
+      "id": "e_hoang_ao",
+      "name": "Cửu U Khôi Lỗi",
+      "roleLabel": "Âm khí khôi lỗi",
+      "description": "Khôi lỗi xuất hiện trong Cửu U Động.",
+      "enemyKind": "human",
+      "element": "tool",
+      "hp": 195,
+      "atk": 24,
+      "def": 10,
+      "exp": 56,
+      "stones": 30,
+      "skills": [
+        "puppet",
+        "substitution",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_tool"
+    },
+    "e_hoang_4": {
+      "id": "e_hoang_4",
+      "name": "Bão Cát Lang Vương",
+      "roleLabel": "Quái thú sa mạc",
+      "description": "Sói lớn săn mồi trong bão cát.",
+      "enemyKind": "beast",
+      "element": "wind",
+      "hp": 185,
+      "atk": 26,
+      "def": 8,
+      "exp": 54,
+      "stones": 28,
+      "skills": [
+        "gale_palm",
+        "quickstep",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_wind"
+    },
+    "e_elite_hoang": {
+      "id": "e_elite_hoang",
+      "name": "Âm Khôi Trưởng Lão",
+      "roleLabel": "Tinh anh · Đại Hoang",
+      "description": "Trưởng lão Âm Khôi Tông tuần tra di tích.",
+      "enemyKind": "human",
+      "element": "earth",
+      "hp": 260,
+      "atk": 35,
+      "def": 15,
+      "exp": 95,
+      "stones": 60,
+      "isBoss": true,
+      "skills": [
+        "earth_prison",
+        "detonating_clay",
+        "mud_wall",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_earth"
+    },
+    "e_boss_hoang": {
+      "id": "e_boss_hoang",
+      "name": "Hoàng Phủ Thạch",
+      "roleLabel": "Thủ lĩnh · Thổ",
+      "description": "Cường giả thổ đạo trấn thủ bia cổ Đại Hoang.",
+      "enemyKind": "human",
+      "element": "earth",
+      "hp": 280,
+      "atk": 31,
+      "def": 10,
+      "exp": 160,
+      "stones": 95,
+      "isBoss": true,
+      "skills": [
+        "great_mud_river",
+        "detonating_clay",
+        "earth_prison",
+        "mud_wall",
+        null,
+        null
+      ],
+      "passiveId": "p_earth"
+    },
+    "e_hai_thuy": {
+      "id": "e_hai_thuy",
+      "name": "Thủy Quái Xác Thuyền",
+      "roleLabel": "Hải yêu",
+      "description": "Quái vật ẩn trong xác thuyền chìm.",
+      "enemyKind": "beast",
+      "element": "water",
+      "hp": 290,
+      "atk": 38,
+      "def": 15,
+      "exp": 75,
+      "stones": 40,
+      "skills": [
+        "giant_waterfall",
+        "mist_hide",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_water"
+    },
+    "e_hai_nhan": {
+      "id": "e_hai_nhan",
+      "name": "Hải Tặc Đầu Lĩnh",
+      "roleLabel": "Đao khách biển",
+      "description": "Hải tặc tàn bạo vùng Loạn Ma Hải.",
+      "enemyKind": "human",
+      "element": "water",
+      "hp": 275,
+      "atk": 39,
+      "def": 14,
+      "exp": 72,
+      "stones": 42,
+      "skills": [
+        "crystal_blade",
+        "liquor",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_water"
+    },
+    "e_hai_phongan": {
+      "id": "e_hai_phongan",
+      "name": "Thủ Hang Phù Sư",
+      "roleLabel": "Tu sĩ phong ấn",
+      "description": "Kẻ ẩn tu trong hang đá ngầm.",
+      "enemyKind": "human",
+      "element": "seal",
+      "hp": 285,
+      "atk": 37,
+      "def": 15,
+      "exp": 76,
+      "stones": 44,
+      "skills": [
+        "five_element_seal",
+        "prayer",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_seal"
+    },
+    "e_hai_4": {
+      "id": "e_hai_4",
+      "name": "Băng Giao Biển Sâu",
+      "roleLabel": "Hải thú",
+      "description": "Giao long băng ẩn dưới sóng đen.",
+      "enemyKind": "beast",
+      "element": "water",
+      "hp": 310,
+      "atk": 40,
+      "def": 16,
+      "exp": 80,
+      "stones": 45,
+      "skills": [
+        "crystal_blade",
+        "giant_waterfall",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_water"
+    },
+    "e_elite_hai": {
+      "id": "e_elite_hai",
+      "name": "Lam Hải Độc Tướng",
+      "roleLabel": "Tinh anh · Loạn Ma Hải",
+      "description": "Phó soái nắm giữ hải lưu Loạn Ma Hải.",
+      "enemyKind": "human",
+      "element": "water",
+      "hp": 380,
+      "atk": 48,
+      "def": 20,
+      "exp": 130,
+      "stones": 80,
+      "isBoss": true,
+      "skills": [
+        "giant_waterfall",
+        "crystal_blade",
+        "prayer",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_water"
+    },
+    "e_boss_hai": {
+      "id": "e_boss_hai",
+      "name": "Loạn Ma Hải Chủ",
+      "roleLabel": "Thủ lĩnh · Thủy",
+      "description": "Bá chủ thống lĩnh vạn đảo Loạn Ma Hải.",
+      "enemyKind": "human",
+      "element": "water",
+      "hp": 450,
+      "atk": 54,
+      "def": 22,
+      "exp": 230,
+      "stones": 130,
+      "isBoss": true,
+      "skills": [
+        "giant_waterfall",
+        "crystal_blade",
+        "mist_hide",
+        "water_colliding_wave",
+        null,
+        null
+      ],
+      "passiveId": "p_water"
+    },
+    "e_yeu_the": {
+      "id": "e_yeu_the",
+      "name": "Hung Bạo Yêu Thú",
+      "roleLabel": "Yêu thú chiến đấu",
+      "description": "Chiến thú khát máu vùng Yêu Vực.",
+      "enemyKind": "beast",
+      "element": "body",
+      "hp": 380,
+      "atk": 49,
+      "def": 19,
+      "exp": 95,
+      "stones": 50,
+      "skills": [
+        "great_strength",
+        "lotus_skill",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_body"
+    },
+    "e_yeu_hoa": {
+      "id": "e_yeu_hoa",
+      "name": "Xích Diệm Yêu Hổ",
+      "roleLabel": "Yêu hổ hỏa hệ",
+      "description": "Hổ lửa canh hang xương thú.",
+      "enemyKind": "beast",
+      "element": "fire",
+      "hp": 390,
+      "atk": 52,
+      "def": 18,
+      "exp": 98,
+      "stones": 52,
+      "skills": [
+        "fireball",
+        "bloodboil",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_fire"
+    },
+    "e_yeu_loi": {
+      "id": "e_yeu_loi",
+      "name": "Lôi Đình Yêu Thú",
+      "roleLabel": "Chiến thú lôi đạo",
+      "description": "Yêu thú cổ đấu trường Thú Chiến Vực.",
+      "enemyKind": "beast",
+      "element": "lightning",
+      "hp": 395,
+      "atk": 51,
+      "def": 19,
+      "exp": 96,
+      "stones": 50,
+      "skills": [
+        "thunderfall",
+        "chidori",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_yeu_4": {
+      "id": "e_yeu_4",
+      "name": "Cuồng Phong Yêu Ưng",
+      "roleLabel": "Không trung yêu thú",
+      "description": "Ưng lớn xé gió từ trên cao.",
+      "enemyKind": "beast",
+      "element": "wind",
+      "hp": 365,
+      "atk": 50,
+      "def": 17,
+      "exp": 92,
+      "stones": 48,
+      "skills": [
+        "windstorm_array",
+        "gale_palm",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_wind"
+    },
+    "e_elite_yeu": {
+      "id": "e_elite_yeu",
+      "name": "Kim Bằng Yêu Tướng",
+      "roleLabel": "Tinh anh · Yêu Vực",
+      "description": "Chiến tướng cánh vàng dưới trướng Yêu Soái.",
+      "enemyKind": "beast",
+      "element": "wind",
+      "hp": 480,
+      "atk": 62,
+      "def": 24,
+      "exp": 165,
+      "stones": 100,
+      "isBoss": true,
+      "skills": [
+        "windstorm_array",
+        "rasengan",
+        "quickstep",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_wind"
+    },
+    "e_boss_yeu": {
+      "id": "e_boss_yeu",
+      "name": "Thiên Long Yêu Soái",
+      "roleLabel": "Thủ lĩnh · Phong",
+      "description": "Chí cường Yêu Vực điều khiển cuồng phong.",
+      "enemyKind": "beast",
+      "element": "wind",
+      "hp": 560,
+      "atk": 66,
+      "def": 26,
+      "exp": 310,
+      "stones": 170,
+      "isBoss": true,
+      "skills": [
+        "windstorm_array",
+        "gale_palm",
+        "rasengan",
+        "quickstep",
+        null,
+        null
+      ],
+      "passiveId": "p_wind"
+    },
+    "e_ma_ao": {
+      "id": "e_ma_ao",
+      "name": "Dị Ma Ảo Ảnh",
+      "roleLabel": "Ma tộc ảo thuật",
+      "description": "Ma ảnh xâm thực tâm trí.",
+      "enemyKind": "human",
+      "element": "illusion",
+      "hp": 540,
+      "atk": 66,
+      "def": 26,
+      "exp": 120,
+      "stones": 65,
+      "skills": [
+        "death_mirage",
+        "assasinate",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_illusion"
+    },
+    "e_ma_the": {
+      "id": "e_ma_the",
+      "name": "Oán Linh Ma Thể",
+      "roleLabel": "Chiến hồn cổ đại",
+      "description": "Oán khí tích tụ ở Thái Cổ Chiến Trường.",
+      "enemyKind": "human",
+      "element": "illusion",
+      "hp": 560,
+      "atk": 68,
+      "def": 27,
+      "exp": 125,
+      "stones": 68,
+      "skills": [
+        "substitution",
+        "death_mirage",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_illusion"
+    },
+    "e_ma_3": {
+      "id": "e_ma_3",
+      "name": "Hắc Lôi Ma Binh",
+      "roleLabel": "Ma binh lôi sát",
+      "description": "Binh sĩ ma tộc mang hắc lôi.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 550,
+      "atk": 70,
+      "def": 26,
+      "exp": 122,
+      "stones": 65,
+      "skills": [
+        "chidori",
+        "static_field",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_ma_4": {
+      "id": "e_ma_4",
+      "name": "Hỏa Ma Hộ Pháp",
+      "roleLabel": "Ma tướng hỏa diệm",
+      "description": "Kẻ canh giữ Niết Bàn Hỏa.",
+      "enemyKind": "human",
+      "element": "fire",
+      "hp": 580,
+      "atk": 72,
+      "def": 28,
+      "exp": 130,
+      "stones": 70,
+      "skills": [
+        "amaterasu",
+        "bloodboil",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_fire"
+    },
+    "e_elite_ma": {
+      "id": "e_elite_ma",
+      "name": "Dị Ma Tướng",
+      "roleLabel": "Tinh anh · Dị Ma Vực",
+      "description": "Tướng lĩnh Dị Ma trỗi dậy từ Ma Ngục.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 700,
+      "atk": 82,
+      "def": 34,
+      "exp": 210,
+      "stones": 125,
+      "isBoss": true,
+      "skills": [
+        "chidori",
+        "flying_thunder_god",
+        "cursed_seal",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_boss_ma": {
+      "id": "e_boss_ma",
+      "name": "Dị Ma Vương",
+      "roleLabel": "Thủ lĩnh · Ảo thuật",
+      "description": "Ma vương thống lĩnh huyễn cảnh Dị Ma Vực.",
+      "enemyKind": "human",
+      "element": "illusion",
+      "hp": 850,
+      "atk": 92,
+      "def": 36,
+      "exp": 420,
+      "stones": 220,
+      "isBoss": true,
+      "skills": [
+        "death_mirage",
+        "assasinate",
+        "substitution",
+        "sexy_technique",
+        null,
+        null
+      ],
+      "passiveId": "p_illusion"
+    },
+    "e_dptk_dau_gia": {
+      "id": "e_dptk_dau_gia",
+      "name": "Đấu Giả Gia Mã",
+      "roleLabel": "Võ giả đấu khí",
+      "description": "Cao thủ đấu đài Gia Mã Đế Quốc.",
+      "enemyKind": "human",
+      "element": "fire",
+      "hp": 660,
+      "atk": 78,
+      "def": 30,
+      "exp": 145,
+      "stones": 75,
+      "skills": [
+        "fireball",
+        "lotus_skill",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_fire"
+    },
+    "e_gm_2": {
+      "id": "e_gm_2",
+      "name": "Đệ Tử Vân Lam",
+      "roleLabel": "Kiếm khách gió mây",
+      "description": "Đệ tử chân truyền Vân Lam Tông.",
+      "enemyKind": "human",
+      "element": "wind",
+      "hp": 650,
+      "atk": 80,
+      "def": 29,
+      "exp": 148,
+      "stones": 78,
+      "skills": [
+        "quickstep",
+        "gale_palm",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_wind"
+    },
+    "e_gm_3": {
+      "id": "e_gm_3",
+      "name": "Mật Sứ Hồn Điện",
+      "roleLabel": "Áo choàng đen",
+      "description": "Kẻ săn lùng Dị Hỏa khắp đế quốc.",
+      "enemyKind": "human",
+      "element": "seal",
+      "hp": 680,
+      "atk": 82,
+      "def": 31,
+      "exp": 152,
+      "stones": 80,
+      "skills": [
+        "cursed_seal",
+        "five_element_seal",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_seal"
+    },
+    "e_gm_4": {
+      "id": "e_gm_4",
+      "name": "Hộ Đan Dược Sư",
+      "roleLabel": "Tu sĩ đan đạo",
+      "description": "Luyện dược sư thủ hộ lò đan.",
+      "enemyKind": "human",
+      "element": "healing",
+      "hp": 700,
+      "atk": 76,
+      "def": 32,
+      "exp": 155,
+      "stones": 82,
+      "skills": [
+        "mystical_palm",
+        "chakra_blade",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_healing"
+    },
+    "e_elite_gm": {
+      "id": "e_elite_gm",
+      "name": "Vân Lam Hộ Pháp",
+      "roleLabel": "Tinh anh · Gia Mã",
+      "description": "Đại hộ pháp giữ sơn môn Vân Lam.",
+      "enemyKind": "human",
+      "element": "fire",
+      "hp": 800,
+      "atk": 93,
+      "def": 36,
+      "exp": 250,
+      "stones": 145,
+      "isBoss": true,
+      "skills": [
+        "sunset",
+        "balsam",
+        "fireball",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_fire"
+    },
+    "e_boss_van_lam": {
+      "id": "e_boss_van_lam",
+      "name": "Hồn Điện Đan Tôn",
+      "roleLabel": "Thủ lĩnh · Y thuật",
+      "description": "Tôn giả y độc song tu trấn giữ Hồn Điện.",
+      "enemyKind": "human",
+      "element": "healing",
+      "hp": 1150,
+      "atk": 115,
+      "def": 45,
+      "exp": 520,
+      "stones": 260,
+      "isBoss": true,
+      "skills": [
+        "mystical_palm",
+        "pre_healing",
+        "chakra_blade",
+        "creation_rebirth",
+        null,
+        null
+      ],
+      "passiveId": "p_healing"
+    },
+    "e_bl_1": {
+      "id": "e_bl_1",
+      "name": "Đệ Tử Bắc Linh",
+      "roleLabel": "Học viên linh trận",
+      "description": "Thiên tài trẻ tại Bắc Linh Viện.",
+      "enemyKind": "human",
+      "element": "seal",
+      "hp": 760,
+      "atk": 90,
+      "def": 34,
+      "exp": 175,
+      "stones": 90,
+      "skills": [
+        "five_element_seal",
+        "chakra_blade",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_seal"
+    },
+    "e_bl_2": {
+      "id": "e_bl_2",
+      "name": "Trận Sư Mục Vực",
+      "roleLabel": "Linh trận sư",
+      "description": "Kẻ bố trận trên đường biên Mục Vực.",
+      "enemyKind": "human",
+      "element": "earth",
+      "hp": 780,
+      "atk": 92,
+      "def": 36,
+      "exp": 180,
+      "stones": 92,
+      "skills": [
+        "earth_prison",
+        "detonating_clay",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_earth"
+    },
+    "e_bl_3": {
+      "id": "e_bl_3",
+      "name": "Linh Lộ Hành Giả",
+      "roleLabel": "Kẻ thử thách Linh Lộ",
+      "description": "Tu sĩ từng khắc tên trên Linh Lộ.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 790,
+      "atk": 95,
+      "def": 35,
+      "exp": 185,
+      "stones": 95,
+      "skills": [
+        "chidori",
+        "flying_thunder_god",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_bl_4": {
+      "id": "e_bl_4",
+      "name": "Hắc Viêm Yêu Lang",
+      "roleLabel": "Yêu thú Mục Vực",
+      "description": "Sói đen rình quanh rừng Bắc Linh.",
+      "enemyKind": "beast",
+      "element": "body",
+      "hp": 810,
+      "atk": 96,
+      "def": 37,
+      "exp": 188,
+      "stones": 96,
+      "skills": [
+        "great_strength",
+        "eight_trigram_palm",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_body"
+    },
+    "e_elite_bl": {
+      "id": "e_elite_bl",
+      "name": "Bắc Linh Thủ Tịch",
+      "roleLabel": "Tinh anh · Bắc Linh",
+      "description": "Học viên đứng đầu ngoại viện.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 890,
+      "atk": 103,
+      "def": 40,
+      "exp": 290,
+      "stones": 170,
+      "isBoss": true,
+      "skills": [
+        "thunderfall",
+        "flying_thunder_god",
+        "static_field",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_boss_hac_long": {
+      "id": "e_boss_hac_long",
+      "name": "Hắc Long Chí Tôn",
+      "roleLabel": "Thủ lĩnh · Thể thuật",
+      "description": "Chí tôn nhục thân mang long lực tuyệt đỉnh.",
+      "enemyKind": "beast",
+      "element": "body",
+      "hp": 1280,
+      "atk": 128,
+      "def": 48,
+      "exp": 640,
+      "stones": 320,
+      "isBoss": true,
+      "skills": [
+        "great_strength",
+        "lotus_skill",
+        "eight_trigram_palm",
+        "eight_inner_gates",
+        null,
+        null
+      ],
+      "passiveId": "p_body"
+    },
+    "e_tc_cong_ve": {
+      "id": "e_tc_cong_ve",
+      "name": "Cường Giả Gác Bảng",
+      "roleLabel": "Thủ vệ Thương Khung",
+      "description": "Lão giả trấn giữ chân bảng đá.",
+      "enemyKind": "human",
+      "element": "tool",
+      "hp": 880,
+      "atk": 104,
+      "def": 40,
+      "exp": 210,
+      "stones": 110,
+      "skills": [
+        "puppet",
+        "bomb",
+        "snared",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_tool"
+    },
+    "e_tc_ao_chi_ton": {
+      "id": "e_tc_ao_chi_ton",
+      "name": "Hư Ảnh Chí Tôn",
+      "roleLabel": "Tàn dư ba thế giới",
+      "description": "Ý niệm còn sót lại của Chí Tôn cổ.",
+      "enemyKind": "human",
+      "element": "illusion",
+      "hp": 910,
+      "atk": 108,
+      "def": 41,
+      "exp": 220,
+      "stones": 115,
+      "skills": [
+        "death_mirage",
+        "izanagi",
+        "amaterasu",
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_illusion"
+    },
+    "e_tc_3": {
+      "id": "e_tc_3",
+      "name": "Thiên Khung Kiếm Linh",
+      "roleLabel": "Khí linh thượng cổ",
+      "description": "Linh hồn kiếm cổ bay quanh tầng mây.",
+      "enemyKind": "human",
+      "element": "wind",
+      "hp": 895,
+      "atk": 106,
+      "def": 40,
+      "exp": 215,
+      "stones": 112,
+      "skills": [
+        "rasengan",
+        "windstorm_array",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_wind"
+    },
+    "e_tc_4": {
+      "id": "e_tc_4",
+      "name": "Tam Đạo Ấn Linh",
+      "roleLabel": "Ấn linh thủ bảng",
+      "description": "Linh thể hợp thành từ ba dòng sáng.",
+      "enemyKind": "human",
+      "element": "seal",
+      "hp": 920,
+      "atk": 110,
+      "def": 42,
+      "exp": 225,
+      "stones": 118,
+      "skills": [
+        "five_element_seal",
+        "dead_demon_seal",
+        null,
+        null,
+        null,
+        null
+      ],
+      "passiveId": "p_seal"
+    },
+    "e_elite_tc": {
+      "id": "e_elite_tc",
+      "name": "Lôi Đế Khí Linh",
+      "roleLabel": "Tinh anh · Đại Thiên",
+      "description": "Thần binh hóa linh gác cửa Thương Khung.",
+      "enemyKind": "human",
+      "element": "lightning",
+      "hp": 1000,
+      "atk": 118,
+      "def": 46,
+      "exp": 340,
+      "stones": 200,
+      "isBoss": true,
+      "skills": [
+        "thunderfall",
+        "chidori",
+        "flying_thunder_god",
+        "static_field",
+        null,
+        null
+      ],
+      "passiveId": "p_lightning"
+    },
+    "e_boss_thuong_co": {
+      "id": "e_boss_thuong_co",
+      "name": "Khí Linh Thương Khung",
+      "roleLabel": "Thủ lĩnh · Nhẫn cụ",
+      "description": "Khí linh tối thượng của Đại Thiên Thế Giới.",
+      "enemyKind": "human",
+      "element": "tool",
+      "hp": 1500,
+      "atk": 140,
+      "def": 55,
+      "exp": 780,
+      "stones": 380,
+      "isBoss": true,
+      "skills": [
+        "puppet",
+        "bomb",
+        "liquor",
+        "snared",
+        null,
+        null
+      ],
+      "passiveId": "p_tool"
+    },
+    "e_final": {
+      "id": "e_final",
+      "name": "Tà Thần",
+      "roleLabel": "Trận Cuối · Phong Ấn",
+      "description": "Chúa tể Dị Ma tối cao ngự trị bên kia Thương Khung Bảng.",
+      "enemyKind": "beast",
+      "element": "seal",
+      "hp": 1850,
+      "atk": 150,
+      "def": 58,
+      "exp": 1200,
+      "stones": 600,
+      "isBoss": true,
+      "skills": [
+        "tailed_beast_heart",
+        "cursed_seal",
+        "five_element_seal",
+        "dead_demon_seal",
+        "amaterasu",
+        "izanagi"
+      ],
+      "passiveId": "p_seal"
+    }
+  },
+  "shopSkillPool": [
+    {
+      "id": "balsam",
+      "viName": "Tán Hỏa Liên",
+      "price": 70,
+      "desc": "Phản công 3 phi tiêu hỏa liên."
+    },
+    {
+      "id": "crystal_blade",
+      "viName": "Băng Tinh Kiếm",
+      "price": 70,
+      "desc": "Kiếm băng xuyên giáp."
+    },
+    {
+      "id": "earth_prison",
+      "viName": "Thổ Lao",
+      "price": 70,
+      "desc": "Khóa chân & rút linh lực."
+    },
+    {
+      "id": "chidori",
+      "viName": "Lôi Thiết",
+      "price": 70,
+      "desc": "Bạo kích điện xuyên thấu."
+    },
+    {
+      "id": "gale_palm",
+      "viName": "Liệt Phong Chưởng",
+      "price": 70,
+      "desc": "Lưỡi gió đẩy lùi địch."
+    },
+    {
+      "id": "lotus_skill",
+      "viName": "Liên Hoa",
+      "price": 95,
+      "desc": "Quấn xiết gây chấn động lớn."
+    },
+    {
+      "id": "rasengan",
+      "viName": "Loa Toàn Hoàn",
+      "price": 95,
+      "desc": "Cầu xoáy xuyên giáp cực mạnh."
+    },
+    {
+      "id": "substitution",
+      "viName": "Thế Thân Thuật",
+      "price": 95,
+      "desc": "Giảm sát thương chí mạng bằng thế thân."
+    },
+    {
+      "id": "mystical_palm",
+      "viName": "Hồi Xuân Chưởng",
+      "price": 95,
+      "desc": "Hồi sinh lực và giải độc."
+    },
+    {
+      "id": "puppet",
+      "viName": "Khôi Lỗi",
+      "price": 70,
+      "desc": "Phi châm mang độc tố."
+    },
+    {
+      "id": "five_element_seal",
+      "viName": "Ngũ Hành Phong Ấn",
+      "price": 120,
+      "desc": "Phong ấn nguyên lực đối thủ."
+    },
+    {
+      "id": "amaterasu",
+      "viName": "Thiên Chiếu",
+      "price": 120,
+      "desc": "Hắc hỏa thiêu đốt không tắt."
+    }
+  ]
+}

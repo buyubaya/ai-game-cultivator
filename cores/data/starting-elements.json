@@ -1,0 +1,121 @@
+{
+  "startingElements": {
+    "fire": {
+      "id": "fire",
+      "name": "Fire Element",
+      "viName": "Hỏa Hệ Linh Căn",
+      "description": "Sở hữu tinh huyết nóng bỏng, đòn công kích mang uy lực bùng nổ, dễ tạo hiệu ứng Bỏng và thiêu đốt kẻ địch.",
+      "bonusStats": {},
+      "startingSkillId": "fireball",
+      "starterSkillIds": [
+        "fireball",
+        "balsam",
+        "bloodboil",
+        "sunset"
+      ],
+      "category": "fire"
+    },
+    "water": {
+      "id": "water",
+      "name": "Water Element",
+      "viName": "Thủy Hệ Linh Căn",
+      "description": "Tâm tính tĩnh lặng như băng nước, linh lực dồi dào, gia tăng khả năng né tránh và băng phong kẻ địch.",
+      "bonusStats": {},
+      "startingSkillId": "mist_hide",
+      "starterSkillIds": [
+        "mist_hide",
+        "giant_waterfall",
+        "crystal_blade",
+        "prayer"
+      ],
+      "category": "water"
+    },
+    "earth": {
+      "id": "earth",
+      "name": "Earth Element",
+      "viName": "Thổ Hệ Linh Căn",
+      "description": "Hấp thụ nguyên khí đại địa, thể phách vững chãi, gia tăng phòng ngự giáp và khả năng phản đòn.",
+      "bonusStats": {},
+      "startingSkillId": "mud_wall",
+      "starterSkillIds": [
+        "mud_wall",
+        "great_mud_river",
+        "detonating_clay",
+        "earth_prison"
+      ],
+      "category": "earth"
+    },
+    "lightning": {
+      "id": "lightning",
+      "name": "Lightning Element",
+      "viName": "Lôi Hệ Linh Căn",
+      "description": "Bẩm sinh hòa hợp với thiên phạt lôi đình, tốc độ ra đòn cực nhanh, uy lực bạo kích chí mạng.",
+      "bonusStats": {},
+      "startingSkillId": "thunderfall",
+      "starterSkillIds": [
+        "thunderfall",
+        "chidori",
+        "static_field",
+        "flying_thunder_god"
+      ],
+      "category": "lightning"
+    },
+    "wind": {
+      "id": "wind",
+      "name": "Wind Element",
+      "viName": "Phong Hệ Linh Căn",
+      "description": "Thân pháp như gió cuốn, liên kích chớp nhoáng, né tránh đòn đánh kẻ địch với tốc độ chóng mặt.",
+      "bonusStats": {},
+      "startingSkillId": "quickstep",
+      "starterSkillIds": [
+        "quickstep",
+        "windstorm_array",
+        "gale_palm",
+        "rasengan"
+      ],
+      "category": "wind"
+    },
+    "body": {
+      "id": "body",
+      "name": "Body Technique",
+      "viName": "Thể Thuật Chuyên Tu",
+      "description": "Bỏ qua nguyên lực màu mè, chuyên tu khí huyết nhục thân, lực đạo vô song, một quyền chấn vỡ sơn hà.",
+      "bonusStats": {},
+      "startingSkillId": "great_strength",
+      "starterSkillIds": [
+        "great_strength",
+        "lotus_skill",
+        "eight_trigram_palm",
+        "eight_inner_gates"
+      ],
+      "category": "body"
+    }
+  },
+  "lockedCategoriesInfo": [
+    {
+      "id": "tool",
+      "viName": "Nhẫn Cụ (Ninja Tool)",
+      "desc": "Chế tạo độc dược, khôi lỗi và bạo viêm châu. Chỉ mở khóa khi gia nhập thương hội hoặc nhận dị bảo."
+    },
+    {
+      "id": "seal",
+      "viName": "Phong Ấn (Sealing)",
+      "desc": "Khắc chú ấn, phong ấn tu vi địch. Chỉ lĩnh ngộ khi bái sư cường giả hoặc đạt cảnh giới cao."
+    },
+    {
+      "id": "illusion",
+      "viName": "Ảo Thuật (Illusion)",
+      "desc": "Tạo huyễn cảnh, ám sát chớp nhoáng. Yêu cầu tâm lực thâm hậu hoặc truyền thừa thượng cổ."
+    },
+    {
+      "id": "healing",
+      "viName": "Y Thuật (Healing)",
+      "desc": "Đan dược trị liệu và bí pháp hồi sinh. Thường do các vị trưởng lão luyện đan sư hoặc tông môn nắm giữ."
+    },
+    {
+      "id": "scroll",
+      "viName": "Quyển Trục Cấm Thuật (Scrolls)",
+      "desc": "Thiên Chiếu, Thủy Ba Bạo, Y Tà Na Kỳ. Cấm thuật thượng cổ chỉ xuất hiện trong bí cảnh lớn."
+    }
+  ]
+}

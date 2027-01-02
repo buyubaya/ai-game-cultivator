@@ -1,0 +1,47 @@
+{
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "columns": 8,
+  "anchor": {
+    "x": 128,
+    "y": 232
+  },
+  "animations": {
+    "idle": {
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "strip": "/assets/sprites/rows/idle.png"
+    },
+    "attack": {
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "strip": "/assets/sprites/rows/attack.png"
+    },
+    "handSeal": {
+      "frames": 8,
+      "fps": 12,
+      "loop": false,
+      "strip": "/assets/sprites/rows/handSeal.png"
+    },
+    "blink_out": {
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "strip": "/assets/sprites/rows/blink_out.png"
+    },
+    "blink_in": {
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "strip": "/assets/sprites/rows/blink_in.png"
+    },
+    "palm": {
+      "frames": 8,
+      "fps": 14,
+      "loop": false,
+      "strip": "/assets/sprites/rows/palm.png"
+    }
+  }
+}

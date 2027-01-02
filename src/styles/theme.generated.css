@@ -1,0 +1,42 @@
+/* AUTO-GENERATED FROM cores/UI_THEME.md — DO NOT EDIT MANUALLY */
+/* Run "npm run sync:cores" (or build) after updating cores/UI_THEME.md */
+
+@theme {
+  --color-paper-canvas: #F1E6CE;
+  --color-paper-card: #FAF5E9;
+  --color-paper-muted: #E9DFC9;
+  --color-paper-hover: #E0D3B8;
+  --color-paper-line: #CBBFA5;
+  --color-ink-950: #242622;
+  --color-ink-900: #363934;
+  --color-ink-850: #464740;
+  --color-ink-800: #575247;
+  --color-ink-line: #CBBFA5;
+  --color-paper: #FAF5E9;
+  --color-ash: #575247;
+  --color-crimson: #B84239;
+  --color-crimson-hover: #9D342C;
+  --color-sun: #DF6B61;
+  --color-steel: #2D5D75;
+  --color-steel-hover: #234A5E;
+  --color-jade: #335B49;
+  --color-gold: #8A630B;
+  --color-gold-hover: #735208;
+  --color-seal-bg: #141310;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --theme-wallpaper-url: url('/assets/tieudaotu_wallpaper.jpg?v=2');
+  --theme-wallpaper-opacity: 0.24;
+  --theme-radius-sm: 2px;
+  --theme-radius-md: 4px;
+  --theme-shadow-card: 0 2px 8px rgba(36, 31, 24, 0.04);
+  --theme-color-scheme: light;
+  background-color: var(--color-paper-canvas);
+  color: var(--color-ink-950);
+  font-family: var(--font-sans);
+}

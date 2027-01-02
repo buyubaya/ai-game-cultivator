@@ -1,0 +1,171 @@
+{
+  "baseLifespan": 80,
+  "startingStones": 50,
+  "maxEffectiveAptitude": 10,
+  "recentEventWindow": 4,
+  "realmExpThresholds": [
+    0,
+    120,
+    300,
+    600,
+    1050,
+    1700,
+    2600,
+    3800,
+    5200,
+    7000,
+    9200
+  ],
+  "realmLifespanBonus": [
+    0,
+    30,
+    80,
+    150,
+    260,
+    400,
+    600,
+    900,
+    1400,
+    2000,
+    3000
+  ],
+  "cultivationRealms11": [
+    {
+      "index": 0,
+      "name": "Luyện Khí",
+      "sub": "Tầng 1 → Viên Mãn"
+    },
+    {
+      "index": 1,
+      "name": "Trúc Cơ",
+      "sub": "Sơ Kỳ → Hậu Kỳ"
+    },
+    {
+      "index": 2,
+      "name": "Kết Đan",
+      "sub": "Sơ Kỳ → Đại Viên Mãn"
+    },
+    {
+      "index": 3,
+      "name": "Nguyên Anh",
+      "sub": "Sơ Kỳ → Hậu Kỳ"
+    },
+    {
+      "index": 4,
+      "name": "Hóa Thần",
+      "sub": "Sơ Kỳ → Hậu Kỳ"
+    },
+    {
+      "index": 5,
+      "name": "Luyện Hư",
+      "sub": "Sơ Kỳ → Viên Mãn"
+    },
+    {
+      "index": 6,
+      "name": "Hợp Thể",
+      "sub": "Sơ Kỳ → Viên Mãn"
+    },
+    {
+      "index": 7,
+      "name": "Đại Thừa",
+      "sub": "Đỉnh phong Linh Giới"
+    },
+    {
+      "index": 8,
+      "name": "Chân Tiên",
+      "sub": "Phi thăng Tiên Giới"
+    },
+    {
+      "index": 9,
+      "name": "Thánh Giả",
+      "sub": "Siêu phàm nhập thánh"
+    },
+    {
+      "index": 10,
+      "name": "Đạo Tổ",
+      "sub": "Chí cao Đạo Quả"
+    }
+  ],
+  "cultivationRealms10": [
+    {
+      "level": 1,
+      "name": "Luyện Khí",
+      "sub": "Tầng 1 → Viên Mãn"
+    },
+    {
+      "level": 2,
+      "name": "Trúc Cơ",
+      "sub": "Sơ Kỳ → Hậu Kỳ"
+    },
+    {
+      "level": 3,
+      "name": "Kết Đan",
+      "sub": "Sơ Kỳ → Đại Viên Mãn"
+    },
+    {
+      "level": 4,
+      "name": "Nguyên Anh",
+      "sub": "Sơ Kỳ → Hậu Kỳ"
+    },
+    {
+      "level": 5,
+      "name": "Hóa Thần",
+      "sub": "Sơ Kỳ → Hậu Kỳ"
+    },
+    {
+      "level": 6,
+      "name": "Luyện Hư",
+      "sub": "Sơ Kỳ → Viên Mãn"
+    },
+    {
+      "level": 7,
+      "name": "Hợp Thể",
+      "sub": "Sơ Kỳ → Viên Mãn"
+    },
+    {
+      "level": 8,
+      "name": "Đại Thừa",
+      "sub": "Đỉnh Phong Linh Giới"
+    },
+    {
+      "level": 9,
+      "name": "Chân Tiên",
+      "sub": "Phi Thăng Tiên Giới"
+    },
+    {
+      "level": 10,
+      "name": "Đạo Tổ",
+      "sub": "Chí Cao Đạo Quả"
+    }
+  ],
+  "mapNodeWeights": {
+    "battle": 36,
+    "event": 20,
+    "bicanh": 14,
+    "shop": 9,
+    "rest": 9,
+    "elite": 10,
+    "eliteMinLayer": 2
+  },
+  "formulas": {
+    "aptitudeExpPerPoint": 0.06,
+    "spiritEventBonusPerPoint": 0.005,
+    "spiritEventBonusCap": 0.15,
+    "spiritSkillProcPerPoint": 0.35,
+    "spiritSkillProcCap": 12,
+    "paidHealBaseStones": 18,
+    "paidHealRealmStonesStep": 8,
+    "paidHealBaseAgeFactor": 1.6,
+    "paidHealRealmAgeStep": 0.18,
+    "paidHealMaxAge": 4,
+    "paidHealMinStones": 5,
+    "slowRestHealPct": 0.2,
+    "slowRestAgeCost": 2,
+    "trainExpGain": 35,
+    "trainAgeCost": 2
+  },
+  "storageKeys": {
+    "run": "vdck_roguelike_run_v1",
+    "meta": "vdck_roguelike_meta_v1"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "startedAt": "2027-01-02T12:39:18.861Z",
+  "completedAt": "2027-01-02T12:39:25.412Z",
+  "combinedBalanceHash": "a39b93e5cbed237ae5cd5ebbf4779b9ba76cdb0a247d5af8139f864ba1aa5bf7",
+  "skills": {
+    "converged": true,
+    "roundsRun": 1,
+    "changesCount": 0,
+    "lastRound": {
+      "round": 1,
+      "avgWinRatePct": 50.5,
+      "avgZeroDmgPct": 3,
+      "avgDrawPct": 0,
+      "avgDurationSec": 13.2,
+      "changesCount": 0,
+      "overridesSnapshot": {},
+      "rulesSnapshot": {
+        "presetName": "balanced",
+        "maxDodgePct": 38,
+        "maxBlockPct": 45,
+        "blockReductionPct": 35,
+        "armorConstantK": 400,
+        "maxArmorDrPct": 65,
+        "maxCritPct": 55,
+        "globalCritMult": 1.75,
+        "minDamageFloorPct": 8,
+        "minDamageFlat": 10,
+        "pointsPerPercent": 16,
+        "usePointMode": false,
+        "usePirateAntiCrit": false,
+        "applyPassiveMasteryBonus": true,
+        "allowLockedSkills": false,
+        "maxBattleSec": 180,
+        "tickMs": 100,
+        "baseTimeToAttackSec": 0.65
+      }
+    },
+    "changes": []
+  },
+  "pets": {
+    "converged": true,
+    "roundsRun": 5,
+    "changesCount": 6,
+    "finalAvgDeltaPct": 13.7,
+    "finalSpreadPct": 3,
+    "finalScales": {
+      "artificial": 0.77,
+      "plant": 0.77,
+      "channeling": 0.76,
+      "beast": 0.86,
+      "dragon": 0.55
+    }
+  },
+  "equipments": {
+    "converged": true,
+    "roundsRun": 1,
+    "initialScales": {
+      "weaponAffixScale": 1,
+      "armorAffixScale": 1
+    },
+    "finalScales": {
+      "weaponAffixScale": 1,
+      "armorAffixScale": 1
+    },
+    "avgWeaponDeltaPct": 13.9,
+    "avgArmorDeltaPct": 17.4,
+    "finalSpreadPct": 3.5,
+    "rows": [
+      {
+        "quality": "pham",
+        "label": "Phàm phẩm",
+        "lines": 1,
+        "baseWinRatePct": 77.8,
+        "weaponWinRatePct": 79.2,
+        "weaponDeltaPct": 8.4,
+        "armorWinRatePct": 84.7,
+        "armorDeltaPct": 11.1,
+        "bothWinRatePct": 88.9,
+        "bothDeltaPct": 11.1
+      },
+      {
+        "quality": "linh",
+        "label": "Linh phẩm",
+        "lines": 2,
+        "baseWinRatePct": 77.8,
+        "weaponWinRatePct": 87.5,
+        "weaponDeltaPct": 16.7,
+        "armorWinRatePct": 91.7,
+        "armorDeltaPct": 18.1,
+        "bothWinRatePct": 91.7,
+        "bothDeltaPct": 13.9
+      },
+      {
+        "quality": "huyen",
+        "label": "Huyền phẩm",
+        "lines": 3,
+        "baseWinRatePct": 77.8,
+        "weaponWinRatePct": 77.8,
+        "weaponDeltaPct": 7,
+        "armorWinRatePct": 86.1,
+        "armorDeltaPct": 12.5,
+        "bothWinRatePct": 98.6,
+        "bothDeltaPct": 20.8
+      },
+      {
+        "quality": "dia",
+        "label": "Địa phẩm",
+        "lines": 4,
+        "baseWinRatePct": 77.8,
+        "weaponWinRatePct": 88.9,
+        "weaponDeltaPct": 18.1,
+        "armorWinRatePct": 94.4,
+        "armorDeltaPct": 20.8,
+        "bothWinRatePct": 97.2,
+        "bothDeltaPct": 19.4
+      },
+      {
+        "quality": "thien",
+        "label": "Thiên phẩm",
+        "lines": 5,
+        "baseWinRatePct": 77.8,
+        "weaponWinRatePct": 81.9,
+        "weaponDeltaPct": 11.1,
+        "armorWinRatePct": 90.3,
+        "armorDeltaPct": 16.7,
+        "bothWinRatePct": 97.2,
+        "bothDeltaPct": 19.4
+      },
+      {
+        "quality": "than",
+        "label": "Thần phẩm",
+        "lines": 6,
+        "baseWinRatePct": 77.8,
+        "weaponWinRatePct": 93.1,
+        "weaponDeltaPct": 22.3,
+        "armorWinRatePct": 98.6,
+        "armorDeltaPct": 25,
+        "bothWinRatePct": 97.2,
+        "bothDeltaPct": 19.4
+      }
+    ]
+  }
+}

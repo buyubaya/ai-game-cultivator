@@ -1,0 +1,199 @@
+<div id="content" class="page-content ve-init-mw-desktopArticleTarget-targetContainer">
+																		<div id="mw-content-text" class="mw-body-content"><!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N6XD44P" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div id="toc" class="toc toc--initialized" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" aria-label="show"><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading"><svg class="wds-icon wds-icon-tiny"><use href="#wds-icons-bullet-list-tiny"></use></svg>Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox" aria-label="show"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Testing_a_build"><span class="tocnumber">1</span> <span class="toctext">Testing a build</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Community_builds"><span class="tocnumber">2</span> <span class="toctext">Community builds</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Tank"><span class="tocnumber">3</span> <span class="toctext">Tank</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Punisher"><span class="tocnumber">4</span> <span class="toctext">Punisher</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Speedster"><span class="tocnumber">5</span> <span class="toctext">Speedster</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Rebounder"><span class="tocnumber">6</span> <span class="toctext">Rebounder</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Bloodluster"><span class="tocnumber">7</span> <span class="toctext">Bloodluster</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Chakra_Eater"><span class="tocnumber">8</span> <span class="toctext">Chakra Eater</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#Chip_Damager"><span class="tocnumber">9</span> <span class="toctext">Chip Damager</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Kamikaze"><span class="tocnumber">10</span> <span class="toctext">Kamikaze</span></a></li>
+<li class="toclevel-1 tocsection-11"><a href="#Custom"><span class="tocnumber">11</span> <span class="toctext">Custom</span></a></li>
+<li class="toclevel-1 tocsection-12"><a href="#Tip"><span class="tocnumber">12</span> <span class="toctext">Tip</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Testing_a_build">Testing a build</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D1&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Use a replay to find the first point where a fight goes wrong. If the opponent always moves first, compare Speed. If the character acts once and then falls, record the damage taken before the second action.
+</p>
+<ol><li>Record Attack, Speed and maximum HP.</li>
+<li>Keep the opponent and <a href="/wiki/Skills" title="Skills">Skills</a> constant and swap one item.</li>
+<li>Repeat the matchup. Compare turn order and remaining HP across several fights to account for chance effects.</li></ol>
+<p>The <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://pockieninja.site/en/guide/character-builds">Pockie Ninja Global build guide</a> illustrates the comparison. The community builds below describe the original game.
+</p>
+<h2><span class="mw-headline" id="Community_builds">Community builds</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D2&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<figure class="thumb  show-info-icon" typeof="mw:File/Thumb" style="width: 180px"> 	<a href="https://static.wikia.nocookie.net/pockieninja/images/9/97/Ddeath2.jpg/revision/latest?cb=20110608012653" class="mw-file-description image" style="display: inline-block; position: relative;"><img alt="A win is a win." src="https://static.wikia.nocookie.net/pockieninja/images/9/97/Ddeath2.jpg/revision/latest/scale-to-width-down/180?cb=20110608012653" decoding="async" loading="lazy" width="180" height="173" class="thumbimage" data-image-name="Ddeath2.jpg" data-image-key="Ddeath2.jpg" data-relevant="0"><div style="position: absolute; bottom: 0px; right: 0px; width: 100%; height: 100%;"><div class="gallery-icon-container view-image"><div class="icon-container view-image" aria-label="view image"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 18 18" width="1em" height="1em"><defs><path id="IconImagesSmall__a" d="M11 15h-.586L3 7.586V7h8v8zm-8 0v-4.586L7.586 15H3zm9-10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h10zm4-4a1 1 0 0 1 1 1v10a1 1 0 1 1-2 0V3H6a1 1 0 1 1 0-2h10z"></path></defs><use xlink:href="#IconImagesSmall__a" fill-rule="evenodd"></use></svg></div></div></div></a> 	 	<figcaption class="thumbcaption"> 			 			<p class="caption">A win is a win.</p> 	</figcaption> </figure>
+<p>Lets look at some standard builds, always remember that you can make your own builds, experiment to see what you like!
+</p><p><br>
+</p>
+<h2><span class="mw-headline" id="Tank"><font color="black">Tank</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D3&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Makes you hard to kill, even while taking heavy damage; it's used extensively in general play, PVE and PVP
+</p><p>Stats: Constitution, Defense, Stamina, Blocking
+</p><p>Villages: Fire, Wind, Thunder
+</p><p>BUILDS!
+</p>
+<ul><li><a href="/wiki/Static_Field" title="Static Field">Static Field</a>, <a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a>, <a href="/wiki/Subtitution_Technique" title="Subtitution Technique">Substitution Tech</a>, <a href="/wiki/Windstorm_Array" title="Windstorm Array">Wind Storm Array</a>, <a href="/wiki/Great_Strength" title="Great Strength">Great Strength</a>, <a href="/wiki/Pre-Healing_Jutsu" title="Pre-Healing Jutsu">Pre-Healing Jutsu</a></li>
+<li><a href="/wiki/Mud_Wall" title="Mud Wall">Mud wall</a>,<a href="/wiki/Great_Mud_River" title="Great Mud River">Great Mud River</a>, <a href="/wiki/Subtitution_Technique" title="Subtitution Technique">Substitution Tech</a>, <a href="/wiki/Assasinate" class="mw-redirect" title="Assasinate">Assasinate</a>, <a href="/wiki/Puppet" title="Puppet">Puppet</a>,<a href="/wiki/Great_Strength" title="Great Strength">Great Strength</a></li>
+<li><a href="/wiki/Liquor" title="Liquor">Liquor</a>,<a href="/wiki/Sunset" title="Sunset">Sunset</a>, <a href="/wiki/Balsam" title="Balsam">Balsam</a>, <a href="/wiki/Fireball" title="Fireball">Fireball</a>, <a href="/wiki/Windstorm_Array" title="Windstorm Array">Wind Storm Array</a>, <a href="/wiki/Detonating_Clay" title="Detonating Clay">Detonating Clay</a>.</li>
+<li><a href="/wiki/Mist-hide" title="Mist-hide">Mist-Hide</a>, <a href="/wiki/Windstorm_Array" title="Windstorm Array">Wind Storm Array</a>, <a href="/wiki/Great_Strength" title="Great Strength">Great Strength</a>,<a href="/wiki/Giant_Waterfall" title="Giant Waterfall">Giant Waterfall</a>, <a href="/wiki/Subtitution_Technique" title="Subtitution Technique">Substitution Tech</a>, <a href="/wiki/Assasinate" class="mw-redirect" title="Assasinate">Assasinate</a></li>
+<li><a href="/wiki/Prayer" title="Prayer">Prayer</a>, <a href="/wiki/Static_Field" title="Static Field">Static Field</a>, <a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a>, <a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a>, <a href="/wiki/Eight_Trigram_Palm" title="Eight Trigram Palm">Eight Trigram Palm</a>,<a href="/wiki/Mystical_Palm_Technique" title="Mystical Palm Technique">Mystical Palm Technique</a></li>
+<li>Prayer, Chakra Blade, Dead Consuming Skill, Great Strength, Crystal Blade, Bomb, Death Mirage Jutsu</li>
+<li><a href="/wiki/Prayer" title="Prayer">Prayer</a>,  <a href="/wiki/Mud_Wall" title="Mud Wall">Mud wall</a>, <a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a>, <a href="/wiki/Windstorm_Array" title="Windstorm Array">Wind Storm Array</a>, <a href="/wiki/Cursed_Seal_of_Heaven" title="Cursed Seal of Heaven">Cursed Seal of Heaven</a>, <a href="/wiki/Pre-Healing_Jutsu" title="Pre-Healing Jutsu">Pre-Healing Jutsu</a>. Meta Nemu/Healer build PockieNinja beta 2024.</li></ul>
+<h2><span class="mw-headline" id="Punisher">Punisher</span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D4&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Used for tanking enemy attacks and do huge amounts of power, really seen frequently in Valhalla (Hard)
+</p><p>Stats: Strength, Stamina, Critical, Armor Break, Defence, Hit
+</p><p>Villages: Wind, Water, Thunder, Earth
+</p><p>BUILDS!
+</p>
+<ul><li>Sunset, Bloodboil, Gale Palm, Thunderfall, Chidori, Detonating Clay</li>
+<li>Liquor, Balsam, Fireball, Puppet, Great Strength, Chidori</li>
+<li>Cursed Seal of Heaven, Mist-Hide, Bloodboil, Gale Palm, Rasengan, Great Strength</li>
+<li>Crystal Blade, Detonating Clay, Great Strength, Lotus Skill, Bomb, Chidori</li>
+<li>Crystal Blade, Detonating Clay, Lotus Skill, Chidori, Rasengan, Cursed Seal of Heaven</li>
+<li>Crystal Blade, Detonating Clay, Lotus Skill, Bomb, Substitution Technique, Static Field</li>
+<li>Great Strength, Eight Trigram Palm, Gale Palm, Creation Rebirth, Assassinate, Windstorm Array</li></ul>
+<h2><span class="mw-headline" id="Speedster"><font color="black">Speedster</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D5&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Concentrates on buffing the speed stat and related attributes in order to chain attacks and fight effectively
+</p><p>Stats: Speed, Agility, Attack, Critical
+</p><p>Villages: Wind, Thunder, Fire
+</p><p>BUILDS!
+</p>
+<ul><li>Quickstep, Great Strength, Ice Blade, Chidori, Detonating Clay , Great Mud River</li>
+<li>Eight Inner Gates, Quick Step, Great Strength, Thunderfall, Great Mud River, Chidori</li>
+<li>Quick Step, Great Strength, Assasinate, Mystical Palm Technique, Gale Palm, Thunderfall</li>
+<li>Cursed Seal of Heaven, Eight Inner Gates, Rasengan, Chidori, Substitution Tech, Lotus Skill</li>
+<li>Detonating Clay, Puppet, Quickstep, Great Strength, Lotus Skill, Thunderfall</li>
+<li>Quick Step, Thunderfall, Great Mud River, Detonating Clay, Great Strength, Chidori</li>
+<li>Quick Step, Thunderfall, Chidori, Detonating Clay, Great Strength, Crystal Blade</li></ul>
+<h2><span class="mw-headline" id="Rebounder"><font color="black">Rebounder</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D6&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Focuses on reflecting and amplifying attacks while minimizing the damage taken.
+</p><p>Stats: Attack, Agility, Hit, Health, Crit, Dodge, Block
+</p><p>Villages: Water, Fire
+</p><p>BUILDS!
+</p>
+<ul><li>Mist Hide, Cursed Seal of Heaven, Assassinate, Pre-Healing Jutsu, Great Strength, Dead Demon Consuming Seal</li>
+<li>Sunset, Bloodlust, Chidori, Balsam, Windstorm Array, Static Field.</li>
+<li>Mist Hide, Crystal Blade, Giant Waterfall, Earth Prison, Windstorm Array, Substitution Tech</li>
+<li>Bloodlust, Cursed Seal of Heaven, Mist Hide, Rasengan, Chidori, Lotus Skill</li>
+<li>Mist Hide, Mud Wall, Windstorm Array, Cursed seal of Heaven, Giant Waterfall, Detonating Clay</li></ul>
+<h2><span class="mw-headline" id="Bloodluster"><font color="black">Bloodluster</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D7&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>The signature all-out attack style of Fire types and the Fire Village
+</p><p>Stats: Attack, Hit, Crit, Speed , Armor Break
+</p><p>Villages: Fire
+</p><p>BUILDS!
+</p>
+<ul><li>Bloodboil, Balsam, Sunset, Fireball, Gale Palm, Clay bombs</li>
+<li>Bloodboil, Sunset, Cursed seal of heaven, Flying thunder god, Rasengan, Windstorm array</li>
+<li>Bloodboil, Liquor, Balsam, Fireball, Chidori, Puppet</li>
+<li>Bloodboil, Cursed seal of heaven, Great mud river, Chidori, Thunderfall, Gale palm</li>
+<li>Bloodboil, Cursed Seal of Heaven, Liquor, Sunset, Fireball, Quickstep</li>
+<li>Bloodboil,Balsam,Fireball,GreatStrenght,Liqour,Rebirth</li>
+<li><b><a href="/wiki/Bloodboil" title="Bloodboil">Bloodboil</a>, <a href="/wiki/Balsam" title="Balsam">Balsam</a>, <a href="/wiki/Chidori" title="Chidori">Chidori</a>, <a href="/wiki/Thunderfall" title="Thunderfall">Thunderfall</a>, <a href="/wiki/Great_Strength" title="Great Strength">Great Strength</a>, <a href="/wiki/Quickstep" title="Quickstep">Quickstep</a> — <a href="/wiki/Konan" title="Konan">Konan</a> fire speedster build.</b></li></ul>
+<h2><span class="mw-headline" id="Chakra_Eater"><font color="black">Chakra Eater</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D8&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Usually drains or steals the enemy's Chakra, reducing them to physical attacks as quickly as possible.
+</p><p>NomNomNomNom....
+</p><p>Stats: Health, Speed, Hit
+</p><p>Villages: Fire, Wind
+</p><p>BUILDS!
+</p>
+<ul><li>Eight Gates, Chakra blade, Great strength, Death Mirage Jutsu, Eight trigram palm, Dead Demon consuming seal</li>
+<li>Chakra Blade, Crystal blade, Earth prison, Giant Waterfall, Assasinate, Mist-Hide</li>
+<li>Chakra Blade, Death Mirage Jutsu, Puppet, Quickstep, Gale Palm, Windstorm array</li>
+<li>Eight trigram Palm, Death mirage Jutsu, Quickstep, Chakra blade, Substitute, Tailed beast heart</li>
+<li>Eight Trigram Palm, Chakra Blade, Crystal Blade, Death Mirage Jutsu, Earth Prison, Great Strength</li></ul>
+<h2><span class="mw-headline" id="Chip_Damager"><font color="black">Chip Damager</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D9&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Utilizes debuffs to supplement otherwise normal attacks to deal tons of damage; useful for low levels
+</p><p>Stats: Hit, Stamina, Attack, Speed
+</p><p>Villages: Fire, Water, Thunder
+</p><p>BUILDS!
+</p>
+<ul><li><a href="/wiki/Liquor" title="Liquor">Liquor</a>, <a href="/wiki/Balsam" title="Balsam">Balsam</a>,<a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a>, <a href="/wiki/Puppet" title="Puppet">Puppet</a>, <a href="/wiki/Dead_Demon_Consuming_Seal" title="Dead Demon Consuming Seal">Dead Consuming Seal</a> , <a href="/wiki/Great_Strength" title="Great Strength">Great Strength</a></li>
+<li><a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a>, <a href="/wiki/Puppet" title="Puppet">Puppet</a>, <a href="/wiki/The_Eight_Inner_Gates_Released" title="The Eight Inner Gates Released">Eight Gates</a>, <a href="/wiki/Quickstep" title="Quickstep">Quickstep</a>, <a href="/wiki/Mud_Wall" title="Mud Wall">Mud Wall</a>, <a href="/wiki/Windstorm_Array" title="Windstorm Array">Windstorm array</a></li>
+<li><a href="/wiki/Static_Field" title="Static Field">Static Shield</a>, <a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a>,<a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a>, <a href="/wiki/Great_Strength" title="Great Strength">Great Strength</a>, <a href="/wiki/Assasinate" class="mw-redirect" title="Assasinate">Assasinate</a>,<a href="/wiki/Mud_Wall" title="Mud Wall">Mud Wall</a></li>
+<li><a href="/wiki/Puppet" title="Puppet">Puppet</a>, <a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a>, <a href="/wiki/Detonating_Clay" title="Detonating Clay">Detonating Clay</a>, <a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a>,<a href="/wiki/Static_Field" title="Static Field"> Static Shield</a>, <a href="/wiki/Crystal_Blade" title="Crystal Blade">Crystal Blade</a></li></ul>
+<h2><span class="mw-headline" id="Kamikaze"><font color="black">Kamikaze</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D10&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>The ultimate all out attack; incredibly random battle results
+</p><p>Stats: Attack, Damage, Stamina, Speed
+</p><p>Villages: ALL
+</p><p>BUILDS!
+</p>
+<ul><li><a href="/wiki/Cursed_Seal_of_Heaven" title="Cursed Seal of Heaven">Cursed Seal</a>,<a href="/wiki/Creation_Rebirth" title="Creation Rebirth"> Rebirth</a>, <a href="/wiki/Rasengan" title="Rasengan">Rasengan</a>, <a href="/wiki/Bloodboil" title="Bloodboil">Bloodboil</a>, <a href="/wiki/Bomb" title="Bomb">Bomb</a>, <a href="/wiki/Windstorm_Array" title="Windstorm Array">Windstorm Array</a></li></ul>
+<h2><span class="mw-headline" id="Custom"><font color="black">Custom</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D11&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>Post your builds that dont fit in any of the categories above here.<a href="/wiki/Skills" title="Skills"> Skills</a> for spelling
+</p><p>When posting put: Skill 1, Skill 2, Skill 3, Skill 4, Skill 5, Skill 6 - <b>BEST STAT </b><i>(<u>only 1</u>)</i> - Name <i>(<u>logged in users only</u>)</i>
+</p>
+<ul><li>Bomb, Great Strength, Thunderfall, Quick Step, Claybomb, Gale Palm/Prehealing - <b>Fast Kill </b></li>
+<li>Static Field, Flying Thunder God, Substitution Tech, Wind Storm Array, Assassinate, Pre-Healing Jutsu - <b>Tank</b></li>
+<li>Sunset, Rasengan, Mud Wall, Chidori, Locus Skill, Detonating Clay -<b> Attack</b> - <a href="/wiki/User:Austin_Richardson" title="User:Austin Richardson">Austin Richardson</a></li></ul>
+<ul><li>Misthide, Assassinate, Mud wall, Chidori, Great Strength, Preheal - <b>Defence</b></li></ul>
+<ul><li>Cursed Seal Of Heaven, Eight Trigarm Palm, Great Strength, Gale Palm, Quickstep, Eight Inner Gates -<b> Speed</b> - <a target="_blank" rel="noreferrer noopener" class="text" href="https://pockieninja.fandom.com/wiki/User:Maijinro_Kun">Maijinro Kun</a></li></ul>
+<ul><li>Cursed Seal Of Heaven, Windstorm, Detonating Clay, Prayer, Gale Palm, Dead Demon Consuming Seal -<b> HP</b> - <a target="_blank" rel="noreferrer noopener" class="text" href="https://pockieninja.fandom.com/wiki/User:Paolo.jabonero">Paolo.jabonero</a></li></ul>
+<ul><li>Crystal Blade, Detonating Clay, Great Strength, Lotus Skill, Bomb, Chidori - <b>Damage</b> - <a target="_blank" rel="noreferrer noopener" class="text" href="https://pockieninja.fandom.com/wiki/User:Rascal_Booyaka">Rascal Booyaka</a></li></ul>
+<ul><li>Sunset, Cursed Seal of Heaven, Great Strength, Lotus Skill, Great Mud River, Chakra Blade - <b>Damage</b></li></ul>
+<ul><li>Cursed Seal of Heaven, Sunset, Liquor, Quickstep, Bloodboil, Fireball - <b>damage(?)</b><i> -'</i><b> <a target="_blank" rel="noreferrer noopener" class="text" href="https://pockieninja.fandom.com/wiki/User:Imaboss4real">Imaboss4real</a></b></li></ul>
+<ul><li>Quickstep, <span class="bsm-masked bsm-masked--blur" data-brandsafety="0" data-decoded="true">Sexy</span> Technique, Eight Tiagram Palm, Gale Palm, Windstrom Array, Great Mud River - <b>Defence</b></li></ul>
+<ul><li>Great Strength, Crystal Blade, The Eight Inner Gates Released, Thunderfall, DeathMirage Jutsu, Gale Palm</li>
+<li>Quick Step, Great Strength, Lotus Skill, Detonating Clay, Windstorm Array, Static Field</li>
+<li>Cursed Seal Of Heaven, Crystal Blade, Gale Palm, Lotus Skill, Bomb, Pre-Healing Jutsu - <b>Damage (PvE) </b></li>
+<li>Quickstep, Great Mud River, Gale Palm, Detonating Clay, Crystal Blade and Bomb or Great Strength - <b>Speed</b></li>
+<li>Quick Step, Greath Strength, Bomb, Detonating Clay, Crystal Blade, Great Mud River - Balance</li>
+<li>Substitution Tech, Assasinate, Crystal Blade, Quickstep, Detonating Clay, Bomb - <b>Damager (?)</b></li>
+<li>Crystal Blade, Detonating Clay, Chidori, Quickstep, Great Strength, Bomb<b> - Damager</b></li>
+<li>Substitution, Quickstep , Chidori , Assassinate , Thunderfall , Death Mirage Jutsu - <b>Berserker (PvP/PvE)</b></li>
+<li>Cursed Seal of Heaven, Creation Rebirth, Chidori, Bloodboil, Bomb, Windstorm - <b>Damage </b></li>
+<li>Mud Wall, Great Strength/Chidori, Quickstep, Bloodboil, Assassinate, Thunderfall - <b>Berserker</b> <b>(PvP/PvE)</b></li>
+<li>Chidori,Mud Wall,Substiution Technique,Assassinate,Pre-Healing Jutsu,dead demon consuming kill-<b>defence-</b> xcalistar</li>
+<li><a href="/wiki/The_Eight_Inner_Gates_Released" title="The Eight Inner Gates Released">The Eight Inner Gates Released</a> , <a href="/wiki/Gale_Palm" title="Gale Palm">Gale Palm</a> , <a href="/wiki/Windstorm_Array" title="Windstorm Array">Windstorm Array</a> , <a href="/wiki/Great_Strength" title="Great Strength">Great Strength</a> , <a href="/wiki/Creation_Rebirth" title="Creation Rebirth">Creation Rebirth</a> , <a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a> <b>-</b>A good way to not lose a battle - <a href="/wiki/User:Jim_William_Butler" title="User:Jim William Butler">Jimanator</a></li>
+<li>Curse Seal of Heaven - Rasengan - Dead Demon Consuming Seal - Great Strength - Crystal Blade - Quick Step -<b>Armor Beak</b><i> - </i>ThongNguyen</li>
+<li>Great Strength, Chidori, Rasengen, Great Mud River, Gale Palm, Quickstep-<b> Speed Killl </b></li>
+<li><b>Crystal blade, Flying thunder god, chakra blade, Death mirage jutsu, windstorm array, Mystical palm-Chakra eater/tank </b></li>
+<li><b>Great Strength, Bomb, Substitution Tech., Dead Demon Consuming Seal, Pre-healing jutsu, Rebirth - Sky²jack( s26 )</b></li>
+<li><b>Dead Demon Consuming Seal, Crystal Blade, Great Strength, Static Field, Cursed Seal Of Heaven, Creation Rebirth.</b></li>
+<li><b>Rasengan, Great Strength, Eigth Trigram Palm, Bomb, Cursed Seal of Heaven, Gale Palm - Skill1 -JhonCel - Taijutsu</b></li>
+<li>Bloodboil, Liquor, Balsam, Great Mud River, Chidori, Thunderfall -<b> Punisher </b>-<b> ULTRAKage ( s3 )</b></li>
+<li><b>Flying Thunder God, Static Field, Assassinate, '</b><i>Dead Demon Consuming Seal, Windstorm Array, Mud Wall, Prayer, Giant Waterfall - Armor Break - <a href="/wiki/User:Zikimura" class="mw-redirect" title="User:Zikimura"> Zikimura</a>'</i></li>
+<li><b>First - <a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a> , <a href="/wiki/Static_Field" title="Static Field">Static Field</a> , <a href="/wiki/Puppet" title="Puppet">Puppet</a> , <a href="/wiki/Detonating_Clay" title="Detonating Clay">Detonating Clay</a> , <a href="/wiki/Pre-Healing_Jutsu" title="Pre-Healing Jutsu">Pre-Healing Jutsu</a> , <a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a><br>Second - <a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a> , <a href="/wiki/Liquor" title="Liquor">Liquor</a> , <a href="/wiki/Puppet" title="Puppet">Puppet</a> , <a href="/wiki/Detonating_Clay" title="Detonating Clay">Detonating Clay</a> , <a href="/wiki/Balsam" title="Balsam">Balsam</a> or <a href="/wiki/Fireball" title="Fireball">Fireball</a></b> (I can say that Balsam is better cause all the others are MELEE SKILLS and cannot be use in RANGE SKILLS, but if you want high damage you can just pick Fireball) , <b><a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a><br>Third - <a href="/wiki/Death_Mirage_Jutsu" title="Death Mirage Jutsu">Death Mirage Jutsu</a> , <a href="/wiki/Static_Field" title="Static Field">Static Field</a> , <a href="/wiki/Puppet" title="Puppet">Puppet</a> , <a href="/wiki/Detonating_Clay" title="Detonating Clay">Detonating Clay</a> , <a href="/wiki/Crystal_Blade" title="Crystal Blade">Crystal Blade</a> , <a href="/wiki/Flying_Thunder_God" title="Flying Thunder God">Flying Thunder God</a> - Good for combo attacks when it's your opponent turn and a high damage when the Detonating Clay explode and high if in Crystal Blade. <big> </big></b><big>BUILD BY <a href="/wiki/User:Gray_Fullbuster_Ice_Cool" class="mw-redirect" title="User:Gray Fullbuster Ice Cool">Gray Fullbuster Ice Cool</a><b> </b></big><b> <br></b></li></ul>
+<h2><span class="mw-headline" id="Tip"><font color="black">Tip</font></span><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a title="Sign in to edit" class="mw-editsection-visualeditor" data-tracking-label="log-in-edit-section" data-action="edit-section" href="https://auth.fandom.com/signin?redirect=https%3A%2F%2Fpockieninja.fandom.com%2Fwiki%2FBuilds%3Fveaction%3Dedit%26section%3D12&amp;uselang=en&amp;metadata=article-registration-edit-article-section" data-auth-modal="signin" data-testid="log-in-edit-section" aria-label="Sign in to edit"><svg class="wds-icon wds-icon-tiny" aria-hidden="true" focusable="false"><use xlink:href="#wds-icons-pencil-tiny"></use></svg></a><span class="mw-editsection-bracket">]</span></span></h2>
+<p>When making your own build look at some of these rules (feel free to add any you see fit to&nbsp;:) )
+</p>
+<ol><li>Use moves based of your specialty</li>
+<li>If you have high damage use moves with high damage</li>
+<li>If you have low damage use moves that power you up</li>
+<li>If you have high speed try to use moves that can activate quickly</li>
+<li>If you have low speed try and deal more damage so you don't get outclassed</li>
+<li>If you have high HP dont be afraid to use hp lowering skills</li>
+<li>If you have low HP refrain from using hp lowering moves</li>
+<li>If you have high chakra don't worry much about the chakra consumption</li>
+<li>If you have low chakra take a look at the chakra consumption of your skills so you don't run out</li>
+<li>When you're a low level with less then 10 skills it is not always smart to just add what you have, you can end up setting yourself up for defeat</li>
+<li>Mix it up a little. If one set of skills doesn't work out, try another and see how it plays out to determine which one is right for you.</li></ol>
+<!-- 
+NewPP limit report
+Cached time: 20261231014754
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [show‐toc]
+CPU time usage: 0.018 seconds
+Real time usage: 0.020 seconds
+Preprocessor visited node count: 151/1000000
+Post‐expand include size: 0/2097152 bytes
+Template argument size: 0/2097152 bytes
+Highest expansion depth: 2/100
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%    0.000      1 -total
+-->
+
+<!-- Saved in parser cache with key 1.43.12_prod_pockieninja:pcache:idhash:3368-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20261231014754 and revision id 15125. Rendering was triggered because: unknown
+ -->
+</div></div>					</div>

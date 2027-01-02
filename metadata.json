@@ -1,0 +1,6 @@
+{
+  "name": "Nhân Gian Ký — Text-based Roguelike Tu Tiên",
+  "description": "Game text-based roguelike tu tiên offline lấy cảm hứng từ 1in8b và Vũ Động Càn Khôn, phong cách mực tàu Bắc Kiếm Giang Hồ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

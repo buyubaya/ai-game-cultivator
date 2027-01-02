@@ -1,0 +1,1984 @@
+@import "tailwindcss";
+@import "./styles/theme.generated.css";
+
+/* Typed <length> custom properties so Chromium/WebKit always interpolate and
+   re-resolve projectile travel distances accurately at any viewport width. */
+@property --fb-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --fb-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --bls-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --bls-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --cb-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --cb-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --ep-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --ch-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --ch-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --qs-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --qs-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --gp-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --gp-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --rsg-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --rsg-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --pp-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --pp-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --bm-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --bm-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --lq-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --lq-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --dds-enemy-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --dds-exit-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --dds-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --as-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --as-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --sx-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --sx-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --wcw-dx { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --wcw-dy { syntax: '<length>'; inherits: true; initial-value: 0px; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  position: relative;
+  background-color: var(--color-paper-canvas);
+  color: var(--color-ink-950);
+  overflow-x: hidden;
+}
+
+/* Ambient cleaned sunset-mountain wallpaper beneath a soft Xuan parchment veil */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image: var(--theme-wallpaper-url);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: var(--theme-wallpaper-opacity);
+  pointer-events: none;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(ellipse at 50% 24%, color-mix(in srgb, var(--color-paper-card) 56%, transparent) 0%, color-mix(in srgb, var(--color-paper-canvas) 72%, transparent) 55%, color-mix(in srgb, var(--color-paper-hover) 86%, transparent) 100%),
+    linear-gradient(180deg, color-mix(in srgb, var(--color-paper-card) 65%, transparent) 0%, color-mix(in srgb, var(--color-paper-canvas) 74%, transparent) 60%, color-mix(in srgb, var(--color-paper-line) 72%, transparent) 100%);
+  pointer-events: none;
+}
+
+button,
+input,
+select {
+  touch-action: manipulation;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-calligraphy {
+  font-family: "Water Brush", "Cormorant Garamond", cursive;
+}
+
+.font-mono-tab {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom warm parchment scrollbars for light ink-wash UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #ECE5D5;
+}
+::-webkit-scrollbar-thumb {
+  background: #C2B397;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9E8D70;
+}
+
+/* Crisp Northern Blade combat motion (compositor-only, dodge shift only) */
+@keyframes dodge-left {
+  0% { transform: translateX(0) scale(1); opacity: 1; }
+  30% { transform: translateX(-22px) scale(0.97); opacity: 0.72; }
+  100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+
+@keyframes dodge-right {
+  0% { transform: translateX(0) scale(1); opacity: 1; }
+  30% { transform: translateX(22px) scale(0.97); opacity: 0.72; }
+  100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+
+@keyframes crit-slash-sweep {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    transform: translate(-50%, -50%) scale(0.92);
+  }
+  18% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+  65% {
+    opacity: 0.92;
+    clip-path: inset(0 0 0 0);
+    transform: translate(-50%, -50%) scale(1.02);
+  }
+  100% {
+    opacity: 0;
+    clip-path: inset(0 0 0 35%);
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+}
+
+@keyframes float-callout {
+  0% { opacity: 0; transform: translate(-50%, 8px) scale(0.92); }
+  18% { opacity: 1; transform: translate(-50%, -6px) scale(1.06); }
+  75% { opacity: 1; transform: translate(-50%, -26px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -44px) scale(0.96); }
+}
+
+@keyframes demon-mist-pulse {
+  0%, 100% {
+    opacity: 0.62;
+    transform: translate(-50%, 0) scale(0.96);
+  }
+  50% {
+    opacity: 0.94;
+    transform: translate(-50%, -3px) scale(1.04);
+  }
+}
+
+.anim-dodge-left {
+  animation: dodge-left 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.anim-dodge-right {
+  animation: dodge-right 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes player-draw-coil {
+  0% { transform: rotate(0deg) scale(1, 1); }
+  100% { transform: rotate(-2.2deg) scale(1.015, 0.965); }
+}
+@keyframes player-upward-lunge {
+  0% { transform: rotate(3.2deg) scale(1.01, 0.96); }
+  38% { transform: rotate(-2.6deg) scale(0.995, 1.01); }
+  72% { transform: rotate(-0.8deg) scale(1, 1); }
+  100% { transform: rotate(0deg) scale(1, 1); }
+}
+@keyframes upward-sword-arc {
+  0% {
+    opacity: 0;
+    transform: translate(-10px, 14px) scale(0.86);
+    clip-path: inset(100% 0 0 0);
+  }
+  32% {
+    opacity: 1;
+    transform: translate(0px, 0px) scale(1.04);
+    clip-path: inset(0 0 0 0);
+  }
+  70% {
+    opacity: 0.85;
+    transform: translate(6px, -8px) scale(1.08);
+    clip-path: inset(0 0 18% 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(12px, -16px) scale(1.12);
+    clip-path: inset(0 0 76% 0);
+  }
+}
+@keyframes player-leap-hop {
+  0% { transform: translateY(2px) scale(1.03, 0.94); }
+  45% { transform: translateY(-22px) rotate(4deg) scale(0.98, 1.03); }
+  85% { transform: translateY(-3px) rotate(1deg) scale(1, 1); }
+  100% { transform: translateY(0px) rotate(0deg) scale(1, 1); }
+}
+@keyframes player-return-hop {
+  0% { transform: translateY(0px) rotate(0deg) scale(1, 1); }
+  42% { transform: translateY(-12px) rotate(-3deg) scale(0.99, 1.02); }
+  100% { transform: translateY(0px) rotate(0deg) scale(1, 1); }
+}
+@keyframes player-leap-shadow {
+  0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.45; }
+  48% { transform: translateX(-50%) scale(0.68); opacity: 0.24; }
+}
+.anim-player-leap-hop {
+  animation: player-leap-hop 145ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-player-return-hop {
+  animation: player-return-hop 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-player-leap-shadow {
+  animation: player-leap-shadow 145ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-player-draw-coil {
+  animation: player-draw-coil 95ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-player-upward-lunge {
+  animation: player-upward-lunge 400ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes ink-slash-f3 {
+  0%, 21.9% { opacity: 1; }
+  22%, 100% { opacity: 0; }
+}
+@keyframes ink-slash-f4 {
+  0%, 21.9% { opacity: 0; }
+  22%, 51.9% { opacity: 1; }
+  52%, 100% { opacity: 0; }
+}
+@keyframes ink-slash-f5 {
+  0%, 51.9% { opacity: 0; }
+  52%, 77.9% { opacity: 1; }
+  78%, 100% { opacity: 0; }
+}
+@keyframes ink-slash-f6 {
+  0%, 77.9% { opacity: 0; }
+  78%, 100% { opacity: 1; }
+}
+@keyframes ink-return-f7 {
+  0%, 51.9% { opacity: 1; }
+  52%, 100% { opacity: 0; }
+}
+@keyframes ink-return-f8 {
+  0%, 51.9% { opacity: 0; }
+  52%, 100% { opacity: 1; }
+}
+
+.anim-ink-slash-f3 { animation: ink-slash-f3 400ms linear both; }
+.anim-ink-slash-f4 { animation: ink-slash-f4 400ms linear both; }
+.anim-ink-slash-f5 { animation: ink-slash-f5 400ms linear both; }
+.anim-ink-slash-f6 { animation: ink-slash-f6 400ms linear both; }
+.anim-ink-return-f7 { animation: ink-return-f7 220ms linear both; }
+.anim-ink-return-f8 { animation: ink-return-f8 220ms linear both; }
+
+/* ===== Unified 8-frame character sprite sheet playback ===== */
+@keyframes sprite-play-8 {
+  0%     { transform: translate3d(0%, 0, 0); }
+  12.5%  { transform: translate3d(-12.5%, 0, 0); }
+  25%    { transform: translate3d(-25%, 0, 0); }
+  37.5%  { transform: translate3d(-37.5%, 0, 0); }
+  50%    { transform: translate3d(-50%, 0, 0); }
+  62.5%  { transform: translate3d(-62.5%, 0, 0); }
+  75%    { transform: translate3d(-75%, 0, 0); }
+  87.5%  { transform: translate3d(-87.5%, 0, 0); }
+  100%   { transform: translate3d(-87.5%, 0, 0); }
+}
+
+/* ===== Chưởng (Row 2, 4-frame stepped progression) ===== */
+@keyframes ink-palm-f1 {
+  0%, 19.9% { opacity: 1; }
+  20%, 100% { opacity: 0; }
+}
+@keyframes ink-palm-f2 {
+  0%, 19.9% { opacity: 0; }
+  20%, 41.9% { opacity: 1; }
+  42%, 100% { opacity: 0; }
+}
+@keyframes ink-palm-f3 {
+  0%, 41.9% { opacity: 0; }
+  42%, 63.9% { opacity: 1; }
+  64%, 100% { opacity: 0; }
+}
+@keyframes ink-palm-f4 {
+  0%, 63.9% { opacity: 0; }
+  64%, 100% { opacity: 1; }
+}
+
+.anim-ink-palm-f1 { animation: ink-palm-f1 520ms linear both; }
+.anim-ink-palm-f2 { animation: ink-palm-f2 520ms linear both; }
+.anim-ink-palm-f3 { animation: ink-palm-f3 520ms linear both; }
+.anim-ink-palm-f4 { animation: ink-palm-f4 520ms linear both; }
+
+/* ===== Thuấn Di (Row 3) & Vệt Khói (Row 4) ===== */
+@keyframes ink-shunpo-f1 {
+  0%, 44.9% { opacity: 1; }
+  45%, 100% { opacity: 0; }
+}
+@keyframes ink-shunpo-f2 {
+  0%, 44.9% { opacity: 0; }
+  45%, 100% { opacity: 1; }
+}
+@keyframes player-shunpo-coil {
+  0% { transform: translateY(0px) scale(1, 1); }
+  55% { transform: translateY(2px) scale(1.02, 0.96); }
+  100% { transform: translate(3px, 1px) scale(0.99, 1.01); }
+}
+@keyframes player-shunpo-dash {
+  0% { transform: translateX(0px) scaleX(0.96); opacity: 1; }
+  38% { transform: translateX(6px) scaleX(1.04); opacity: 0.94; }
+  74% { transform: translateX(12px) scaleX(1.08); opacity: 0.52; }
+  100% { transform: translateX(16px) scaleX(1.12); opacity: 0; }
+}
+@keyframes player-shunpo-strike {
+  0% { transform: translateX(-45%) scale(0.96); opacity: 0.95; }
+  20% { transform: translateX(6%) scale(1.03); opacity: 1; }
+  72% { transform: translateX(2%) scale(1.01); opacity: 1; }
+  100% { transform: translateX(0%) scale(1); opacity: 1; }
+}
+@keyframes player-shunpo-land {
+  0% { transform: translateY(-4px) scale(0.98); opacity: 0.72; }
+  24% { transform: translateY(2px) scale(1.02, 0.97); opacity: 1; }
+  55% { transform: translateY(0px) scale(1, 1); opacity: 1; }
+  100% { transform: translateY(0px) scale(1, 1); opacity: 1; }
+}
+
+.anim-ink-shunpo-f1 { animation: ink-shunpo-f1 125ms linear both; }
+.anim-ink-shunpo-f2 { animation: ink-shunpo-f2 125ms linear both; }
+.anim-player-shunpo-coil { animation: player-shunpo-coil 125ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-player-shunpo-dash { animation: player-shunpo-dash 165ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+.anim-player-shunpo-strike { animation: player-shunpo-strike 380ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-player-shunpo-land { animation: player-shunpo-land 220ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@keyframes shunpo-smoke-burst {
+  0% { opacity: 0; transform: translate(-50%, 3px) scale(0.45); }
+  14% { opacity: 0.96; transform: translate(-52%, 0px) scale(1.02); }
+  54% { opacity: 0.62; transform: translate(-58%, -3px) scale(1.14); }
+  100% { opacity: 0; transform: translate(-64%, -6px) scale(1.22); }
+}
+@keyframes shunpo-smoke-swirl {
+  0%, 6% { opacity: 0; transform: translate(-50%, 6px) scale(0.55); }
+  22% { opacity: 0.92; transform: translate(-52%, -4px) scale(1.0); }
+  68% { opacity: 0.58; transform: translate(-56%, -14px) scale(1.12); }
+  100% { opacity: 0; transform: translate(-60%, -24px) scale(1.2); }
+}
+@keyframes shunpo-smoke-wisp {
+  0%, 14% { opacity: 0; transform: translate(-50%, 6px) scale(0.6); }
+  36% { opacity: 0.85; transform: translate(-48%, -6px) scale(1.02); }
+  100% { opacity: 0; transform: translate(-44%, -26px) scale(1.16); }
+}
+
+.anim-shunpo-smoke-burst { animation: shunpo-smoke-burst 620ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-shunpo-smoke-swirl { animation: shunpo-smoke-swirl 620ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-shunpo-smoke-wisp { animation: shunpo-smoke-wisp 620ms ease-out both; }
+
+/* ===== Đánh Dấu / Mark (8-frame vanish -> behind-opponent appear -> return) ===== */
+@keyframes ink-mark-f1 {
+  0%, 21.9% { opacity: 1; }
+  22%, 100% { opacity: 0; }
+}
+@keyframes ink-mark-f2 {
+  0%, 21.9% { opacity: 0; }
+  22%, 44.9% { opacity: 1; }
+  45%, 100% { opacity: 0; }
+}
+@keyframes ink-mark-f3 {
+  0%, 44.9% { opacity: 0; }
+  45%, 69.9% { opacity: 1; }
+  70%, 100% { opacity: 0; }
+}
+@keyframes ink-mark-f4 {
+  0%, 69.9% { opacity: 0; }
+  70% { opacity: 0.96; }
+  86% { opacity: 0.65; }
+  100% { opacity: 0; }
+}
+@keyframes player-mark-vanish {
+  0% { transform: translateX(0px) scale(1); opacity: 1; }
+  42% { transform: translateX(4px) scale(1); opacity: 1; }
+  68% { transform: translateX(18px) scale(0.99); opacity: 1; }
+  100% { transform: translateX(26px) scale(1.04); opacity: 0; }
+}
+
+@keyframes ink-mark-f5 {
+  0% { opacity: 0.25; }
+  10%, 24.9% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+@keyframes ink-mark-f6 {
+  0%, 24.9% { opacity: 0; }
+  25%, 44.9% { opacity: 1; }
+  45%, 100% { opacity: 0; }
+}
+@keyframes ink-mark-f7 {
+  0%, 44.9% { opacity: 0; }
+  45%, 63.9% { opacity: 1; }
+  64%, 100% { opacity: 0; }
+}
+@keyframes ink-mark-f8 {
+  0%, 63.9% { opacity: 0; }
+  64%, 100% { opacity: 1; }
+}
+@keyframes player-mark-appear {
+  0% { transform: translateY(-4px) scale(0.96); }
+  26% { transform: translateY(2px) scale(1.01, 0.98); }
+  45% { transform: translateY(0px) scale(1, 1); }
+  66% { transform: translateX(6px) scale(1.03); }
+  100% { transform: translateX(2px) scale(1); }
+}
+
+.anim-ink-mark-f1 { animation: ink-mark-f1 360ms linear both; }
+.anim-ink-mark-f2 { animation: ink-mark-f2 360ms linear both; }
+.anim-ink-mark-f3 { animation: ink-mark-f3 360ms linear both; }
+.anim-ink-mark-f4 { animation: ink-mark-f4 360ms linear both; }
+.anim-player-mark-vanish { animation: player-mark-vanish 360ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+.anim-ink-mark-f5 { animation: ink-mark-f5 520ms linear both; }
+.anim-ink-mark-f6 { animation: ink-mark-f6 520ms linear both; }
+.anim-ink-mark-f7 { animation: ink-mark-f7 520ms linear both; }
+.anim-ink-mark-f8 { animation: ink-mark-f8 520ms linear both; }
+.anim-player-mark-appear { animation: player-mark-appear 520ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+/* ===== Quái Lực (8-frame leap forward -> ground slam -> recover) ===== */
+@keyframes ink-strength-f1 {
+  0%, 15.9% { opacity: 1; }
+  16%, 100% { opacity: 0; }
+}
+@keyframes ink-strength-f2 {
+  0%, 15.9% { opacity: 0; }
+  16%, 33.9% { opacity: 1; }
+  34%, 100% { opacity: 0; }
+}
+@keyframes ink-strength-f3 {
+  0%, 33.9% { opacity: 0; }
+  34%, 55.9% { opacity: 1; }
+  56%, 100% { opacity: 0; }
+}
+@keyframes ink-strength-f4 {
+  0%, 55.9% { opacity: 0; }
+  56%, 77.9% { opacity: 1; }
+  78%, 100% { opacity: 0; }
+}
+@keyframes ink-strength-f5 {
+  0%, 77.9% { opacity: 0; }
+  78%, 100% { opacity: 1; }
+}
+@keyframes player-strength-leap {
+  0% { transform: translateY(0px) scale(1); }
+  16% { transform: translateY(2px) scale(1.01, 0.98); }
+  38% { transform: translateY(-24px) scale(1); }
+  62% { transform: translateY(-42px) scale(1.02); }
+  84% { transform: translateY(-16px) scale(1); }
+  100% { transform: translateY(0px) scale(1); }
+}
+@keyframes ink-strength-f6 {
+  0%, 41.9% { opacity: 1; }
+  42%, 100% { opacity: 0; }
+}
+@keyframes ink-strength-f7 {
+  0%, 41.9% { opacity: 0; }
+  42%, 100% { opacity: 1; }
+}
+@keyframes player-strength-slam {
+  0% { transform: translateY(-5px) scale(0.98); }
+  18% { transform: translateY(2px) scale(1.04, 0.96); }
+  46% { transform: translateY(0px) scale(1.02); }
+  100% { transform: translateY(0px) scale(1); }
+}
+
+.anim-ink-strength-f1 { animation: ink-strength-f1 520ms linear both; }
+.anim-ink-strength-f2 { animation: ink-strength-f2 520ms linear both; }
+.anim-ink-strength-f3 { animation: ink-strength-f3 520ms linear both; }
+.anim-ink-strength-f4 { animation: ink-strength-f4 520ms linear both; }
+.anim-ink-strength-f5 { animation: ink-strength-f5 520ms linear both; }
+.anim-player-strength-leap { animation: player-strength-leap 520ms cubic-bezier(0.22, 0.85, 0.36, 1) both; }
+.anim-ink-strength-f6 { animation: ink-strength-f6 460ms linear both; }
+.anim-ink-strength-f7 { animation: ink-strength-f7 460ms linear both; }
+.anim-player-strength-slam { animation: player-strength-slam 460ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+@keyframes player-fire-seal {
+  0% { transform: translate(0, 0) scale(0.99); filter: brightness(1); }
+  45% { transform: translate(2px, -1px) scale(1.01); filter: brightness(1.04); }
+  100% { transform: translate(3px, 0) scale(1.01); filter: brightness(1.02); }
+}
+
+.anim-player-fire-seal {
+  animation: player-fire-seal 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes player-fire-blow {
+  0% { transform: translate(-4px, 1px) scale(0.98) rotate(-1.5deg); }
+  22% { transform: translate(6px, 0px) scale(1.02) rotate(1.8deg); }
+  62% { transform: translate(8px, 1px) scale(1.02) rotate(2.2deg); }
+  100% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+}
+
+.anim-player-fire-blow {
+  animation: player-fire-blow 520ms cubic-bezier(0.2, 0.85, 0.25, 1) both;
+}
+
+@keyframes fire-seal-glyph {
+  0% { opacity: 0; transform: scale(0.45) rotate(-25deg); }
+  36% { opacity: 0.96; transform: scale(1.08) rotate(0deg); }
+  100% { opacity: 0; transform: scale(1.32) rotate(18deg); }
+}
+
+.anim-fire-seal-glyph {
+  animation: fire-seal-glyph 260ms ease-out both;
+}
+
+@keyframes player-palm-push {
+  0% { filter: brightness(1) contrast(1); }
+  25% { filter: brightness(1.05) contrast(1.06); }
+  70% { filter: brightness(1.03) contrast(1.04); }
+  100% { filter: brightness(1) contrast(1); }
+}
+
+.anim-player-palm-push {
+  animation: player-palm-push 520ms cubic-bezier(0.2, 0.85, 0.25, 1) both;
+}
+
+@keyframes player-palm-dash-push {
+  0% { transform: translate(-8px, 1px) scale(0.97) rotate(-2deg); }
+  22% { transform: translate(10px, -1px) scale(1.04) rotate(2.4deg); }
+  66% { transform: translate(8px, 0px) scale(1.03) rotate(1.8deg); }
+  100% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+}
+
+.anim-player-palm-dash-push {
+  animation: player-palm-dash-push 340ms cubic-bezier(0.18, 0.88, 0.26, 1) both;
+}
+
+@keyframes palm-strike-arc {
+  0%, 48% { opacity: 0; transform: translate(-6px, -50%) scale(0.45); }
+  64% { opacity: 0.95; transform: translate(4px, -50%) scale(1.04); }
+  100% { opacity: 0; transform: translate(18px, -50%) scale(1.28); }
+}
+
+.anim-palm-strike-arc {
+  animation: palm-strike-arc 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes player-seal-cast {
+  0% { filter: brightness(1) contrast(1); }
+  20% { filter: brightness(1.04) contrast(1.05); }
+  75% { filter: brightness(1.03) contrast(1.04); }
+  100% { filter: brightness(1) contrast(1); }
+}
+
+.anim-player-seal-cast {
+  animation: player-seal-cast 860ms ease-in-out both;
+}
+
+@keyframes seal-cast-glyph {
+  0%, 10% { opacity: 0; transform: translate(-50%, -50%) scale(0.45) rotate(-30deg); }
+  24% { opacity: 0.96; transform: translate(-50%, -50%) scale(1.04) rotate(0deg); }
+  52% { opacity: 0.92; transform: translate(-50%, -50%) scale(1.12) rotate(22deg); }
+  84%, 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.32) rotate(48deg); }
+}
+
+.anim-seal-cast-glyph {
+  animation: seal-cast-glyph 860ms ease-out both;
+}
+.anim-upward-sword-arc {
+  animation: upward-sword-arc 300ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.anim-crit-slash {
+  animation: crit-slash-sweep 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.anim-float-callout {
+  animation: float-callout 1050ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.anim-demon-mist {
+  transform: translate(-50%, 0);
+  background: radial-gradient(
+    ellipse at 54% 52%,
+    rgba(138, 22, 28, 0.48) 0%,
+    rgba(64, 8, 12, 0.42) 44%,
+    rgba(12, 13, 16, 0) 74%
+  );
+  animation: demon-mist-pulse 3.6s ease-in-out infinite;
+}
+.beast-demon-sprite {
+  filter: brightness(1.08) contrast(1.05);
+}
+
+@keyframes pet-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+.anim-pet-float {
+  animation: pet-float 2.8s ease-in-out infinite;
+}
+
+@keyframes pet-lunge {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+    filter: brightness(1);
+  }
+  40% {
+    transform: translate(18px, -10px) scale(1.18);
+    filter: brightness(1.45);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+    filter: brightness(1);
+  }
+}
+.anim-pet-lunge {
+  animation: pet-lunge 360ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes skill-slot-flash {
+  0% {
+    transform: scale(0.95);
+    filter: brightness(1.75);
+  }
+  28% {
+    transform: scale(1.06);
+    filter: brightness(1.45);
+  }
+  100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+}
+.anim-skill-slot-flash {
+  animation: skill-slot-flash 750ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ===== Skill FX 01: Viêm Cầu (fireball) ===== */
+@keyframes fb-ignite {
+  0% { opacity: 0; transform: scale(0.35); }
+  10% { opacity: 1; transform: scale(1.15); }
+  22% { opacity: 0.75; transform: scale(0.85); }
+  30% { opacity: 0; transform: scale(1.3); }
+  100% { opacity: 0; transform: scale(1.3); }
+}
+
+@keyframes fb-flight {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.3); }
+  10% { opacity: 0; transform: translate(0px, 0px) scale(0.32); }
+  14% { opacity: 1; transform: translate(0px, 0px) scale(0.36); }
+  36% { opacity: 1; transform: translate(calc(var(--fb-dx) * 0.5), calc(var(--fb-dy) * 0.5)) scale(0.82); }
+  58% { opacity: 1; transform: translate(var(--fb-dx), var(--fb-dy)) scale(1.28); }
+  63% { opacity: 0; transform: translate(var(--fb-dx), var(--fb-dy)) scale(1.38); }
+  100% { opacity: 0; transform: translate(var(--fb-dx), var(--fb-dy)) scale(1.38); }
+}
+
+@keyframes fb-trail-fade {
+  0%, 13% { opacity: 0; transform: scale(0.4) translate(0, 0); }
+  22% { opacity: 0.9; transform: scale(1) translate(0, 0); }
+  50% { opacity: 0; transform: scale(0.25) translate(var(--fb-tx, -10px), var(--fb-ty, -6px)); }
+  100% { opacity: 0; transform: scale(0.25) translate(var(--fb-tx, -10px), var(--fb-ty, -6px)); }
+}
+
+@keyframes fb-impact-core {
+  0%, 53% { opacity: 0; transform: scale(0.2); }
+  59% { opacity: 1; transform: scale(1.12); }
+  74% { opacity: 0.72; transform: scale(0.92); }
+  100% { opacity: 0; transform: scale(0.6); }
+}
+
+@keyframes fb-impact-ring {
+  0%, 53% { opacity: 0; transform: scale(0.32); }
+  59% { opacity: 0.92; transform: scale(0.65); }
+  84% { opacity: 0; transform: scale(1.52); }
+  100% { opacity: 0; transform: scale(1.55); }
+}
+
+@keyframes fb-spark {
+  0%, 54% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+  60% { opacity: 1; transform: translate(calc(var(--sx) * 0.35), calc(var(--sy) * 0.35)) scale(1.05); }
+  92% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.3); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.3); }
+}
+
+@keyframes fb-burn-wisp {
+  0%, 56% { opacity: 0; transform: translateY(6px) scale(0.55); }
+  68% { opacity: 0.85; transform: translateY(-4px) scale(1); }
+  100% { opacity: 0; transform: translateY(-30px) scale(0.42); }
+}
+
+/* ===== Skill FX 02: Tán Hỏa Liên (balsam) ===== */
+@keyframes bls-counter-ring {
+  0% { opacity: 0; transform: scale(0.45); }
+  16% { opacity: 0.95; transform: scale(1.0); }
+  36% { opacity: 0; transform: scale(1.38); }
+  100% { opacity: 0; transform: scale(1.4); }
+}
+
+@keyframes bls-dart {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.62); }
+  8% { opacity: 1; transform: translate(0px, 0px) scale(0.94); }
+  60% { opacity: 1; transform: translate(var(--bls-dx), var(--bls-dy)) scale(1.04); }
+  64% { opacity: 0; transform: translate(var(--bls-dx), var(--bls-dy)) scale(0.5); }
+  100% { opacity: 0; transform: translate(var(--bls-dx), var(--bls-dy)) scale(0.5); }
+}
+
+@keyframes bls-pop {
+  0%, 56% { opacity: 0; transform: scale(0.25); }
+  64% { opacity: 1; transform: scale(1.08); }
+  88% { opacity: 0; transform: scale(1.45); }
+  100% { opacity: 0; transform: scale(1.5); }
+}
+
+@keyframes bls-ember {
+  0%, 58% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  66% { opacity: 1; transform: translate(calc(var(--sx) * 0.4), calc(var(--sy) * 0.4)) scale(1); }
+  96% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.25); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.25); }
+}
+
+/* ===== Skill FX 03: Phần Huyết Quyết (bloodboil) ===== */
+@keyframes bb-seal {
+  0% { opacity: 0; transform: scaleX(0.45) scaleY(0.16); }
+  20% { opacity: 0.92; transform: scaleX(1.0) scaleY(0.32); }
+  72% { opacity: 0.6; transform: scaleX(1.16) scaleY(0.36); }
+  100% { opacity: 0; transform: scaleX(1.28) scaleY(0.38); }
+}
+
+@keyframes bb-ribbon {
+  0%, 8% { opacity: 0; transform: translateY(18px) scaleY(0.35); }
+  28% { opacity: 0.88; transform: translateY(0px) scaleY(1.0); }
+  70% { opacity: 0.68; transform: translateY(-16px) scaleY(1.12); }
+  100% { opacity: 0; transform: translateY(-34px) scaleY(0.6); }
+}
+
+@keyframes bb-pulse {
+  0%, 16% { opacity: 0; transform: scale(0.36); }
+  34% { opacity: 0.85; transform: scale(0.88); }
+  68% { opacity: 0; transform: scale(1.42); }
+  100% { opacity: 0; transform: scale(1.45); }
+}
+
+@keyframes bb-drop {
+  0%, 14% { opacity: 0; transform: translateY(10px) scale(0.5); }
+  34% { opacity: 0.95; transform: translateY(-12px) scale(1.05); }
+  100% { opacity: 0; transform: translateY(var(--bb-rise, -58px)) scale(0.35); }
+}
+
+/* ===== Skill FX 04: Tịch Dương (sunset) ===== */
+@keyframes sun-disk {
+  0% { opacity: 0; transform: translateY(20px) scale(0.65); }
+  26% { opacity: 0.88; transform: translateY(0px) scale(1.0); }
+  74% { opacity: 0.72; transform: translateY(-6px) scale(1.04); }
+  100% { opacity: 0; transform: translateY(-14px) scale(1.08); }
+}
+
+@keyframes sun-horizon {
+  0%, 10% { opacity: 0; transform: scaleX(0.2); }
+  32% { opacity: 0.9; transform: scaleX(1.0); }
+  74% { opacity: 0.6; transform: scaleX(1.12); }
+  100% { opacity: 0; transform: scaleX(1.25); }
+}
+
+@keyframes sun-mote {
+  0%, 14% { opacity: 0; transform: translateY(6px) scale(0.5); }
+  36% { opacity: 0.95; transform: translateY(-10px) scale(1.05); }
+  100% { opacity: 0; transform: translateY(var(--sun-rise, -46px)) scale(0.3); }
+}
+
+/* ===== Skill FX 05: Vụ Ẩn (mist_hide) ===== */
+@keyframes mh-wisp {
+  0% { opacity: 0; transform: translateX(var(--mh-x0, -22px)) scale(0.85); }
+  28% { opacity: 0.72; transform: translateX(0px) scale(1.0); }
+  76% { opacity: 0.56; transform: translateX(var(--mh-x1, 18px)) scale(1.08); }
+  100% { opacity: 0; transform: translateX(var(--mh-x2, 34px)) scale(1.12); }
+}
+
+@keyframes mh-drop {
+  0%, 12% { opacity: 0; transform: translateY(8px) scale(0.5); }
+  38% { opacity: 0.88; transform: translateY(-8px) scale(1); }
+  100% { opacity: 0; transform: translateY(-34px) scale(0.35); }
+}
+
+/* ===== Skill FX 06: Đại Bộc Bố (giant_waterfall — Falling Glacier Iceberg) ===== */
+@keyframes wf-wave-surge {
+  0% { opacity: 0; transform: translateY(-200px) scale(0.84); }
+  16% { opacity: 0.98; transform: translateY(-128px) scale(0.96); }
+  44% { opacity: 1; transform: translateY(0px) scaleX(1.08) scaleY(0.9); }
+  56% { opacity: 0.98; transform: translateY(2px) scaleX(1.03) scaleY(0.95); }
+  74% { opacity: 0.78; transform: translateY(4px) scale(1.06); }
+  100% { opacity: 0; transform: translateY(8px) scale(1.12); }
+}
+
+@keyframes wf-splash-ring {
+  0%, 38% { opacity: 0; transform: scaleX(0.35) scaleY(0.14); }
+  56% { opacity: 0.94; transform: scaleX(1.08) scaleY(0.36); }
+  84% { opacity: 0.45; transform: scaleX(1.42) scaleY(0.44); }
+  100% { opacity: 0; transform: scaleX(1.56) scaleY(0.48); }
+}
+
+@keyframes wf-drop {
+  0%, 40% { opacity: 0; transform: translate(0, 0) scale(0.55); }
+  56% { opacity: 0.95; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.6)) scale(1.05); }
+  100% { opacity: 0; transform: translate(var(--sx), calc(var(--sy) + 18px)) scale(0.35); }
+}
+
+/* ===== Skill FX 07: Băng Tinh Kiếm (crystal_blade) ===== */
+@keyframes cb-lance {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.7); }
+  12% { opacity: 1; transform: translate(calc(var(--cb-dx) * 0.1), calc(var(--cb-dy) * 0.1)) scale(0.95); }
+  48% { opacity: 1; transform: translate(calc(var(--cb-dx) * 0.97), calc(var(--cb-dy) * 0.97)) scale(1.05); }
+  54% { opacity: 0; transform: translate(var(--cb-dx), var(--cb-dy)) scale(0.75); }
+  100% { opacity: 0; transform: translate(var(--cb-dx), var(--cb-dy)) scale(0.75); }
+}
+
+@keyframes cb-crystal {
+  0%, 44% { opacity: 0; transform: scale(0.25) translateY(10px); }
+  56% { opacity: 0.96; transform: scale(1.06) translateY(0px); }
+  82% { opacity: 0.78; transform: scale(1.0) translateY(-2px); }
+  100% { opacity: 0; transform: scale(0.9) translateY(-6px); }
+}
+
+@keyframes cb-shard {
+  0%, 46% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  58% { opacity: 1; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) scale(1.0); }
+  94% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.3); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.3); }
+}
+
+/* Persistent frozen prism & shatter burst for Băng Tinh Kiếm */
+@keyframes ice-freeze-in {
+  0% { opacity: 0; transform: scaleY(0.35) scaleX(0.8); }
+  100% { opacity: 1; transform: scaleY(1) scaleX(1); }
+}
+.anim-ice-freeze {
+  transform-origin: 50% 100%;
+  animation: ice-freeze-in 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes ice-shatter-piece {
+  0% { opacity: 1; transform: translate(0, 0) rotate(0deg) scale(1); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) rotate(var(--sr, 45deg)) scale(0.45); }
+}
+
+/* ===== Skill FX 08: Kỳ Đảo (prayer) ===== */
+@keyframes pr-dome {
+  0% { opacity: 0; transform: scale(0.55); }
+  20% { opacity: 0.92; transform: scale(1.02); }
+  74% { opacity: 0.74; transform: scale(1.0); }
+  100% { opacity: 0; transform: scale(1.08); }
+}
+
+@keyframes pr-ring {
+  0% { opacity: 0; transform: scale(0.45); }
+  24% { opacity: 0.85; transform: scale(0.92); }
+  66% { opacity: 0.55; transform: scale(1.22); }
+  100% { opacity: 0; transform: scale(1.36); }
+}
+
+@keyframes pr-pearl {
+  0%, 10% { opacity: 0; transform: translateY(8px) scale(0.5); }
+  34% { opacity: 0.92; transform: translateY(-12px) scale(1.0); }
+  100% { opacity: 0; transform: translateY(var(--pr-rise, -52px)) scale(0.3); }
+}
+
+/* ===== Skill FX 09: Thổ Lưu Hà (great_mud_river) ===== */
+@keyframes mud-pool {
+  0% { opacity: 0; transform: scaleX(0.32) scaleY(0.6); }
+  22% { opacity: 0.96; transform: scaleX(1.0) scaleY(1.0); }
+  76% { opacity: 0.88; transform: scaleX(1.12) scaleY(1.04); }
+  100% { opacity: 0; transform: scaleX(1.2) scaleY(0.85); }
+}
+
+@keyframes mud-bubble {
+  0%, 18% { opacity: 0; transform: translateY(6px) scale(0.45); }
+  42% { opacity: 0.9; transform: translateY(-10px) scale(1.05); }
+  76% { opacity: 0.65; transform: translateY(2px) scale(0.8); }
+  100% { opacity: 0; transform: translateY(8px) scale(0.3); }
+}
+
+/* ===== Skill FX 10: Đất Sét Nổ / Đồng hồ kim hẹn nổ (detonating_clay) ===== */
+@keyframes clay-mark {
+  0% { opacity: 1; transform: scale(1); }
+  46% { opacity: 1; transform: scale(1.04); }
+  58% { opacity: 0; transform: scale(1.28); }
+  100% { opacity: 0; transform: scale(1.28); }
+}
+
+@keyframes clay-blast-ring {
+  0%, 50% { opacity: 0; transform: scale(0.3); }
+  60% { opacity: 0.95; transform: scale(0.8); }
+  88% { opacity: 0; transform: scale(1.48); }
+  100% { opacity: 0; transform: scale(1.52); }
+}
+
+@keyframes clay-crumb {
+  0%, 52% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  62% { opacity: 1; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) scale(1.05); }
+  96% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.35); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.35); }
+}
+
+/* ===== Skill FX 11: Thổ Lao (earth_prison) ===== */
+@keyframes ep-pillar {
+  0% { opacity: 0; transform: translateY(26px) scaleY(0.15); }
+  24% { opacity: 0.94; transform: translateY(0px) scaleY(1.04); }
+  74% { opacity: 0.85; transform: translateY(0px) scaleY(1.0); }
+  100% { opacity: 0; transform: translateY(16px) scaleY(0.45); }
+}
+
+@keyframes ep-drain {
+  0%, 24% { opacity: 0; transform: translate(0px, 0px) scale(0.5); }
+  40% { opacity: 0.95; transform: translate(calc(var(--ep-dx) * 0.25), -8px) scale(1.05); }
+  82% { opacity: 0.85; transform: translate(calc(var(--ep-dx) * 0.92), -4px) scale(0.85); }
+  100% { opacity: 0; transform: translate(var(--ep-dx), 0px) scale(0.4); }
+}
+
+/* ===== Skill FX 12: Thổ Bích (mud_wall) ===== */
+@keyframes mw-rise {
+  0% { opacity: 0; transform: translateY(24px) scaleY(0.2); }
+  22% { opacity: 0.96; transform: translateY(0px) scaleY(1.05); }
+  72% { opacity: 0.88; transform: translateY(0px) scaleY(1.0); }
+  100% { opacity: 0; transform: translateY(18px) scaleY(0.35); }
+}
+
+@keyframes mw-rebound {
+  0%, 20% { opacity: 0; transform: scale(0.45); }
+  36% { opacity: 0.92; transform: scale(1.02); }
+  70% { opacity: 0; transform: scale(1.38); }
+  100% { opacity: 0; transform: scale(1.4); }
+}
+
+/* Persistent analog clock anchored steadily at target torso center until detonation */
+@keyframes clay-idle-pulse {
+  0%, 100% { opacity: 0.94; }
+  50% { opacity: 1; }
+}
+.anim-clay-idle {
+  animation: clay-idle-pulse 1.15s ease-in-out infinite;
+}
+
+@keyframes clay-clock-hand {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ===== Skill FX 13: Lôi Giáng (thunderfall) ===== */
+@keyframes tf-bolt {
+  0% { opacity: 0; transform: scaleY(0.15); }
+  10% { opacity: 1; transform: scaleY(1.0); }
+  22% { opacity: 0.45; transform: scaleY(1.0); }
+  32% { opacity: 1; transform: scaleY(1.0); }
+  58% { opacity: 0.72; transform: scaleY(0.98); }
+  100% { opacity: 0; transform: scaleY(0.95); }
+}
+
+@keyframes tf-ring {
+  0%, 8% { opacity: 0; transform: scaleX(0.35) scaleY(0.14); }
+  24% { opacity: 0.94; transform: scaleX(1.05) scaleY(0.34); }
+  72% { opacity: 0.45; transform: scaleX(1.35) scaleY(0.42); }
+  100% { opacity: 0; transform: scaleX(1.48) scaleY(0.46); }
+}
+
+@keyframes tf-spark {
+  0%, 10% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  24% { opacity: 1; transform: translate(calc(var(--sx) * 0.5), calc(var(--sy) * 0.5)) scale(1.1); }
+  82% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.25); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.25); }
+}
+
+/* ===== Skill FX 14: Lôi Thiết (chidori) ===== */
+@keyframes ch-dash {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.6); }
+  12% { opacity: 1; transform: translate(calc(var(--ch-dx) * 0.08), calc(var(--ch-dy) * 0.08)) scale(0.95); }
+  48% { opacity: 1; transform: translate(calc(var(--ch-dx) * 0.98), calc(var(--ch-dy) * 0.98)) scale(1.12); }
+  56% { opacity: 0; transform: translate(var(--ch-dx), var(--ch-dy)) scale(0.75); }
+  100% { opacity: 0; transform: translate(var(--ch-dx), var(--ch-dy)) scale(0.75); }
+}
+
+@keyframes ch-burst {
+  0%, 44% { opacity: 0; transform: scale(0.3); }
+  54% { opacity: 1; transform: scale(1.12); }
+  76% { opacity: 0.65; transform: scale(1.25); }
+  100% { opacity: 0; transform: scale(1.42); }
+}
+
+/* ===== Skill FX 15: Lôi Từ Thuẫn (static_field) ===== */
+@keyframes sf-shield {
+  0% { opacity: 0; transform: scale(0.55); }
+  20% { opacity: 0.95; transform: scale(1.02); }
+  74% { opacity: 0.78; transform: scale(1.0); }
+  100% { opacity: 0; transform: scale(1.12); }
+}
+
+@keyframes sf-arc {
+  0%, 10% { opacity: 0; transform: rotate(0deg) scale(0.85); }
+  28% { opacity: 0.96; transform: rotate(35deg) scale(1.02); }
+  78% { opacity: 0.7; transform: rotate(110deg) scale(1.0); }
+  100% { opacity: 0; transform: rotate(135deg) scale(1.06); }
+}
+
+/* ===== Skill FX 16: Phi Lôi Thần (flying_thunder_god) ===== */
+@keyframes ftg-sigil {
+  0% { opacity: 0; transform: scaleX(0.4) scaleY(0.14); }
+  22% { opacity: 0.96; transform: scaleX(1.02) scaleY(0.34); }
+  74% { opacity: 0.65; transform: scaleX(1.15) scaleY(0.36); }
+  100% { opacity: 0; transform: scaleX(1.26) scaleY(0.38); }
+}
+
+@keyframes ftg-cloud-hover {
+  0%, 100% { transform: translate(0px, 0px); }
+  50% { transform: translate(2.5px, -2px); }
+}
+
+@keyframes ftg-bolt-strike {
+  0% { opacity: 0; transform: scaleY(0.15); }
+  16% { opacity: 1; transform: scaleY(1); }
+  40% { opacity: 0.35; transform: scaleY(1); }
+  62% { opacity: 0.96; transform: scaleY(1); }
+  100% { opacity: 0; transform: scaleY(1); }
+}
+
+/* ===== Skill FX 17: Thuấn Bộ (quickstep) ===== */
+@keyframes qs-streak {
+  0% { opacity: 0; transform: translate(0px, 0px) scaleX(0.35); }
+  18% { opacity: 0.96; transform: translate(calc(var(--qs-dx) * 0.25), calc(var(--qs-dy) * 0.25)) scaleX(1.1); }
+  58% { opacity: 0.92; transform: translate(calc(var(--qs-dx) * 0.95), calc(var(--qs-dy) * 0.95)) scaleX(0.9); }
+  72% { opacity: 0; transform: translate(var(--qs-dx), var(--qs-dy)) scaleX(0.4); }
+  100% { opacity: 0; transform: translate(var(--qs-dx), var(--qs-dy)) scaleX(0.4); }
+}
+
+@keyframes qs-cut {
+  0%, 42% { opacity: 0; transform: scale(0.4) rotate(-20deg); }
+  56% { opacity: 1; transform: scale(1.08) rotate(-20deg); }
+  90% { opacity: 0; transform: scale(1.26) rotate(-20deg); }
+  100% { opacity: 0; transform: scale(1.3) rotate(-20deg); }
+}
+
+/* ===== Skill FX 18: Phong Bạo Trận (windstorm_array) ===== */
+@keyframes ws-ring {
+  0% { opacity: 0; transform: scaleX(0.35) scaleY(0.18) rotate(0deg); }
+  28% { opacity: 0.92; transform: scaleX(1.05) scaleY(0.36) rotate(40deg); }
+  76% { opacity: 0.65; transform: scaleX(1.22) scaleY(0.4) rotate(130deg); }
+  100% { opacity: 0; transform: scaleX(1.34) scaleY(0.42) rotate(180deg); }
+}
+
+@keyframes ws-fleck {
+  0%, 10% { opacity: 0; transform: translate(0, 12px) scale(0.5); }
+  36% { opacity: 0.92; transform: translate(var(--ws-x), -22px) scale(1); }
+  100% { opacity: 0; transform: translate(calc(var(--ws-x) * -0.8), -56px) scale(0.35); }
+}
+
+/* ===== Skill FX 19: Liệt Phong Chưởng (gale_palm) ===== */
+@keyframes gp-wave {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.6); }
+  14% { opacity: 1; transform: translate(calc(var(--gp-dx) * 0.12), calc(var(--gp-dy) * 0.12)) scale(0.95); }
+  56% { opacity: 0.96; transform: translate(calc(var(--gp-dx) * 0.98), calc(var(--gp-dy) * 0.98)) scale(1.16); }
+  68% { opacity: 0; transform: translate(var(--gp-dx), var(--gp-dy)) scale(1.35); }
+  100% { opacity: 0; transform: translate(var(--gp-dx), var(--gp-dy)) scale(1.35); }
+}
+
+/* ===== Skill FX 20: Loa Toàn Hoàn (rasengan) ===== */
+@keyframes rsg-fly {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.55); }
+  14% { opacity: 1; transform: translate(calc(var(--rsg-dx) * 0.1), calc(var(--rsg-dy) * 0.1)) scale(0.95); }
+  52% { opacity: 1; transform: translate(calc(var(--rsg-dx) * 0.98), calc(var(--rsg-dy) * 0.98)) scale(1.12); }
+  60% { opacity: 0; transform: translate(var(--rsg-dx), var(--rsg-dy)) scale(0.7); }
+  100% { opacity: 0; transform: translate(var(--rsg-dx), var(--rsg-dy)) scale(0.7); }
+}
+
+@keyframes rsg-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(540deg); }
+}
+
+@keyframes rsg-burst {
+  0%, 48% { opacity: 0; transform: scale(0.32) rotate(0deg); }
+  60% { opacity: 0.96; transform: scale(1.08) rotate(120deg); }
+  94% { opacity: 0; transform: scale(1.52) rotate(240deg); }
+  100% { opacity: 0; transform: scale(1.55) rotate(260deg); }
+}
+
+/* ===== Skill FX 21: Liên Hoa (lotus_skill) ===== */
+@keyframes lt-ribbon {
+  0% { opacity: 0; transform: scaleX(0.35) scaleY(0.18) rotate(-24deg); }
+  28% { opacity: 0.95; transform: scaleX(1.08) scaleY(0.38) rotate(20deg); }
+  62% { opacity: 0.92; transform: scaleX(0.76) scaleY(0.32) rotate(90deg); }
+  100% { opacity: 0; transform: scaleX(1.3) scaleY(0.45) rotate(150deg); }
+}
+
+@keyframes lt-bloom {
+  0%, 44% { opacity: 0; transform: scale(0.3) rotate(0deg); }
+  60% { opacity: 0.98; transform: scale(1.1) rotate(22deg); }
+  94% { opacity: 0; transform: scale(1.48) rotate(45deg); }
+  100% { opacity: 0; transform: scale(1.52) rotate(50deg); }
+}
+
+/* ===== Skill FX 22: Quái Lực (great_strength — Giant Sky Palm Diagonal Slam) ===== */
+@keyframes gs-sky-palm {
+  0% {
+    opacity: 0;
+    transform: translate(-112px, -138px) scale(0.54) rotate(-18deg);
+  }
+  14% {
+    opacity: 0.94;
+    transform: translate(-92px, -112px) scale(0.92) rotate(-14deg);
+  }
+  26% {
+    opacity: 1;
+    transform: translate(-84px, -104px) scale(1.0) rotate(-12deg);
+  }
+  42% {
+    opacity: 1;
+    transform: translate(0px, 6px) scale(1.14) rotate(-6deg);
+  }
+  54% {
+    opacity: 0.98;
+    transform: translate(4px, 10px) scale(1.2, 0.94) rotate(-4deg);
+  }
+  78% {
+    opacity: 0.45;
+    transform: translate(6px, 2px) scale(1.24) rotate(-4deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(8px, -6px) scale(1.28) rotate(-4deg);
+  }
+}
+
+@keyframes gs-sky-palm-flash {
+  0%, 38% { opacity: 0; transform: scale(0.35); }
+  44% { opacity: 0.95; transform: scale(1.18); }
+  66% { opacity: 0.35; transform: scale(1.55); }
+  100% { opacity: 0; transform: scale(1.7); }
+}
+
+@keyframes gs-crack {
+  0%, 37% { opacity: 0; transform: scaleX(0.28) scaleY(0.18); }
+  46% { opacity: 0.96; transform: scaleX(1.08) scaleY(0.88); }
+  80% { opacity: 0.72; transform: scaleX(1.26) scaleY(1.02); }
+  100% { opacity: 0; transform: scaleX(1.38) scaleY(1.1); }
+}
+
+@keyframes gs-rock {
+  0%, 38% { opacity: 0; transform: translate(0, 0) scale(0.45); }
+  50% { opacity: 1; transform: translate(calc(var(--sx) * 0.52), calc(var(--sy) * 0.72)) scale(1.05); }
+  92% { opacity: 0; transform: translate(var(--sx), calc(var(--sy) + 20px)) scale(0.35); }
+  100% { opacity: 0; transform: translate(var(--sx), calc(var(--sy) + 22px)) scale(0.35); }
+}
+
+/* Persistent circling dizzy stars above target head while target has 'Choáng' status */
+@keyframes stun-orbit-x {
+  0% { transform: translateX(-22px); }
+  50% { transform: translateX(22px); }
+  100% { transform: translateX(-22px); }
+}
+
+@keyframes stun-orbit-y {
+  0% { transform: translateY(-7px) scale(0.76); opacity: 0.74; }
+  50% { transform: translateY(7px) scale(1.14); opacity: 1; }
+  100% { transform: translateY(-7px) scale(0.76); opacity: 0.74; }
+}
+
+@keyframes stun-star-tilt {
+  0%, 100% { transform: rotate(-14deg); }
+  50% { transform: rotate(14deg); }
+}
+
+.anim-stun-orbit-x {
+  animation: stun-orbit-x 1100ms cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+.anim-stun-orbit-y {
+  animation: stun-orbit-y 1100ms cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+.anim-stun-star-tilt {
+  animation: stun-star-tilt 1100ms ease-in-out infinite;
+}
+
+/* ===== Skill FX 23: Bát Quái Chưởng (eight_trigram_palm) ===== */
+@keyframes bq-seal {
+  0% { opacity: 0; transform: scale(0.32) rotate(0deg); }
+  24% { opacity: 0.96; transform: scale(1.02) rotate(24deg); }
+  76% { opacity: 0.82; transform: scale(1.06) rotate(48deg); }
+  100% { opacity: 0; transform: scale(1.16) rotate(72deg); }
+}
+
+@keyframes bq-palm {
+  0%, 12% { opacity: 0; transform: scale(1.42); }
+  26% { opacity: 1; transform: scale(0.96); }
+  42% { opacity: 0.95; transform: scale(1.04); }
+  76% { opacity: 0.68; transform: scale(1.1); }
+  100% { opacity: 0; transform: scale(1.28); }
+}
+
+/* ===== Skill FX 24: Bát Môn Độn Giáp (eight_inner_gates) ===== */
+@keyframes eig-steam {
+  0% { opacity: 0; transform: translateY(18px) scaleY(0.25); }
+  24% { opacity: 0.85; transform: translateY(0px) scaleY(1.05); }
+  72% { opacity: 0.65; transform: translateY(-16px) scaleY(1.12); }
+  100% { opacity: 0; transform: translateY(-30px) scaleY(0.65); }
+}
+
+@keyframes eig-ring {
+  0%, 8% { opacity: 0; transform: scale(0.35); }
+  28% { opacity: 0.95; transform: scale(1.02); }
+  74% { opacity: 0.52; transform: scale(1.38); }
+  100% { opacity: 0; transform: scale(1.52); }
+}
+
+/* ===== Skill FX 25: Khôi Lỗi (puppet) ===== */
+@keyframes pp-dart {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.75); }
+  12% { opacity: 1; transform: translate(calc(var(--pp-dx) * 0.12), calc(var(--pp-dy) * 0.12)) scale(1.0); }
+  52% { opacity: 1; transform: translate(calc(var(--pp-dx) * 0.98), calc(var(--pp-dy) * 0.98)) scale(1.02); }
+  60% { opacity: 0; transform: translate(var(--pp-dx), var(--pp-dy)) scale(0.7); }
+  100% { opacity: 0; transform: translate(var(--pp-dx), var(--pp-dy)) scale(0.7); }
+}
+
+@keyframes pp-poison {
+  0%, 48% { opacity: 0; transform: scale(0.35); }
+  62% { opacity: 0.88; transform: scale(1.02); }
+  88% { opacity: 0.55; transform: scale(1.24) translateY(-10px); }
+  100% { opacity: 0; transform: scale(1.36) translateY(-18px); }
+}
+
+@keyframes pp-bubble {
+  0%, 50% { opacity: 0; transform: translateY(4px) scale(0.5); }
+  68% { opacity: 0.95; transform: translateY(-10px) scale(1.05); }
+  100% { opacity: 0; transform: translateY(-30px) scale(0.35); }
+}
+
+/* ===== Skill FX 26: Bạo Viêm Châu (bomb) ===== */
+@keyframes bm-flight {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.72); }
+  10% { opacity: 1; transform: translate(calc(var(--bm-dx) * 0.08), calc(var(--bm-dy) * 0.08)) scale(0.96); }
+  50% { opacity: 1; transform: translate(calc(var(--bm-dx) * 0.97), calc(var(--bm-dy) * 0.97)) scale(1.08); }
+  56% { opacity: 0; transform: translate(var(--bm-dx), var(--bm-dy)) scale(0.7); }
+  100% { opacity: 0; transform: translate(var(--bm-dx), var(--bm-dy)) scale(0.7); }
+}
+
+@keyframes bm-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes bm-blast {
+  0%, 49% { opacity: 0; transform: scale(0.25); }
+  57% { opacity: 1; transform: scale(1.16); }
+  78% { opacity: 0.72; transform: scale(1.42); }
+  100% { opacity: 0; transform: scale(1.6); }
+}
+
+@keyframes bm-smoke {
+  0%, 52% { opacity: 0; transform: scale(0.4) translateY(6px); }
+  68% { opacity: 0.72; transform: scale(1.05) translateY(-6px); }
+  100% { opacity: 0; transform: scale(1.38) translateY(-22px); }
+}
+
+/* ===== Skill FX 27: Túy Tửu (liquor) ===== */
+@keyframes lq-gourd {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.7) rotate(-18deg); }
+  12% { opacity: 1; transform: translate(calc(var(--lq-dx, 0px) * 0.16), calc(var(--lq-dy, 0px) * 0.16 - 14px)) scale(0.95) rotate(-8deg); }
+  36% { opacity: 1; transform: translate(calc(var(--lq-dx, 0px) * 0.85), calc(var(--lq-dy, 0px) * 0.85 - 16px)) scale(1.04) rotate(12deg); }
+  46% { opacity: 1; transform: translate(var(--lq-dx, 0px), var(--lq-dy, 0px)) scale(1.06) rotate(32deg); }
+  74% { opacity: 0.95; transform: translate(var(--lq-dx, 0px), var(--lq-dy, 0px)) scale(1.0) rotate(38deg); }
+  100% { opacity: 0; transform: translate(var(--lq-dx, 0px), calc(var(--lq-dy, 0px) - 8px)) scale(0.84) rotate(18deg); }
+}
+
+@keyframes lq-mist {
+  0%, 38% { opacity: 0; transform: scale(0.4) translateY(8px); }
+  58% { opacity: 0.88; transform: scale(1.06) translateY(-6px); }
+  84% { opacity: 0.58; transform: scale(1.24) translateY(-14px); }
+  100% { opacity: 0; transform: scale(1.36) translateY(-22px); }
+}
+
+@keyframes lq-dizzy {
+  0%, 42% { opacity: 0; transform: translate(0px, 0px) scale(0.45); }
+  62% { opacity: 1; transform: translate(var(--lq-x, 12px), -6px) scale(1.05); }
+  82% { opacity: 0.9; transform: translate(calc(var(--lq-x, 12px) * -0.9), -14px) scale(0.95); }
+  100% { opacity: 0; transform: translate(0px, -22px) scale(0.4); }
+}
+
+/* ===== Skill FX 28: Cạm Bẫy (snared) ===== */
+@keyframes sn-jaw-left {
+  0% { opacity: 0; transform: translateX(-24px) rotate(-26deg); }
+  24% { opacity: 1; transform: translateX(-8px) rotate(-14deg); }
+  36% { opacity: 1; transform: translateX(0px) rotate(0deg); }
+  78% { opacity: 0.9; transform: translateX(0px) rotate(0deg); }
+  100% { opacity: 0; transform: translateX(-4px) rotate(-6deg); }
+}
+
+@keyframes sn-jaw-right {
+  0% { opacity: 0; transform: translateX(24px) rotate(26deg); }
+  24% { opacity: 1; transform: translateX(8px) rotate(14deg); }
+  36% { opacity: 1; transform: translateX(0px) rotate(0deg); }
+  78% { opacity: 0.9; transform: translateX(0px) rotate(0deg); }
+  100% { opacity: 0; transform: translateX(4px) rotate(6deg); }
+}
+
+@keyframes sn-wire {
+  0%, 16% { opacity: 0; transform: scaleX(0.2); }
+  36% { opacity: 0.92; transform: scaleX(1.0); }
+  78% { opacity: 0.72; transform: scaleX(1.0); }
+  100% { opacity: 0; transform: scaleX(1.08); }
+}
+
+/* ===== Skill FX 29: Vĩ Thú Chi Tâm (tailed_beast_heart) ===== */
+@keyframes tbh-pulse {
+  0% { opacity: 0; transform: scale(0.35); }
+  22% { opacity: 1; transform: scale(1.08); }
+  46% { opacity: 0.88; transform: scale(0.92); }
+  66% { opacity: 0.96; transform: scale(1.18); }
+  100% { opacity: 0; transform: scale(1.5); }
+}
+
+@keyframes tbh-shard {
+  0%, 18% { opacity: 0; transform: translate(0px, 0px) scale(0.7) rotate(0deg); }
+  42% { opacity: 0.95; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) scale(1.05) rotate(60deg); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.25) rotate(150deg); }
+}
+
+/* ===== Skill FX 30: Thiên Chi Chú Ấn (cursed_seal) ===== */
+@keyframes cs-mark {
+  0% { opacity: 0; transform: scale(1.38) rotate(-18deg); }
+  24% { opacity: 1; transform: scale(0.96) rotate(0deg); }
+  72% { opacity: 0.92; transform: scale(1.06) rotate(14deg); }
+  100% { opacity: 0; transform: scale(1.25) rotate(24deg); }
+}
+
+@keyframes cs-wisp {
+  0%, 10% { opacity: 0; transform: translateY(16px) scaleY(0.3); }
+  32% { opacity: 0.88; transform: translateY(0px) scaleY(1.05); }
+  76% { opacity: 0.65; transform: translateY(-16px) scaleY(1.08); }
+  100% { opacity: 0; transform: translateY(-30px) scaleY(0.5); }
+}
+
+/* ===== Skill FX 31: Ngũ Hành Phong Ấn (five_element_seal) ===== */
+@keyframes fes-glyph {
+  0% { opacity: 0; transform: translate(var(--gx), var(--gy)) scale(0.5); }
+  28% { opacity: 1; transform: translate(calc(var(--gx) * 0.92), calc(var(--gy) * 0.92)) scale(1.08); }
+  58% { opacity: 0.98; transform: translate(0px, 0px) scale(0.86); }
+  72% { opacity: 0; transform: translate(0px, 0px) scale(0.35); }
+  100% { opacity: 0; transform: translate(0px, 0px) scale(0.35); }
+}
+
+@keyframes fes-lock {
+  0%, 48% { opacity: 0; transform: scale(1.35) rotate(-20deg); }
+  62% { opacity: 1; transform: scale(0.96) rotate(0deg); }
+  84% { opacity: 0.9; transform: scale(1.02) rotate(0deg); }
+  100% { opacity: 0; transform: scale(1.18) rotate(8deg); }
+}
+
+/* ===== Skill FX 32: Thi Quỷ Phong Tận (dead_demon_seal) ===== */
+@keyframes dds-reaper-dash {
+  0% {
+    opacity: 0;
+    transform: translate3d(0px, 24px, 0) scale(0.84);
+  }
+  16% {
+    opacity: 0.94;
+    transform: translate3d(0px, 0px, 0) scale(1.0);
+  }
+  28% {
+    opacity: 0.96;
+    transform: translate3d(0px, -2px, 0) scale(1.02);
+  }
+  48% {
+    opacity: 0.96;
+    transform: translate3d(var(--dds-enemy-dx, 160px), var(--dds-dy, 0px), 0) scale(1.05);
+  }
+  78% {
+    opacity: 0.92;
+    transform: translate3d(calc(var(--dds-enemy-dx, 160px) + (var(--dds-exit-dx, 340px) - var(--dds-enemy-dx, 160px)) * 0.65), var(--dds-dy, 0px), 0) scale(1.04);
+  }
+  95% {
+    opacity: 0.45;
+    transform: translate3d(var(--dds-exit-dx, 340px), var(--dds-dy, 0px), 0) scale(1.0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(var(--dds-exit-dx, 340px) * 1.06), var(--dds-dy, 0px), 0) scale(0.98);
+  }
+}
+
+@keyframes dds-reaper-lean {
+  0%, 16% { transform: rotate(-4deg); }
+  28%, 85% { transform: rotate(9deg); }
+  100% { transform: rotate(11deg); }
+}
+
+@keyframes dds-sword-thrust {
+  0% { transform: translate(-8px, -10px) rotate(-18deg); }
+  18% { transform: translate(-10px, -4px) rotate(-8deg); }
+  30%, 100% { transform: translate(12px, 0px) rotate(-9deg); }
+}
+
+@keyframes dds-dash-streaks {
+  0%, 24% { opacity: 0; transform: translateX(-16px) scaleX(0.4); }
+  34%, 76% { opacity: 0.9; transform: translateX(0px) scaleX(1.25); }
+  100% { opacity: 0; transform: translateX(18px) scaleX(1.4); }
+}
+
+@keyframes dds-band {
+  0%, 42% { opacity: 0; transform: scaleX(1.42) scaleY(0.55); }
+  54% { opacity: 0.98; transform: scaleX(0.96) scaleY(1.04); }
+  82% { opacity: 0.88; transform: scaleX(0.86) scaleY(1.0); }
+  100% { opacity: 0; transform: scaleX(0.74) scaleY(0.9); }
+}
+
+/* ===== Skill FX 33: Ám Sát (assasinate) ===== */
+@keyframes as-slash {
+  0% { opacity: 0; transform: scale(0.55) rotate(-18deg); }
+  18% { opacity: 1; transform: scale(1.08) rotate(0deg); }
+  48% { opacity: 0.82; transform: scale(1.16) rotate(4deg); }
+  100% { opacity: 0; transform: scale(1.24) rotate(6deg); }
+}
+
+@keyframes as-siphon {
+  0%, 16% { opacity: 0; transform: translate(0px, 0px) scale(0.62); }
+  26% { opacity: 1; transform: translate(calc(var(--as-dx) * 0.08), calc(var(--as-dy) * 0.08)) scale(1.08); }
+  88% { opacity: 1; transform: translate(calc(var(--as-dx) * 0.98), calc(var(--as-dy) * 0.98)) scale(1.0); }
+  96% { opacity: 0.92; transform: translate(var(--as-dx), var(--as-dy)) scale(0.75); }
+  100% { opacity: 0; transform: translate(var(--as-dx), var(--as-dy)) scale(0.28); }
+}
+
+@keyframes as-absorb {
+  0%, 84% { opacity: 0; transform: scale(0.35); }
+  92% { opacity: 0.95; transform: scale(1.08); }
+  100% { opacity: 0; transform: scale(1.38); }
+}
+
+/* ===== Skill FX 34: Thế Thân Thuật (substitution) ===== */
+@keyframes sub-sprite-hide {
+  0% { opacity: 1; }
+  8% { opacity: 0; }
+  74% { opacity: 0; }
+  90% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes sub-log {
+  0% { opacity: 0; transform: scale(0.5) rotate(-28deg); }
+  14% { opacity: 1; transform: scale(1.08) rotate(8deg); }
+  66% { opacity: 0.98; transform: scale(1.0) rotate(2deg); }
+  82% { opacity: 0; transform: scale(0.86) translateY(8px) rotate(-8deg); }
+  100% { opacity: 0; transform: scale(0.86) translateY(8px) rotate(-8deg); }
+}
+
+@keyframes sub-poof {
+  0% { opacity: 0; transform: scale(0.35); }
+  22% { opacity: 0.86; transform: scale(1.06); }
+  74% { opacity: 0.45; transform: scale(1.34) translateY(-8px); }
+  100% { opacity: 0; transform: scale(1.5) translateY(-14px); }
+}
+
+@keyframes sub-leaf {
+  0%, 10% { opacity: 0; transform: translate(0px, -6px) rotate(0deg); }
+  30% { opacity: 0.96; transform: translate(var(--sl-x, 18px), 8px) rotate(85deg); }
+  100% { opacity: 0; transform: translate(calc(var(--sl-x, 18px) * 1.6), 34px) rotate(200deg); }
+}
+
+/* ===== Skill FX 35: Mị Hoặc Thuật (sexy_technique) ===== */
+@keyframes sx-heart {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.3); }
+  8% { opacity: 1; transform: translate(0px, 0px) scale(0.36); }
+  27% { opacity: 1; transform: translate(calc(var(--sx-dx, 0px) * 0.5), calc(var(--sx-dy, 0px) * 0.5)) scale(0.82); }
+  46% { opacity: 1; transform: translate(var(--sx-dx, 0px), var(--sx-dy, 0px)) scale(1.28); }
+  68% { opacity: 0.92; transform: translate(var(--sx-dx, 0px), var(--sx-dy, 0px)) scale(1.34); }
+  100% { opacity: 0; transform: translate(var(--sx-dx, 0px), var(--sx-dy, 0px)) scale(1.42); }
+}
+
+@keyframes sx-petal {
+  0%, 42% { opacity: 0; transform: translate(0px, 0px) rotate(0deg) scale(0.55); }
+  60% { opacity: 0.96; transform: translate(calc(var(--sx) * 0.55), -14px) rotate(90deg) scale(1.06); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) rotate(210deg) scale(0.45); }
+}
+
+/* ===== Skill FX 36: Tử Vong Huyễn Cảnh (death_mirage) ===== */
+@keyframes dm-eye {
+  0% { opacity: 0; transform: scale(0.55) rotate(-35deg); }
+  24% { opacity: 0.92; transform: scale(1.0) rotate(0deg); }
+  74% { opacity: 0.8; transform: scale(1.06) rotate(45deg); }
+  100% { opacity: 0; transform: scale(1.18) rotate(80deg); }
+}
+
+@keyframes dm-drain {
+  0%, 16% { opacity: 0; transform: translateY(-8px) scale(0.65); }
+  44% { opacity: 0.95; transform: translateY(8px) scale(1.05); }
+  100% { opacity: 0; transform: translateY(28px) scale(0.35); }
+}
+
+/* ===== Skill FX 37: Hồi Xuân Chưởng (mystical_palm) ===== */
+@keyframes mp-hand {
+  0% { opacity: 0; transform: scale(0.72) translateY(8px); }
+  22% { opacity: 0.98; transform: scale(1.04) translateY(0px); }
+  76% { opacity: 0.9; transform: scale(1.0) translateY(-4px); }
+  100% { opacity: 0; transform: scale(0.92) translateY(-10px); }
+}
+
+@keyframes mp-plus {
+  0%, 10% { opacity: 0; transform: translateY(10px) scale(0.55); }
+  38% { opacity: 0.96; transform: translateY(-10px) scale(1.05); }
+  100% { opacity: 0; transform: translateY(-38px) scale(0.5); }
+}
+
+/* ===== Skill FX 38: Dự Trị Liệu (pre_healing) ===== */
+@keyframes ph-seal {
+  0% { opacity: 0; transform: scale(0.45) rotate(-14deg); }
+  24% { opacity: 0.94; transform: scale(1.02) rotate(0deg); }
+  76% { opacity: 0.78; transform: scale(1.12) rotate(12deg); }
+  100% { opacity: 0; transform: scale(1.22) rotate(20deg); }
+}
+
+@keyframes ph-charm {
+  0% { opacity: 0; transform: translateY(10px) scale(0.6); }
+  22% { opacity: 1; transform: translateY(0px) scale(1.06); }
+  56% { opacity: 0.95; transform: translateY(-6px) scale(1.0); }
+  100% { opacity: 0; transform: translateY(-16px) scale(0.85); }
+}
+
+/* ===== Skill FX 39: Linh Lực Nhận (chakra_blade) ===== */
+@keyframes chb-arc {
+  0% { opacity: 0; transform: scale(0.6) rotate(-28deg); }
+  20% { opacity: 1; transform: scale(1.08) rotate(8deg); }
+  58% { opacity: 0.85; transform: scale(1.16) rotate(18deg); }
+  100% { opacity: 0; transform: scale(1.28) rotate(24deg); }
+}
+
+@keyframes chb-shard {
+  0%, 16% { opacity: 0; transform: translate(0px, 0px) scale(0.6); }
+  34% { opacity: 1; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) scale(1.05); }
+  94% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.3); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.3); }
+}
+
+/* ===== Skill FX 40: Tạo Hóa Hồi Sinh (creation_rebirth) ===== */
+@keyframes cr-diamond {
+  0% { opacity: 0; transform: scale(0.45) rotate(0deg); }
+  24% { opacity: 1; transform: scale(1.12) rotate(0deg); }
+  74% { opacity: 0.92; transform: scale(1.0) rotate(0deg); }
+  100% { opacity: 0; transform: scale(1.32) rotate(0deg); }
+}
+
+@keyframes cr-wing {
+  0%, 8% { opacity: 0; transform: scale(0.4) translateY(10px); }
+  30% { opacity: 0.9; transform: scale(1.05) translateY(0px); }
+  76% { opacity: 0.72; transform: scale(1.12) translateY(-8px); }
+  100% { opacity: 0; transform: scale(1.24) translateY(-16px); }
+}
+
+/* ===== Skill FX 41: Thiên Chiếu (amaterasu) ===== */
+@keyframes amt-flame {
+  0% { opacity: 0; transform: translateY(12px) scaleY(0.3); }
+  20% { opacity: 1; transform: translateY(0px) scaleY(1.06); }
+  74% { opacity: 0.92; transform: translateY(-6px) scaleY(1.1); }
+  100% { opacity: 0; transform: translateY(-16px) scaleY(0.7); }
+}
+
+@keyframes amt-ember {
+  0%, 10% { opacity: 0; transform: translateY(8px) scale(0.5); }
+  40% { opacity: 0.95; transform: translateY(-12px) scale(1.05); }
+  100% { opacity: 0; transform: translateY(-42px) scale(0.35); }
+}
+
+/* ===== Skill FX 42: Thủy Ba Bạo (water_colliding_wave) ===== */
+@keyframes wcw-surge {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.68); }
+  14% { opacity: 1; transform: translate(calc(var(--wcw-dx) * 0.1), calc(var(--wcw-dy) * 0.1)) scale(0.95); }
+  54% { opacity: 1; transform: translate(calc(var(--wcw-dx) * 0.98), calc(var(--wcw-dy) * 0.98)) scale(1.14); }
+  66% { opacity: 0; transform: translate(var(--wcw-dx), var(--wcw-dy)) scale(1.26); }
+  100% { opacity: 0; transform: translate(var(--wcw-dx), var(--wcw-dy)) scale(1.26); }
+}
+
+@keyframes wcw-burst {
+  0%, 46% { opacity: 0; transform: scale(0.38); }
+  60% { opacity: 0.96; transform: scale(1.08); }
+  90% { opacity: 0; transform: scale(1.42); }
+  100% { opacity: 0; transform: scale(1.48); }
+}
+
+/* ===== Skill FX 43: Y Tà Na Kỳ (izanagi) ===== */
+@keyframes iz-eye {
+  0% { opacity: 0; }
+  20% { opacity: 0.96; }
+  56% { opacity: 0.96; }
+  100% { opacity: 0; }
+}
+
+@keyframes iz-shard {
+  0%, 24% { opacity: 0; transform: translate(0px, 0px) rotate(0deg) scale(0.6); }
+  48% { opacity: 0.92; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) rotate(45deg) scale(1.05); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) rotate(110deg) scale(0.35); }
+}
+
+
+
+
+
+@keyframes fx-caster-label {
+  0% { opacity: 0; transform: translate(-50%, 6px) scale(0.92); }
+  14% { opacity: 1; transform: translate(-50%, 0px) scale(1.04); }
+  78% { opacity: 1; transform: translate(-50%, -6px) scale(1.0); }
+  100% { opacity: 0; transform: translate(-50%, -14px) scale(0.96); }
+}
+
+/* ===== Enemy Combat Animations (Humanoids, Beasts, Golems, Dragon Demon) ===== */
+@keyframes enemy-idle-breathe {
+  0%, 100% { transform: translateY(0px) scale(1, 1); }
+  50% { transform: translateY(-1.5px) scale(0.995, 1.012); }
+}
+
+@keyframes enemy-human-windup {
+  0% { transform: translateX(0px) scale(1, 1) rotate(0deg); filter: brightness(1); }
+  100% { transform: translateX(8px) scale(1.03, 0.94) rotate(5deg); filter: brightness(1.08); }
+}
+
+@keyframes enemy-human-strike {
+  0% { transform: translateX(10px) rotate(4deg) scale(1.02, 0.95); filter: brightness(1.18); }
+  28% { transform: translateX(-14px) rotate(-7deg) scale(1.05, 0.97); filter: brightness(1.15); }
+  70% { transform: translateX(-6px) rotate(-2.5deg) scale(1.01, 1); filter: brightness(1.04); }
+  100% { transform: translateX(0px) rotate(0deg) scale(1, 1); filter: brightness(1); }
+}
+
+@keyframes enemy-beast-windup {
+  0% { transform: translateY(0px) scale(1, 1) rotate(0deg); filter: brightness(1); }
+  100% { transform: translate(7px, 2px) scale(1.06, 0.91) rotate(4deg); filter: brightness(1.12); }
+}
+
+@keyframes enemy-beast-strike {
+  0% { transform: translate(6px, 0px) rotate(3deg) scale(1.04, 0.93); filter: brightness(1.2); }
+  26% { transform: translate(-18px, -14px) rotate(-6deg) scale(1.07, 1.02); filter: brightness(1.18); }
+  62% { transform: translate(-8px, 1px) rotate(-2deg) scale(1.03, 0.97); filter: brightness(1.06); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1, 1); filter: brightness(1); }
+}
+
+@keyframes enemy-return-hop {
+  0% { transform: translateY(0px) rotate(0deg) scale(1, 1); }
+  45% { transform: translateY(-10px) rotate(3deg) scale(0.99, 1.02); }
+  100% { transform: translateY(0px) rotate(0deg) scale(1, 1); }
+}
+
+@keyframes enemy-shunpo-coil {
+  0% { transform: translateY(0px) scale(1, 1); opacity: 1; }
+  60% { transform: translateY(2px) scale(1.04, 0.94); opacity: 0.96; }
+  100% { transform: translate(-4px, 0px) scale(0.98, 1.02); opacity: 0.85; }
+}
+
+@keyframes enemy-shunpo-dash {
+  0% { transform: translateX(0px) scaleX(0.96); opacity: 0.9; }
+  40% { transform: translateX(-10px) scaleX(1.06); opacity: 0.55; }
+  100% { transform: translateX(-20px) scaleX(1.12); opacity: 0; }
+}
+
+@keyframes enemy-shunpo-strike {
+  0% { transform: translateX(28%) scale(0.96) rotate(-5deg); opacity: 0.92; filter: brightness(1.22); }
+  25% { transform: translateX(-8%) scale(1.05) rotate(-4deg); opacity: 1; filter: brightness(1.16); }
+  75% { transform: translateX(-2%) scale(1.01) rotate(-1deg); opacity: 1; filter: brightness(1.04); }
+  100% { transform: translateX(0%) scale(1) rotate(0deg); opacity: 1; filter: brightness(1); }
+}
+
+@keyframes enemy-shunpo-land {
+  0% { transform: translateY(-5px) scale(0.98); opacity: 0.72; }
+  30% { transform: translateY(2px) scale(1.02, 0.97); opacity: 1; }
+  100% { transform: translateY(0px) scale(1, 1); opacity: 1; }
+}
+
+@keyframes enemy-cast-stance {
+  0% { transform: translateY(0px) scale(1, 1); filter: brightness(1); }
+  28% { transform: translateY(-5px) scale(1.03, 1.02); filter: brightness(1.15); }
+  70% { transform: translateY(-3px) scale(1.02, 1.01); filter: brightness(1.1); }
+  100% { transform: translateY(0px) scale(1, 1); filter: brightness(1); }
+}
+
+@keyframes enemy-strike-arc {
+  0% { opacity: 0; transform: translate(14px, -50%) scale(0.45) rotate(12deg); }
+  28% { opacity: 1; transform: translate(-4px, -50%) scale(1.06) rotate(-4deg); }
+  72% { opacity: 0.85; transform: translate(-12px, -50%) scale(1.16) rotate(-8deg); }
+  100% { opacity: 0; transform: translate(-20px, -50%) scale(1.26) rotate(-12deg); }
+}
+
+@keyframes enemy-cast-sigil {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.4) rotate(28deg); }
+  24% { opacity: 0.96; transform: translate(-50%, -50%) scale(1.04) rotate(0deg); }
+  74% { opacity: 0.88; transform: translate(-50%, -50%) scale(1.12) rotate(-32deg); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.3) rotate(-52deg); }
+}
+
+@keyframes hit-recoil-left {
+  0% { transform: translateX(0px); filter: brightness(1); }
+  22% { transform: translateX(-7px) rotate(-2deg); filter: brightness(1.38); }
+  58% { transform: translateX(2px); filter: brightness(1.12); }
+  100% { transform: translateX(0px); filter: brightness(1); }
+}
+
+@keyframes hit-recoil-right {
+  0% { transform: translateX(0px); filter: brightness(1); }
+  22% { transform: translateX(7px) rotate(2deg); filter: brightness(1.38); }
+  58% { transform: translateX(-2px); filter: brightness(1.12); }
+  100% { transform: translateX(0px); filter: brightness(1); }
+}
+
+@keyframes enemy-mage-bolt {
+  0% { opacity: 0; transform: translate(0px, -50%) scale(0.45); }
+  16% { opacity: 1; transform: translate(-18px, -50%) scale(1.08); }
+  78% { opacity: 1; transform: translate(calc(-100% + 18px), -50%) scale(1.02); }
+  100% { opacity: 0; transform: translate(-100%, -50%) scale(1.45); }
+}
+
+@keyframes enemy-spear-windup {
+  0% { transform: translateX(0px) rotate(0deg) scale(1, 1); filter: brightness(1); }
+  100% { transform: translate(10px, 2px) rotate(3deg) scale(1.03, 0.94); filter: brightness(1.08); }
+}
+
+@keyframes enemy-spear-strike {
+  0% { transform: translateX(8px) rotate(2deg) scale(1.04, 0.95); filter: brightness(1.18); }
+  22% { transform: translateX(-20px) rotate(-3deg) scale(1.08, 0.97); filter: brightness(1.22); }
+  66% { transform: translateX(-9px) rotate(-1deg) scale(1.02, 1); filter: brightness(1.06); }
+  100% { transform: translateX(0px) rotate(0deg) scale(1, 1); filter: brightness(1); }
+}
+
+@keyframes enemy-tiger-windup {
+  0% { transform: translate(0px, 0px) scale(1, 1) rotate(0deg); filter: brightness(1); }
+  100% { transform: translate(9px, 5px) scale(1.09, 0.87) rotate(5deg); filter: brightness(1.14); }
+}
+
+@keyframes enemy-tiger-strike {
+  0% { transform: translate(6px, 3px) rotate(4deg) scale(1.06, 0.9); filter: brightness(1.22); }
+  28% { transform: translate(-22px, -19px) rotate(-9deg) scale(1.09, 1.04); filter: brightness(1.2); }
+  64% { transform: translate(-8px, 2px) rotate(-2deg) scale(1.04, 0.96); filter: brightness(1.08); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1, 1); filter: brightness(1); }
+}
+
+@keyframes enemy-golem-windup {
+  0% { transform: translate(0px, 0px) scale(1, 1) rotate(0deg); filter: brightness(1); }
+  60% { transform: translate(8px, -10px) scale(1.03, 1.04) rotate(6deg); filter: brightness(1.1); }
+  100% { transform: translate(10px, -12px) scale(1.05, 1.05) rotate(7deg); filter: brightness(1.14); }
+}
+
+@keyframes enemy-golem-strike {
+  0% { transform: translate(8px, -11px) rotate(6deg) scale(1.04, 1.04); filter: brightness(1.2); }
+  24% { transform: translate(-15px, 3px) rotate(-5deg) scale(1.12, 0.89); filter: brightness(1.22); }
+  58% { transform: translate(-7px, 0px) rotate(-1.5deg) scale(1.05, 0.96); filter: brightness(1.06); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1, 1); filter: brightness(1); }
+}
+
+@keyframes enemy-demon-windup {
+  0% { transform: translate(0px, 0px) scale(1, 1) rotate(0deg); filter: brightness(1); }
+  100% { transform: translate(10px, -6px) scale(1.07, 1.02) rotate(5deg); filter: brightness(1.22) saturate(1.18); }
+}
+
+@keyframes enemy-demon-strike {
+  0% { transform: translate(8px, -5px) rotate(4deg) scale(1.06, 1.02); filter: brightness(1.28) saturate(1.2); }
+  26% { transform: translate(-20px, -12px) rotate(-7deg) scale(1.1, 1.04); filter: brightness(1.24) saturate(1.16); }
+  64% { transform: translate(-8px, 1px) rotate(-2deg) scale(1.04, 0.98); filter: brightness(1.08); }
+  100% { transform: translate(0px, 0px) rotate(0deg) scale(1, 1); filter: brightness(1); }
+}
+
+@keyframes enemy-afterimage {
+  0% { opacity: 0.42; transform: translateX(18px) scale(0.99); }
+  60% { opacity: 0.22; transform: translateX(30px) scale(0.96); }
+  100% { opacity: 0; transform: translateX(42px) scale(0.93); }
+}
+
+@keyframes enemy-ground-slam {
+  0% { opacity: 0; transform: translate(-50%, 0px) scale(0.32); }
+  22% { opacity: 0.95; transform: translate(-50%, 0px) scale(0.95); }
+  72% { opacity: 0.65; transform: translate(-50%, 0px) scale(1.38); }
+  100% { opacity: 0; transform: translate(-50%, 0px) scale(1.62); }
+}
+
+@keyframes stage-impact-shake {
+  0% { transform: translate3d(0, 0, 0); }
+  18% { transform: translate3d(-4px, 2px, 0); }
+  38% { transform: translate3d(3.5px, -1.5px, 0); }
+  58% { transform: translate3d(-2.5px, 1px, 0); }
+  78% { transform: translate3d(1.5px, -0.5px, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.anim-enemy-idle { animation: enemy-idle-breathe 2.9s ease-in-out infinite; }
+.anim-enemy-human-windup { animation: enemy-human-windup 125ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-human-strike { animation: enemy-human-strike 360ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-spear-windup { animation: enemy-spear-windup 120ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-spear-strike { animation: enemy-spear-strike 340ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-beast-windup { animation: enemy-beast-windup 135ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-beast-strike { animation: enemy-beast-strike 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-tiger-windup { animation: enemy-tiger-windup 130ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-tiger-strike { animation: enemy-tiger-strike 370ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-golem-windup { animation: enemy-golem-windup 155ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-golem-strike { animation: enemy-golem-strike 400ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-demon-windup { animation: enemy-demon-windup 140ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-demon-strike { animation: enemy-demon-strike 390ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-return-hop { animation: enemy-return-hop 210ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-shunpo-coil { animation: enemy-shunpo-coil 120ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-shunpo-dash { animation: enemy-shunpo-dash 150ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-shunpo-strike { animation: enemy-shunpo-strike 360ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-shunpo-land { animation: enemy-shunpo-land 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-cast-stance { animation: enemy-cast-stance 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-strike-arc { animation: enemy-strike-arc 360ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-enemy-cast-sigil { animation: enemy-cast-sigil 520ms ease-out forwards; }
+.anim-enemy-mage-bolt { animation: enemy-mage-bolt 430ms cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-enemy-afterimage { animation: enemy-afterimage 300ms ease-out forwards; }
+.anim-enemy-ground-slam { animation: enemy-ground-slam 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-stage-impact-shake { animation: stage-impact-shake 210ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
+.anim-hit-recoil-left { animation: hit-recoil-left 190ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-hit-recoil-right { animation: hit-recoil-right 190ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+/* ===== Unified Spirit Beast Aid Block FX (Bagua Ink Barrier + Ripples + "HỘ" Seal) ===== */
+@keyframes pet-blk-barrier {
+  0% { opacity: 0; transform: scale(0.42) rotate(-18deg); }
+  18% { opacity: 0.98; transform: scale(1.06) rotate(4deg); }
+  34% { opacity: 0.96; transform: scale(0.98) rotate(8deg); }
+  74% { opacity: 0.88; transform: scale(1.02) rotate(14deg); }
+  100% { opacity: 0; transform: scale(1.14) rotate(22deg); }
+}
+
+@keyframes pet-blk-ripple {
+  0% { opacity: 0; transform: scale(0.55); }
+  22% { opacity: 0.92; transform: scale(1.02); }
+  72% { opacity: 0.42; transform: scale(1.38); }
+  100% { opacity: 0; transform: scale(1.56); }
+}
+
+@keyframes pet-blk-seal {
+  0%, 10% { opacity: 0; transform: scale(1.75) rotate(-10deg); }
+  24% { opacity: 1; transform: scale(0.94) rotate(-3deg); }
+  34% { opacity: 1; transform: scale(1.04) rotate(-2deg); }
+  74% { opacity: 0.96; transform: scale(1.0) rotate(-2deg); }
+  100% { opacity: 0; transform: scale(0.88) rotate(0deg); }
+}
+
+@keyframes pet-blk-splatter {
+  0% { opacity: 0; transform: translate(0px, 0px) scale(0.5); }
+  22% { opacity: 0.92; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) scale(1.1); }
+  82% { opacity: 0.35; transform: translate(var(--sx), var(--sy)) scale(0.6); }
+  100% { opacity: 0; transform: translate(calc(var(--sx) * 1.15), calc(var(--sy) * 1.15)) scale(0.25); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-pet-blk-piece,
+  .anim-dodge-left,
+  .anim-dodge-right,
+  .anim-player-leap-hop,
+  .anim-player-return-hop,
+  .anim-player-leap-shadow,
+  .anim-player-draw-coil,
+  .anim-player-upward-lunge,
+  .anim-ink-slash-f3,
+  .anim-ink-slash-f4,
+  .anim-ink-slash-f5,
+  .anim-ink-slash-f6,
+  .anim-ink-return-f7,
+  .anim-ink-return-f8,
+  .anim-ink-palm-f1,
+  .anim-ink-palm-f2,
+  .anim-ink-palm-f3,
+  .anim-ink-palm-f4,
+  .anim-ink-shunpo-f1,
+  .anim-ink-shunpo-f2,
+  .anim-player-shunpo-coil,
+  .anim-player-shunpo-dash,
+  .anim-player-shunpo-strike,
+  .anim-player-shunpo-land,
+  .anim-shunpo-smoke-burst,
+  .anim-shunpo-smoke-swirl,
+  .anim-shunpo-smoke-wisp,
+  .anim-ink-mark-f1,
+  .anim-ink-mark-f2,
+  .anim-ink-mark-f3,
+  .anim-ink-mark-f4,
+  .anim-ink-mark-f5,
+  .anim-ink-mark-f6,
+  .anim-ink-mark-f7,
+  .anim-ink-mark-f8,
+  .anim-player-mark-vanish,
+  .anim-player-mark-appear,
+  .anim-ink-strength-f1,
+  .anim-ink-strength-f2,
+  .anim-ink-strength-f3,
+  .anim-ink-strength-f4,
+  .anim-ink-strength-f5,
+  .anim-ink-strength-f6,
+  .anim-ink-strength-f7,
+  .anim-player-strength-leap,
+  .anim-player-strength-slam,
+  .anim-stun-orbit-x,
+  .anim-stun-orbit-y,
+  .anim-stun-star-tilt,
+  .anim-player-palm-push,
+  .anim-player-palm-dash-push,
+  .anim-palm-strike-arc,
+  .anim-player-seal-cast,
+  .anim-seal-cast-glyph,
+  .anim-upward-sword-arc,
+  .anim-crit-slash,
+  .anim-float-callout,
+  .anim-demon-mist,
+  .anim-pet-float,
+  .anim-pet-lunge,
+  .anim-skill-slot-flash,
+  .anim-fb-piece,
+  .anim-clay-idle,
+  .anim-enemy-idle,
+  .anim-enemy-human-windup,
+  .anim-enemy-human-strike,
+  .anim-enemy-spear-windup,
+  .anim-enemy-spear-strike,
+  .anim-enemy-beast-windup,
+  .anim-enemy-beast-strike,
+  .anim-enemy-tiger-windup,
+  .anim-enemy-tiger-strike,
+  .anim-enemy-golem-windup,
+  .anim-enemy-golem-strike,
+  .anim-enemy-demon-windup,
+  .anim-enemy-demon-strike,
+  .anim-enemy-return-hop,
+  .anim-enemy-shunpo-coil,
+  .anim-enemy-shunpo-dash,
+  .anim-enemy-shunpo-strike,
+  .anim-enemy-shunpo-land,
+  .anim-enemy-cast-stance,
+  .anim-enemy-strike-arc,
+  .anim-enemy-cast-sigil,
+  .anim-enemy-mage-bolt,
+  .anim-enemy-afterimage,
+  .anim-enemy-ground-slam,
+  .anim-stage-impact-shake,
+  .anim-hit-recoil-left,
+  .anim-hit-recoil-right {
+    animation: none !important;
+  }
+  .anim-player-dash-layer,
+  .anim-enemy-dash-layer {
+    transition: none !important;
+  }
+}
+
+/* Range input sharp antique-bronze styling on light parchment */
+input[type="range"].ink-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  background: #CFC3AA;
+  border-radius: 2px;
+  outline: none;
+}
+input[type="range"].ink-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #8A630B;
+  border: 1px solid #FAF6EC;
+  border-radius: 3px;
+  cursor: pointer;
+}
+input[type="range"].ink-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #8A630B;
+  border: 1px solid #FAF6EC;
+  border-radius: 3px;
+  cursor: pointer;
+}
+@media (min-width: 640px) {
+  input[type="range"].ink-slider {
+    height: 4px;
+  }
+  input[type="range"].ink-slider::-webkit-slider-thumb,
+  input[type="range"].ink-slider::-moz-range-thumb {
+    width: 13px;
+    height: 13px;
+    border-radius: 1px;
+  }
+}

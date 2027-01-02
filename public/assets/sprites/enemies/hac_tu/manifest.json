@@ -1,0 +1,42 @@
+{
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "columns": 8,
+  "anchor": {
+    "x": 128,
+    "y": 232
+  },
+  "facing": "left",
+  "animations": {
+    "attack": {
+      "frames": 8,
+      "fps": 16,
+      "loop": false,
+      "strip": "/assets/sprites/enemies/hac_tu/attack.png"
+    },
+    "cast": {
+      "frames": 8,
+      "fps": 12,
+      "loop": false,
+      "strip": "/assets/sprites/enemies/hac_tu/cast.png"
+    },
+    "palm": {
+      "frames": 8,
+      "fps": 14,
+      "loop": false,
+      "strip": "/assets/sprites/enemies/hac_tu/palm.png"
+    },
+    "blink_out": {
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "strip": "/assets/sprites/enemies/hac_tu/blink_out.png"
+    },
+    "blink_in": {
+      "frames": 8,
+      "fps": 18,
+      "loop": false,
+      "strip": "/assets/sprites/enemies/hac_tu/blink_in.png"
+    }
+  }
+}

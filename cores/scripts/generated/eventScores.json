@@ -1,0 +1,1051 @@
+[
+  {
+    "eventId": "ev.khoi-dau-xom-nui-4ad52688",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 18,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.thanh-nguu-tran-f3a3bda1",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 13,
+      "stats": {
+        "perception": 2
+      },
+      "spiritStones": 8,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.nhap-that-huyen-383a5eae",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 18,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.hoc-truong-xuan-f81087fd",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 26,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.giao-le-phi-vu-7c4985d8",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "spirit": 2
+      },
+      "spiritStones": 10,
+      "righteousness": 0,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.bi-mat-mac-cu-nhan-7230e969",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 22,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.trung-doc-thoat-doc-ddbba7ce",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 19,
+      "stats": {
+        "physique": 2
+      },
+      "spiritStones": 12,
+      "righteousness": 4,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.khuc-hon-7a7a7539",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 18,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-hoi-vo-dao-dac46afd",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 26,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tran-dau-boss-70362950",
+    "group": 1,
+    "onSuccess": {
+      "cultivation": 54,
+      "stats": {
+        "physique": 4
+      },
+      "spiritStones": 20,
+      "righteousness": 5,
+      "demonicAffinity": 4,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.tham-gia-thai-nam-2e82837b",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 33,
+      "stats": {
+        "perception": 2
+      },
+      "spiritStones": 21,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.vao-hoang-phong-coc-3d24e079",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 50,
+      "stats": {
+        "physique": 4
+      },
+      "spiritStones": 31,
+      "righteousness": 4,
+      "demonicAffinity": 2,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-nam-cung-f5716ee5",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 46,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.sung-duc-co-7c8dcf8a",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 69,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tranh-truc-co-dan-d4f01d2f",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 42,
+      "stats": {
+        "perception": 3
+      },
+      "spiritStones": 26,
+      "righteousness": 3,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tam-chuyen-trong-nguyen-9d013772",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 21,
+      "stats": {
+        "fortune": 6
+      },
+      "spiritStones": 13,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.luyen-thanh-nguyen-88f9dea4",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "fortune": 5,
+        "physique": 5
+      },
+      "spiritStones": 41,
+      "righteousness": 1,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.hoi-ngu-lien-dien-745dd9d9",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 46,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tran-dau-co-truong-lao-da96b16b",
+    "group": 2,
+    "onSuccess": {
+      "cultivation": 141,
+      "stats": {
+        "physique": 7
+      },
+      "spiritStones": 53,
+      "righteousness": 5,
+      "demonicAffinity": 4,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.ra-loan-tinh-hai-1ef9b9c7",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 83,
+      "stats": {
+        "physique": 4
+      },
+      "spiritStones": 52,
+      "righteousness": 3,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.thien-tinh-thanh-61ed0121",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 33,
+      "stats": {
+        "fortune": 4
+      },
+      "spiritStones": 21,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.phong-kim-trung-ebb0f0c6",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "fortune": 5
+      },
+      "spiritStones": 68,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.thi-luyen-thien-loi-truc-a5eda73d",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "spirit": 5,
+        "perception": 5
+      },
+      "spiritStones": 68,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.vao-hu-thien-dien-fe81a3b4",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "perception": 10
+      },
+      "spiritStones": 115,
+      "righteousness": 1,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-nguyen-dao-358f0527",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "perception": 3
+      },
+      "spiritStones": 54,
+      "righteousness": 0,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tranh-do-bao-dinh-86518b2c",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 137,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.huyen-cot-truy-sat-9f222a26",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 137,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.cat-anh-boss-ba7224c6",
+    "group": 3,
+    "onSuccess": {
+      "cultivation": 283,
+      "stats": {
+        "perception": 9,
+        "fortune": 9
+      },
+      "spiritStones": 106,
+      "righteousness": 5,
+      "demonicAffinity": 0,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.doi-dau-dai-dien-236ab380",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "spirit": 5
+      },
+      "spiritStones": 83,
+      "righteousness": 0,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.vao-truy-ma-coc-8623faa4",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 218,
+      "stats": {
+        "physique": 8
+      },
+      "spiritStones": 136,
+      "righteousness": 5,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-van-lo-af74d4f0",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 141,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.thu-phuc-thien-lan-82061aa7",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 128,
+      "stats": {
+        "fortune": 5
+      },
+      "spiritStones": 80,
+      "righteousness": 3,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.mieu-huyen-mau-hoa-anh-433ee61b",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 154,
+      "stats": {
+        "spirit": 6,
+        "perception": 6
+      },
+      "spiritStones": 96,
+      "righteousness": 4,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-tien-hoang-trieu-6aba508a",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 102,
+      "stats": {
+        "spirit": 3,
+        "perception": 3
+      },
+      "spiritStones": 64,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-co-ma-de15d601",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 211,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-chien-truy-ma-784e096e",
+    "group": 4,
+    "onSuccess": {
+      "cultivation": 435,
+      "stats": {
+        "fortune": 10
+      },
+      "spiritStones": 163,
+      "righteousness": 5,
+      "demonicAffinity": 0,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.thu-do-hoa-than-f95d2037",
+    "group": 5,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "spirit": 7
+      },
+      "spiritStones": 156,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.vao-con-ngo-dien-9c38fa89",
+    "group": 5,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "spirit": 12
+      },
+      "spiritStones": 265,
+      "righteousness": 1,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.trang-ma-thap-a4c82550",
+    "group": 5,
+    "onSuccess": {
+      "cultivation": 115,
+      "stats": {
+        "spirit": 10
+      },
+      "spiritStones": 72,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-nguyen-sat-a50e3af0",
+    "group": 5,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "fortune": 7
+      },
+      "spiritStones": 187,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.ngu-ma-hop-the-cf650d64",
+    "group": 5,
+    "onSuccess": {
+      "cultivation": 115,
+      "stats": {
+        "perception": 13
+      },
+      "spiritStones": 72,
+      "righteousness": 2,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-chien-con-ngo-64ae7e01",
+    "group": 5,
+    "onSuccess": {
+      "cultivation": 653,
+      "stats": {
+        "physique": 10,
+        "spirit": 10
+      },
+      "spiritStones": 245,
+      "righteousness": 5,
+      "demonicAffinity": 0,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.phi-thang-thien-uyen-e63658e2",
+    "group": 6,
+    "onSuccess": {
+      "cultivation": 374,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tranh-linh-dia-071fe603",
+    "group": 6,
+    "onSuccess": {
+      "cultivation": 163,
+      "stats": {
+        "fortune": 11,
+        "physique": 11
+      },
+      "spiritStones": 102,
+      "righteousness": 2,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-bang-phuong-fc201f1f",
+    "group": 6,
+    "onSuccess": {
+      "cultivation": 218,
+      "stats": {
+        "perception": 4,
+        "fortune": 4
+      },
+      "spiritStones": 136,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.vao-dia-uyen-bd89794e",
+    "group": 6,
+    "onSuccess": {
+      "cultivation": 231,
+      "stats": {
+        "spirit": 16
+      },
+      "spiritStones": 145,
+      "righteousness": 3,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.doi-dau-huyet-giao-859eeccb",
+    "group": 6,
+    "onSuccess": {
+      "cultivation": 449,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.hoa-than-thanh-nguyen-6f7622aa",
+    "group": 6,
+    "onSuccess": {
+      "cultivation": 136,
+      "stats": {
+        "physique": 8
+      },
+      "spiritStones": 85,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-chien-dia-uyen-4f8c64d0",
+    "group": 6,
+    "onSuccess": {
+      "cultivation": 925,
+      "stats": {
+        "fortune": 11,
+        "physique": 11
+      },
+      "spiritStones": 347,
+      "righteousness": 5,
+      "demonicAffinity": 0,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.gap-thien-co-tu-821eb544",
+    "group": 7,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "physique": 5,
+        "spirit": 5
+      },
+      "spiritStones": 250,
+      "righteousness": 0,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.vao-quang-han-f1b55747",
+    "group": 7,
+    "onSuccess": {
+      "cultivation": 634,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-bang-phuong-05abd085",
+    "group": 7,
+    "onSuccess": {
+      "cultivation": 461,
+      "stats": {
+        "physique": 7
+      },
+      "spiritStones": 288,
+      "righteousness": 4,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.thu-huyen-thien-8e200666",
+    "group": 7,
+    "onSuccess": {
+      "cultivation": 528,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.huyen-thien-luyen-khi-f2fa4713",
+    "group": 7,
+    "onSuccess": {
+      "cultivation": 230,
+      "stats": {
+        "spirit": 16
+      },
+      "spiritStones": 144,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.quang-han-nghi-3bba72df",
+    "group": 7,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "fortune": 12,
+        "physique": 12
+      },
+      "spiritStones": 437,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-chien-ho-the-b7d363cb",
+    "group": 7,
+    "onSuccess": {
+      "cultivation": 1306,
+      "stats": {
+        "physique": 17
+      },
+      "spiritStones": 490,
+      "righteousness": 5,
+      "demonicAffinity": 3,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.niet-ban-thanh-the-f3626d05",
+    "group": 8,
+    "onSuccess": {
+      "cultivation": 950,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-chien-thien-uyen-2801bfc4",
+    "group": 8,
+    "onSuccess": {
+      "cultivation": 950,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.thanh-long-65bdd069",
+    "group": 8,
+    "onSuccess": {
+      "cultivation": 346,
+      "stats": {
+        "fortune": 16,
+        "physique": 16
+      },
+      "spiritStones": 216,
+      "righteousness": 2,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.khong-linh-dao-eee0f156",
+    "group": 8,
+    "onSuccess": {
+      "cultivation": 792,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.doi-dau-nguyen-yem-b8f85a6e",
+    "group": 8,
+    "onSuccess": {
+      "cultivation": 950,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-chien-loi-hai-df83bf9b",
+    "group": 8,
+    "onSuccess": {
+      "cultivation": 1958,
+      "stats": {
+        "perception": 20,
+        "fortune": 20
+      },
+      "spiritStones": 734,
+      "righteousness": 5,
+      "demonicAffinity": 0,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.vao-hac-ho-f41d680c",
+    "group": 9,
+    "onSuccess": {
+      "cultivation": 1100,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-ta-lien-641e52fb",
+    "group": 9,
+    "onSuccess": {
+      "cultivation": 480,
+      "stats": {
+        "spirit": 19
+      },
+      "spiritStones": 300,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.minh-trung-0923e4af",
+    "group": 9,
+    "onSuccess": {
+      "cultivation": 1320,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tieu-tu-la-gioi-cc6bc3d7",
+    "group": 9,
+    "onSuccess": {
+      "cultivation": 680,
+      "stats": {
+        "spirit": 29
+      },
+      "spiritStones": 425,
+      "righteousness": 3,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tran-chien-tu-la-be9b6df0",
+    "group": 9,
+    "onSuccess": {
+      "cultivation": 1320,
+      "stats": {},
+      "spiritStones": 0,
+      "righteousness": 1,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.dai-chien-ma-gioi-010f6a76",
+    "group": 9,
+    "onSuccess": {
+      "cultivation": 2720,
+      "stats": {
+        "fortune": 18
+      },
+      "spiritStones": 1020,
+      "righteousness": 5,
+      "demonicAffinity": 3,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.tran-hai-cung-bd003eff",
+    "group": 10,
+    "onSuccess": {
+      "cultivation": 1568,
+      "stats": {
+        "fortune": 17,
+        "physique": 17
+      },
+      "spiritStones": 980,
+      "righteousness": 4,
+      "demonicAffinity": 2,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.thien-ngoai-thien-4de91a61",
+    "group": 10,
+    "onSuccess": {
+      "cultivation": 952,
+      "stats": {
+        "spirit": 27
+      },
+      "spiritStones": 595,
+      "righteousness": 3,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.gap-ma-luong-53aecb9c",
+    "group": 10,
+    "onSuccess": {
+      "cultivation": 1344,
+      "stats": {
+        "spirit": 11,
+        "perception": 11
+      },
+      "spiritStones": 840,
+      "righteousness": 4,
+      "demonicAffinity": 1,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.hien-cuu-linh-aecc6756",
+    "group": 10,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "spirit": 8
+      },
+      "spiritStones": 728,
+      "righteousness": 0,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.long-dao-b08e515f",
+    "group": 10,
+    "onSuccess": {
+      "cultivation": 560,
+      "stats": {
+        "spirit": 16
+      },
+      "spiritStones": 350,
+      "righteousness": 2,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  },
+  {
+    "eventId": "ev.tran-tien-boss-fe0d45c1",
+    "group": 10,
+    "onSuccess": {
+      "cultivation": 3808,
+      "stats": {
+        "fortune": 22,
+        "physique": 22
+      },
+      "spiritStones": 1428,
+      "righteousness": 5,
+      "demonicAffinity": 0,
+      "otherRewards": [
+        "reward.cong-phap",
+        "reward.phap-bao"
+      ]
+    }
+  },
+  {
+    "eventId": "ev.dai-ket-cuc-a1a2dc6f",
+    "group": 10,
+    "onSuccess": {
+      "cultivation": 0,
+      "stats": {
+        "spirit": 12,
+        "perception": 12
+      },
+      "spiritStones": 910,
+      "righteousness": 1,
+      "demonicAffinity": 0,
+      "otherRewards": []
+    }
+  }
+]

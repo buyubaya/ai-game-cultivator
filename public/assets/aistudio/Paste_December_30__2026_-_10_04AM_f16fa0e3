@@ -1,0 +1,478 @@
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div id="toc" class="toc toc--initialized" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" aria-label="show"><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading"><svg class="wds-icon wds-icon-tiny"><use href="#wds-icons-bullet-list-tiny"></use></svg>Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox" aria-label="show"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Pet_Skills"><span class="tocnumber">1</span> <span class="toctext">Pet Skills</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Aura"><span class="tocnumber">2</span> <span class="toctext">Aura</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Aid"><span class="tocnumber">3</span> <span class="toctext">Aid</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Passive"><span class="tocnumber">4</span> <span class="toctext">Passive</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Pet_Skills">Pet Skills</span></h2>
+<p>Pets can only learn skills by feeding them in the pet kennel (You can also buy certain skills with gold and gift coupons) - All pets can learn each skill from there own category. EX: Riceball pet cant learn Perception cause its a Channeling pet skill. - Learning a skill is random, you might not get the skill you want. - Each pet will start off with random skill slots that will be open for you to learn skills. - To get more skill slots you must + a to a multiple of three. - Each pet has their own special abilities they can learn (Except for Channeling pets)
+</p>
+<h2><span class="mw-headline" id="Aura"><b>Aura</b></span></h2>
+<div class="table-wide"><div class="table-wide-inner"><table border="1" cellpadding="1" cellspacing="1" style="width: 1000px;">
+<tbody><tr>
+<td><b>Name</b>
+</td>
+<td><b>Catergory</b>
+</td>
+<td><b>Type</b>
+</td>
+<td><b>Effective</b>
+</td>
+<td><b>Description</b>
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/a/a8/Artificialskill_elementary_rebirth_aura.png/revision/latest?cb=20110716214255" class="mw-file-description image"><img alt="Artificialskill elementary rebirth aura" src="https://static.wikia.nocookie.net/pockieninja/images/a/a8/Artificialskill_elementary_rebirth_aura.png/revision/latest?cb=20110716214255" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element" data-image-name="Artificialskill elementary rebirth aura.png" data-image-key="Artificialskill_elementary_rebirth_aura.png" data-relevant="0"></a></span><b> </b><u><b>Elementary Rebirth Aura</b></u>
+</td>
+<td>
+<p><b>Artificial</b>
+</p>
+</td>
+<td><b>Aura</b>
+</td>
+<td><i>To activate parasitic skill, you must learn aura skill first.</i>
+</td>
+<td>
+<p>Level 1 Rebirth Aura, only high level aura is effective when multiple auras exist.
+</p>
+</td></tr>
+<tr>
+<td>
+<p><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/d/d6/Artificialskill_sacrifice.png/revision/latest?cb=20110716214329" class="mw-file-description image"><img alt="Artificialskill sacrifice" src="https://static.wikia.nocookie.net/pockieninja/images/d/d6/Artificialskill_sacrifice.png/revision/latest?cb=20110716214329" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element" data-image-name="Artificialskill sacrifice.png" data-image-key="Artificialskill_sacrifice.png" data-relevant="0"></a></span> <u><b>Sacrifice</b></u>
+</p>
+</td>
+<td><b>Artificial</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning rebirth aura.</i>
+</td>
+<td><i>When remaining HP is less then 20%, turn aura into a certain amount of HP,<br>basic aura 15%, advanced aura 20%.</i>
+</td></tr>
+<tr>
+<td><u><b>Exorcism</b></u>
+</td>
+<td><b>Artificial</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning rebirth aura.</i>
+</td>
+<td>Reduce the time of being influenced by negative effects, basic aura 9%, advance aura 12%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/9/91/Artificialskill_pupeteer.png/revision/latest?cb=20110716214318" class="mw-file-description image"><img alt="Artificialskill pupeteer" src="https://static.wikia.nocookie.net/pockieninja/images/9/91/Artificialskill_pupeteer.png/revision/latest?cb=20110716214318" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element" data-image-name="Artificialskill pupeteer.png" data-image-key="Artificialskill_pupeteer.png" data-relevant="0"></a></span><b> </b><u><b>Pupeteer</b></u>
+</td>
+<td><b>Artificial</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning rebirth aura</i>.
+</td>
+<td>Enhance ninja tools while reduce Healing effectivness by 5 times, basic aura 3%, advanced aura 4%, expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/7/7e/Plantskill_25948_image002.png/revision/latest?cb=20110717184029" class="mw-file-description image"><img alt="Plantskill 25948 image002" src="https://static.wikia.nocookie.net/pockieninja/images/7/7e/Plantskill_25948_image002.png/revision/latest?cb=20110717184029" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Plantskill 25948 image002.png" data-image-key="Plantskill_25948_image002.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/7/7e/Plantskill_25948_image002.png/revision/latest?cb=20110717184029"></a></span><b> </b><u><b>Elementary Bramble Aura</b></u>
+</td>
+<td><b>Plant</b>
+</td>
+<td><b>Aura</b>
+</td>
+<td><i>To activate parasitic skill, you must learn aura skill first</i>.
+</td>
+<td>Level 1 Plant Aura, only high level aura effective when multiple aura exist.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/f/fa/Plantskill_25948_image007.png/revision/latest?cb=20110717184300" class="mw-file-description image"><img alt="Plantskill 25948 image007" src="https://static.wikia.nocookie.net/pockieninja/images/f/fa/Plantskill_25948_image007.png/revision/latest?cb=20110717184300" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Plantskill 25948 image007.png" data-image-key="Plantskill_25948_image007.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/f/fa/Plantskill_25948_image007.png/revision/latest?cb=20110717184300"></a></span><b> </b><u><b>Chill Ripple</b></u>
+</td>
+<td><b>Plant</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning bramble aura</i>.
+</td>
+<td>Enchance water release skill while reduce the resistance to fire release skills, basic aura 3%, advance aura 4%,expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/1/12/Plantskill_25948_image011.png/revision/latest?cb=20110717184502" class="mw-file-description image"><img alt="Plantskill 25948 image011" src="https://static.wikia.nocookie.net/pockieninja/images/1/12/Plantskill_25948_image011.png/revision/latest?cb=20110717184502" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Plantskill 25948 image011.png" data-image-key="Plantskill_25948_image011.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/1/12/Plantskill_25948_image011.png/revision/latest?cb=20110717184502"></a></span><b> </b><u><b>Spine Protection</b></u>
+</td>
+<td><b>Plant</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning bramble aura.</i>
+</td>
+<td>Reflect damage from close range, basic aura 3%, advance aura 4%, expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/3/34/Plantskill_25948_image009.png/revision/latest?cb=20110717184705" class="mw-file-description image"><img alt="Plantskill 25948 image009" src="https://static.wikia.nocookie.net/pockieninja/images/3/34/Plantskill_25948_image009.png/revision/latest?cb=20110717184705" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Plantskill 25948 image009.png" data-image-key="Plantskill_25948_image009.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/3/34/Plantskill_25948_image009.png/revision/latest?cb=20110717184705"></a></span><b> </b><u><b>Photosynthesis</b></u>
+</td>
+<td><b>Plant</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning bramble aura.</i>
+</td>
+<td>20% chance to restore HP up to 3 times, basic aura 3%, advance aura 4%, expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/6/63/Channeling_skill_elementary_intelligence_aura.png/revision/latest?cb=20110716213056" class="mw-file-description image"><img alt="Channeling skill elementary intelligence aura" src="https://static.wikia.nocookie.net/pockieninja/images/6/63/Channeling_skill_elementary_intelligence_aura.png/revision/latest?cb=20110716213056" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Channeling skill elementary intelligence aura.png" data-image-key="Channeling_skill_elementary_intelligence_aura.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/6/63/Channeling_skill_elementary_intelligence_aura.png/revision/latest?cb=20110716213056"></a></span><b> </b><u><b>Elementary Intelligence Aura</b></u>
+</td>
+<td><b>Channelling</b>
+</td>
+<td><b>Aura</b>
+</td>
+<td><i>To activate parasitic skill, you must learn aura skill first</i>.
+</td>
+<td>Level 1 Intelligence Aura, only high level aura effective when multiple aura exist.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/e/ed/Channellingskill_perception.png/revision/latest?cb=20110716213351" class="mw-file-description image"><img alt="Channellingskill perception" src="https://static.wikia.nocookie.net/pockieninja/images/e/ed/Channellingskill_perception.png/revision/latest?cb=20110716213351" decoding="async" loading="lazy" width="38" height="38" class="mw-file-element lazyloaded" data-image-name="Channellingskill perception.png" data-image-key="Channellingskill_perception.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/e/ed/Channellingskill_perception.png/revision/latest?cb=20110716213351"></a></span><b> </b><u><b>Perception</b></u>
+</td>
+<td><b>Channelling</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning intelligence aura</i>.
+</td>
+<td>Increase rate of pet activating support skills, basic aura 12%, advanced aura 16%, expert aura 20%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/5/5f/Channellingskill_mysterious_technique.png/revision/latest?cb=20110716213140" class="mw-file-description image"><img alt="Channellingskill mysterious technique" src="https://static.wikia.nocookie.net/pockieninja/images/5/5f/Channellingskill_mysterious_technique.png/revision/latest?cb=20110716213140" decoding="async" loading="lazy" width="38" height="38" class="mw-file-element lazyloaded" data-image-name="Channellingskill mysterious technique.png" data-image-key="Channellingskill_mysterious_technique.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/5/5f/Channellingskill_mysterious_technique.png/revision/latest?cb=20110716213140"></a></span><b> </b><u><b>Mysterious Technique</b></u>
+</td>
+<td><b>Channelling</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning intelligence aura</i>.
+</td>
+<td>Have a chance to cast without consuming chakra or dodge HP damage, basic aura 9%, advanced aura 12%,expert aura 15%
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/c/ca/Channellingskill_momentary_recovery_before_death.png/revision/latest?cb=20110716213224" class="mw-file-description image"><img alt="Channellingskill momentary recovery before death" src="https://static.wikia.nocookie.net/pockieninja/images/c/ca/Channellingskill_momentary_recovery_before_death.png/revision/latest?cb=20110716213224" decoding="async" loading="lazy" width="38" height="37" class="mw-file-element lazyloaded" data-image-name="Channellingskill momentary recovery before death.png" data-image-key="Channellingskill_momentary_recovery_before_death.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/c/ca/Channellingskill_momentary_recovery_before_death.png/revision/latest?cb=20110716213224"></a></span><b> </b><u><b>Momentary Recovery Before Death</b></u>
+</td>
+<td><b>Channelling</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning intelligence aura.</i>
+</td>
+<td>Turns damage into healing while reducing attack power upto 2 times, basic aura 3%, advenced aura 4%,expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/2/26/Book1_1050_image002.png/revision/latest?cb=20110717190439" class="mw-file-description image"><img alt="Book1 1050 image002" src="https://static.wikia.nocookie.net/pockieninja/images/2/26/Book1_1050_image002.png/revision/latest?cb=20110717190439" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Book1 1050 image002.png" data-image-key="Book1_1050_image002.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/2/26/Book1_1050_image002.png/revision/latest?cb=20110717190439"></a></span><b> </b><u><b>Elementary Slaughter Aura</b></u>
+</td>
+<td><b>Beast</b>
+</td>
+<td><b>Aura</b>
+</td>
+<td><i>To activate parasitic skill, you must learn aura skill first.</i>
+</td>
+<td><i>.</i>Level 1 Beast Aura, only high level aura effective when multiple aura exist.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/e/e6/Book1_1050_image008.png/revision/latest?cb=20110717190831" class="mw-file-description image"><img alt="Book1 1050 image008" src="https://static.wikia.nocookie.net/pockieninja/images/e/e6/Book1_1050_image008.png/revision/latest?cb=20110717190831" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Book1 1050 image008.png" data-image-key="Book1_1050_image008.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/e/e6/Book1_1050_image008.png/revision/latest?cb=20110717190831"></a></span><b> </b><u><b>Melee</b></u>
+</td>
+<td><b>Beast</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning slaughter aura</i>.
+</td>
+<td>Body Technique is enchanced by percentage while resistance to Illusion decrease by the same percentage, basic aura 3%, advanced aura 4%, expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/a/ae/Beastskill_blood_curse.png/revision/latest?cb=20110716215022" class="mw-file-description image"><img alt="Beastskill blood curse" src="https://static.wikia.nocookie.net/pockieninja/images/a/ae/Beastskill_blood_curse.png/revision/latest?cb=20110716215022" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Beastskill blood curse.png" data-image-key="Beastskill_blood_curse.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/a/ae/Beastskill_blood_curse.png/revision/latest?cb=20110716215022"></a></span><b> </b><u><b>Blood Curse</b></u>
+</td>
+<td><b>Beast</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning slaughter aura.</i>
+</td>
+<td>Close attack can absorb HP according to damage, basic aura 3%, advanced aura 4%, expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/1/17/Book1_1050_image006.png/revision/latest?cb=20110717191137" class="mw-file-description image"><img alt="Book1 1050 image006" src="https://static.wikia.nocookie.net/pockieninja/images/1/17/Book1_1050_image006.png/revision/latest?cb=20110717191137" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Book1 1050 image006.png" data-image-key="Book1_1050_image006.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/1/17/Book1_1050_image006.png/revision/latest?cb=20110717191137"></a></span><b> <u>Excited</u></b>
+</td>
+<td><b>Beast</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning slaughter aura</i>.
+</td>
+<td>Increase damage in positive status, basic aura 3%, advanced aura 4%, expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/f/f5/Dragonskill_elementary_holy_aura.png/revision/latest?cb=20110716213748" class="mw-file-description image"><img alt="Dragonskill elementary holy aura" src="https://static.wikia.nocookie.net/pockieninja/images/f/f5/Dragonskill_elementary_holy_aura.png/revision/latest?cb=20110716213748" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Dragonskill elementary holy aura.png" data-image-key="Dragonskill_elementary_holy_aura.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/f/f5/Dragonskill_elementary_holy_aura.png/revision/latest?cb=20110716213748"></a></span><b> </b><u><b>Elementary Holy Aura</b></u>
+</td>
+<td><b>Dragon</b>
+</td>
+<td><b>Aura</b>
+</td>
+<td><i>To activate parasitic skill, you must learn aura skill first.</i>
+</td>
+<td>Level 1 Holy Aura, only high level aura effectivewhen multiple aura exist.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/a/a7/Dragonskill_inviolable.png/revision/latest?cb=20110716213802" class="mw-file-description image"><img alt="Dragonskill inviolable" src="https://static.wikia.nocookie.net/pockieninja/images/a/a7/Dragonskill_inviolable.png/revision/latest?cb=20110716213802" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Dragonskill inviolable.png" data-image-key="Dragonskill_inviolable.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/a/a7/Dragonskill_inviolable.png/revision/latest?cb=20110716213802"></a></span><b> Inviolable</b>
+</td>
+<td><b>Dragon</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning holy aura.</i>
+</td>
+<td>Increase the rate of counter attack, basic aura 6%, advanced aura 8%, expert aura 10%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/9/95/Dragonskill_dragon_blood.png/revision/latest?cb=20110716213720" class="mw-file-description image"><img alt="Dragonskill dragon blood" src="https://static.wikia.nocookie.net/pockieninja/images/9/95/Dragonskill_dragon_blood.png/revision/latest?cb=20110716213720" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Dragonskill dragon blood.png" data-image-key="Dragonskill_dragon_blood.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/9/95/Dragonskill_dragon_blood.png/revision/latest?cb=20110716213720"></a></span><b> </b><u><b>Dragon Blood</b></u>
+</td>
+<td><b>Dragon</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning holy aura.</i>
+</td>
+<td>Reduce damage, basic aura 3%, advanced aura 4%, expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/3/37/Dragonskill_divine_mark.png/revision/latest?cb=20110716213711" class="mw-file-description image"><img alt="Dragonskill divine mark" src="https://static.wikia.nocookie.net/pockieninja/images/3/37/Dragonskill_divine_mark.png/revision/latest?cb=20110716213711" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Dragonskill divine mark.png" data-image-key="Dragonskill_divine_mark.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/3/37/Dragonskill_divine_mark.png/revision/latest?cb=20110716213711"></a></span><b> </b><u><b>Divine Mark</b></u>
+</td>
+<td><b>Dragon</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Become effective after learning holy aura.</i>
+</td>
+<td>Enhance sealing skill, chakra consumption and HP damage will increase by 5 times, basic aura 3%, advanced aura 4%,expert aura 5%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/5/55/Commonskill_23450_image002.png/revision/latest?cb=20110717192230" class="mw-file-description image"><img alt="Commonskill 23450 image002" src="https://static.wikia.nocookie.net/pockieninja/images/5/55/Commonskill_23450_image002.png/revision/latest?cb=20110717192230" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Commonskill 23450 image002.png" data-image-key="Commonskill_23450_image002.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/5/55/Commonskill_23450_image002.png/revision/latest?cb=20110717192230"></a></span><b> </b><u><b>Antibody</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Effective after learning any aura.</i>
+</td>
+<td>Reduce the duration of disease damage.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/8/8f/Commonskill_23450_image006.png/revision/latest?cb=20110717192349" class="mw-file-description image"><img alt="Commonskill 23450 image006" src="https://static.wikia.nocookie.net/pockieninja/images/8/8f/Commonskill_23450_image006.png/revision/latest?cb=20110717192349" decoding="async" loading="lazy" width="24" height="23" class="mw-file-element lazyloaded" data-image-name="Commonskill 23450 image006.png" data-image-key="Commonskill_23450_image006.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/8/8f/Commonskill_23450_image006.png/revision/latest?cb=20110717192349"></a></span><b> </b><u><b>Sober</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Effective after learning any aura.</i>
+</td>
+<td>Reduce the duration of spirit damage.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/5/51/Commonskill_23450_image008.png/revision/latest?cb=20110717192745" class="mw-file-description image"><img alt="Commonskill 23450 image008" src="https://static.wikia.nocookie.net/pockieninja/images/5/51/Commonskill_23450_image008.png/revision/latest?cb=20110717192745" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Commonskill 23450 image008.png" data-image-key="Commonskill_23450_image008.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/5/51/Commonskill_23450_image008.png/revision/latest?cb=20110717192745"></a></span><b> </b><u><b>Bless</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Effective after learing any</i> <i>aura</i>.
+</td>
+<td>Increase the duration of blessing.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/9/9c/Commonskill_23450_image004.png/revision/latest?cb=20110717193204" class="mw-file-description image"><img alt="Commonskill 23450 image004" src="https://static.wikia.nocookie.net/pockieninja/images/9/9c/Commonskill_23450_image004.png/revision/latest?cb=20110717193204" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Commonskill 23450 image004.png" data-image-key="Commonskill_23450_image004.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/9/9c/Commonskill_23450_image004.png/revision/latest?cb=20110717193204"></a></span><b> <u>Remove Seal</u></b>
+</td>
+<td><b>All</b>
+</td>
+<td><b>Parasitic</b>
+</td>
+<td><i>Effective after learing any</i> <i>aura</i>.
+</td>
+<td>Reduce duration of sealing damage.
+</td></tr></tbody></table><div class="fl-scrolls fl-scrolls-hidden" data-orientation="horizontal" style="width: 752px; left: 147.797px; height: 16px;"><div style="width: 1000px;"></div></div></div></div>
+<h2><span class="mw-headline" id="Aid"><b>Aid</b></span></h2>
+<table border="1" cellpadding="1" cellspacing="1" style="width: 500px;">
+<tbody><tr>
+<td><b>Name</b>
+</td>
+<td><b>Catergory</b>
+</td>
+<td><b>Description</b>
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/9/94/Commonskill_block.png/revision/latest?cb=20110718031233" class="mw-file-description image"><img alt="Commonskill block" src="https://static.wikia.nocookie.net/pockieninja/images/9/94/Commonskill_block.png/revision/latest?cb=20110718031233" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Commonskill block.png" data-image-key="Commonskill_block.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/9/94/Commonskill_block.png/revision/latest?cb=20110718031233"></a></span> <u><b>Block</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td>When owner is under attack, pet has a 10% chance to block the damage.
+</td></tr>
+<tr>
+<td style="vertical-align: top;"><u><b>Pollen</b></u>
+</td>
+<td style="vertical-align: top;"><b>Man Eater Pet Only</b>
+</td>
+<td style="vertical-align: top;">Reduces Enemy Attack by 12%.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/1/15/Commonskill_attack.png/revision/latest?cb=20110718032057" class="mw-file-description image"><img alt="Commonskill attack" src="https://static.wikia.nocookie.net/pockieninja/images/1/15/Commonskill_attack.png/revision/latest?cb=20110718032057" decoding="async" loading="lazy" width="24" height="23" class="mw-file-element lazyloaded" data-image-name="Commonskill attack.png" data-image-key="Commonskill_attack.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/1/15/Commonskill_attack.png/revision/latest?cb=20110718032057"></a></span> <u><b>Attack</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td>When owner attacks, the pet has 21% chanceto launch an assist attack. Damageequals to 75% of owner's attack.
+</td></tr>
+<tr>
+<td><u><b>Combo</b></u>
+</td>
+<td><b>Corn Pet Only</b>
+</td>
+<td>When owner is attacking, pet has 17% chance to attack the enemies twice.
+</td></tr>
+<tr>
+<td><u><b>Life Leech Skill</b></u>
+</td>
+<td><b>Bat Pet Only</b>
+</td>
+<td>After owners attack, 19% chance to attack and absorb half of that damage as HP.
+</td></tr>
+<tr>
+<td><u><b>Rooted</b></u>
+</td>
+<td><b>Treant Pet Only</b>
+</td>
+<td>After owners attack, pet has a 16% chance to root the opponent for 1 round.
+</td></tr>
+<tr>
+<td><u><b>Peck</b></u>
+</td>
+<td><b>Vulture Pet Only</b>
+</td>
+<td>After owners attack, 21% chance to inflict bleed on the opponent.
+</td></tr>
+<tr>
+<td><u><b>Bite</b></u>
+</td>
+<td><b>Wasp Pet Only</b>
+</td>
+<td>After owners attack, 21% chance to attack and poison the opponent.
+</td></tr>
+<tr>
+<td><u><b>Solar Strike</b></u>
+</td>
+<td><b>Sunflower Pet Only</b>
+</td>
+<td>Activated on combat, reduces opponents hit by 8 points.
+</td></tr>
+<tr>
+<td><u><b>Suppression</b></u>
+</td>
+<td><b>Sweet Potato Pet Only</b>
+</td>
+<td>After owners attack, pet has a 16% chance to daze the opponent for 1 round.
+</td></tr>
+<tr>
+<td><u><b>HP Restore</b></u>
+</td>
+<td><b>Riceball Pet Only</b>
+</td>
+<td>When owner is under attack, theres 11% chance to restore HP, which equals to 10% of owners max HP.
+</td></tr>
+<tr>
+<td><u><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/6/6f/Skill_Image_-_Crystal_Blade.gif/revision/latest?cb=20111125171005" class="mw-file-description image"><img alt="Skill Image - Crystal Blade" src="https://static.wikia.nocookie.net/pockieninja/images/6/6f/Skill_Image_-_Crystal_Blade.gif/revision/latest?cb=20111125171005" decoding="async" loading="lazy" width="25" height="26" class="mw-file-element lazyloaded" data-image-name="Skill Image - Crystal Blade.gif" data-image-key="Skill_Image_-_Crystal_Blade.gif" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/6/6f/Skill_Image_-_Crystal_Blade.gif/revision/latest?cb=20111125171005"></a></span></u> <b><u>Icy Breath</u></b>
+</td>
+<td><b>Dragon Pet Only</b>
+</td>
+<td><i>Become effective after learning attack skill. </i>Great chance to freeze the opponent for 3 seconds, 1 time in 30 seconds at most.
+</td></tr>
+<tr>
+<td><b><u><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/c/c1/Counterattack.png/revision/latest?cb=20110911060053" class="mw-file-description image"><img alt="Counterattack" src="https://static.wikia.nocookie.net/pockieninja/images/c/c1/Counterattack.png/revision/latest?cb=20110911060053" decoding="async" loading="lazy" width="25" height="25" class="mw-file-element lazyloaded" data-image-name="Counterattack.png" data-image-key="Counterattack.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/c/c1/Counterattack.png/revision/latest?cb=20110911060053"></a></span></u> <u>Counter Attack</u></b>
+</td>
+<td><b>All</b>
+</td>
+<td>Extra 10% chance for the owner to start counterattack when the pet blocks.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/c/cc/Commonskill_apsolute_loyalty.png/revision/latest?cb=20110718032920" class="mw-file-description image"><img alt="Commonskill apsolute loyalty" src="https://static.wikia.nocookie.net/pockieninja/images/c/cc/Commonskill_apsolute_loyalty.png/revision/latest?cb=20110718032920" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Commonskill apsolute loyalty.png" data-image-key="Commonskill_apsolute_loyalty.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/c/cc/Commonskill_apsolute_loyalty.png/revision/latest?cb=20110718032920"></a></span> <u><b>Absolute Loyalty</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td>Increase pets rate of activating support skills.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/a/ad/Commonskill_repress.png/revision/latest?cb=20110718032954" class="mw-file-description image"><img alt="Commonskill repress" src="https://static.wikia.nocookie.net/pockieninja/images/a/ad/Commonskill_repress.png/revision/latest?cb=20110718032954" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Commonskill repress.png" data-image-key="Commonskill_repress.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/a/ad/Commonskill_repress.png/revision/latest?cb=20110718032954"></a></span> <u><b>Repress</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td>Decrease the opponents pets rate of activating support skills.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/e/e4/Commonskill_fortune.png/revision/latest?cb=20110718033209" class="mw-file-description image"><img alt="Commonskill fortune" src="https://static.wikia.nocookie.net/pockieninja/images/e/e4/Commonskill_fortune.png/revision/latest?cb=20110718033209" decoding="async" loading="lazy" width="24" height="25" class="mw-file-element lazyloaded" data-image-name="Commonskill fortune.png" data-image-key="Commonskill_fortune.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/e/e4/Commonskill_fortune.png/revision/latest?cb=20110718033209"></a></span><b> <u>Fortune</u></b>
+</td>
+<td><b>All</b>
+</td>
+<td>Increase the rate of using special effect when the pet is launching an assist attack.
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="https://static.wikia.nocookie.net/pockieninja/images/a/ad/Commonskill_misfortune.png/revision/latest?cb=20110718033222" class="mw-file-description image"><img alt="Commonskill misfortune" src="https://static.wikia.nocookie.net/pockieninja/images/a/ad/Commonskill_misfortune.png/revision/latest?cb=20110718033222" decoding="async" loading="lazy" width="24" height="24" class="mw-file-element lazyloaded" data-image-name="Commonskill misfortune.png" data-image-key="Commonskill_misfortune.png" data-relevant="0" data-src="https://static.wikia.nocookie.net/pockieninja/images/a/ad/Commonskill_misfortune.png/revision/latest?cb=20110718033222"></a></span> <u><b>Misfortune</b></u>
+</td>
+<td><b>All</b>
+</td>
+<td>Decrease the rate of using special effect when the opponent's pet is launching an assist attack.
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Passive"><b>Passive</b></span></h2>
+<p><b><u>Fence Sitter</u></b> - Category: <b>Plant Pet Only</b> - Increase owner's Contitution by 72 points
+</p><p><b><u>Barks Armor</u></b><i> - Category<b>: </b></i><b>Plant Pet Only</b> - Increase owners defence by 80 points.
+</p><p><b><u>Sharpness </u></b>- Category: <b>AlI </b>- increase owners and pets speed by 5%.
+</p><p><b><u>Sharpness[E]</u></b> <b>- </b>Category: <b>AlI </b>- increase owners and pets speed by 10%.
+</p><p><b><u>Ferocious</u></b> - Category: <b>All </b>- Increase owners and pets attack by 5%.
+</p><p><u><b>Ferocious[E]</b></u> - Category: <b>All </b>- Increase owners and pets attack by 10%.
+</p><p><b><u>Vision</u></b> - Category: <b>All </b>- Increase owners and pets hit by 29 points.
+</p><p><b><u>Vision[E]</u></b> - Category: <b>All </b>- Increase owner's Hit by 58 points.
+</p><p><b><u>Strong</u></b> - Category: <b>All </b>- Increase owners's max atk by 6 points.
+</p><p><b><u>Dash</u> -</b> Category: <b>All </b>- Increase owners and pets armor break by 68 points.
+</p><p><b><u>Rampage</u></b> - Category: <b>All </b>- Increase owners and pets critical strike by 17 points.
+</p><p><b><u>Rampage[E]</u></b> - Category: <b>All</b> Increase owner's Critical Strike by 34 points
+</p><p><b><u>Sagacity</u></b> - Category: <b>All </b>- Increase owners chakra by 50 points.
+</p><p><b><u>Sharp</u></b><u> <b>Claws</b></u> - Category: <b>All </b>- Increase owners and pets pierce by 29 points.
+</p><p><b><u>Disarm</u></b> - Category: <b>All </b>- Increase Armor Break by 51 points.
+</p><p><u><b>Sand Bag</b></u> - Category: <b>All </b>- Increase owner's HP by 25 points.
+</p><p><b><u>Sand Bag[E]</u></b> - Category: <b>All </b>- Increase owner's HP by 50 points.
+</p><p><b><u>Thick Skin</u></b> - Category: <b>All </b>- Increase owner's defence by 29 points.
+</p><p><b><u>Thick Skin[E]</u></b> - Category: <b>All </b>- Increase owner's defence by 58 points.
+</p><p><b><u>Vivacious</u></b> - Category: <b>All </b>- Increase owner's HP by 5%.
+</p><p><b><u>Vivacious[E]</u></b> - Category: <b>All </b>- Increase owner's HP by 10%.
+</p><p><b><u>Withstand</u></b> - Category: <b>All </b>- Increase owner's Block by 19 points.
+</p><p><b><u>Dragonscale</u></b> - Category: <b>Dragon Pet Only - </b>Increase owner's defence by <b>100</b> points.
+</p><p><b><u>Dragonmight</u></b> - Category: <b>Dragon Pet Only - </b>Increase owner's HP by <b>86</b> points.
+</p><p><b><u>Dragon Wing</u></b> - Category: <b>Dragon Pet Only - </b>Increase owner's Block by <b>67</b> points.
+</p><p><b><u>Armor Corrosion</u></b> - Category: <b>Dragon Pet Only - </b>Increase owner's Armor Break by <b>89</b> points.
+</p><p><u><b>False Tooth</b></u> - Category: <b>Beast Pet Only - </b>Increase owner's min attack by <b>18</b> points.
+</p><p><u><b>Natural Enemy</b></u> - Category: <b>Beast Pet Only - </b>Increase owner's Critical Strike by <b>48</b> points.
+</p><p><u><b>X-ray Vision</b></u> - Category: <b>Channeling Pet Only</b> - Increase owner's Pierce by <b>100</b> points.
+</p>
+<!-- 
+NewPP limit report
+Cached time: 20261229040243
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [show‐toc]
+CPU time usage: 0.057 seconds
+Real time usage: 0.065 seconds
+Preprocessor visited node count: 44/1000000
+Post‐expand include size: 0/2097152 bytes
+Template argument size: 0/2097152 bytes
+Highest expansion depth: 2/100
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%    0.000      1 -total
+-->
+
+<!-- Saved in parser cache with key 1.43.12_prod_pockieninja:pcache:idhash:2196-0!sseVary=RegularPage!FandomDesktop!LegacyGalleries and timestamp 20261229040243 and revision id 12995. Rendering was triggered because: page-view
+ -->
+</div>
